@@ -7,7 +7,7 @@
 
 <title>Glioblastoma Treatment in India | GBM Surgery by Dr. Arun Saroha</title>
 
-<meta name="description" content="Advanced glioblastoma (GBM) treatment in India by Dr. Arun Saroha. Multimodal therapy: surgery + radiation + chemotherapy. Stupp protocol. 26+ years experience. Book consultation." />
+<meta name="description" content="Advanced glioblastoma (GBM) treatment in India by Dr. Arun Saroha. Multimodal therapy: surgery + radiation + chemotherapy. Stupp protocol. 26+ years experience." />
 
 <meta name="keywords" content="glioblastoma treatment India, GBM surgery India, glioblastoma surgery cost, brain cancer treatment India, glioblastoma survival rate, Dr Arun Saroha glioblastoma" />
 <link rel="canonical" href="https://spineandbrainindia.com/glioblastoma-treatment-in-india" />
@@ -244,7 +244,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/glioblastoma-treatment-in-india" />
 <meta property="og:title" content="Glioblastoma Treatment in India | GBM Surgery by Dr. Arun Saroha" />
-<meta property="og:description" content="Advanced glioblastoma (GBM) treatment in India by Dr. Arun Saroha. Multimodal therapy including surgery, radiation, and chemotherapy. Stupp protocol. 26+ years experience." />
+<meta property="og:description" content="Advanced glioblastoma (GBM) treatment in India by Dr. Arun Saroha. Multimodal therapy: surgery + radiation + chemotherapy. Stupp protocol. 26+ years experience." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
@@ -281,12 +281,6 @@
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in glioblastoma surgery, complex brain tumor removal, and neuro-oncology.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Glioblastoma Surgery", "Brain Tumor Surgery", "Craniotomy", "Fluorescence-Guided Surgery", "Awake Craniotomy", "Neuronavigation Surgery", "Neuro-Oncology", "Stupp Protocol"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital",

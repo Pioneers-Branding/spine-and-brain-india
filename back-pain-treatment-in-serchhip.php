@@ -7,7 +7,7 @@
         
 <title>Back Pain Treatment in Serchhip | Dr. Arun Saroha </title>
         
-<meta name="description" content="Suffering from back pain in Serchhip? Dr. Arun Saroha offers advanced minimally invasive spine surgery with 9000+ successful surgeries. Get lasting relief. Book consultation today!" />
+<meta name="description" content="Back pain treatment for patients from Serchhip: when exercise and medicines are enough, which scans help and when surgery is discussed, with Dr. Arun Saroha." />
         
 <meta name="keywords" content="best back pain treatment in serchhip, Back Pain Specialist in Serchhip" />
 <link rel="canonical" href="https://spineandbrainindia.com/back-pain-treatment-in-serchhip" />
@@ -513,7 +513,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/back-pain-treatment-in-serchhip" />
 <meta property="og:title" content="Back Pain Treatment in Serchhip | Dr. Arun Saroha" />
-<meta property="og:description" content="Get expert back pain treatment in Serchhip with Dr. Arun Saroha, top spine surgeon offering advanced, minimally invasive solutions for lasting relief." />
+<meta property="og:description" content="Back pain treatment for patients from Serchhip: when exercise and medicines are enough, which scans help and when surgery is discussed, with Dr. Arun Saroha." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -527,11 +527,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Serchhip",
@@ -547,11 +542,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Serchhip",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

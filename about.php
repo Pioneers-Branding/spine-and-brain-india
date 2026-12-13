@@ -5,9 +5,9 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-        <title>About Dr. Arun Saroha | Best Neurosurgeon & Spine Surgeon in India | 26+ Years Experience</title>
+        <title>About Dr. Arun Saroha | Neurosurgeon, Brain &amp; Spine Surgery</title>
 
-        <meta name="description" content="Meet Dr. Arun Saroha — India's leading neurosurgeon with 26+ years of experience, 9000+ successful surgeries at Max Hospital. MBBS, MS, MCh from PGIMER Chandigarh. Book a consultation today." />
+        <meta name="description" content="Dr. Arun Saroha is a neurosurgeon with 26+ years of experience. Read about his training, his work at Max Hospital and how to book." />
 
         <meta name="keywords" content="Dr Arun Saroha, best neurosurgeon in India, best spine surgeon in India, neurosurgeon Max Hospital, spine surgery India, brain surgery India, neurosurgeon Gurgaon, neurosurgeon Delhi, spine and brain India" />
 
@@ -16,8 +16,8 @@
 <!-- Open Graph Tags -->
 <meta property="og:type" content="profile" />
 <meta property="og:url" content="https://spineandbrainindia.com/about" />
-<meta property="og:title" content="About Dr. Arun Saroha | Best Neurosurgeon & Spine Surgeon in India" />
-<meta property="og:description" content="Meet Dr. Arun Saroha — India's leading neurosurgeon with 26+ years of experience, 9000+ successful surgeries at Max Hospital. MBBS, MS, MCh from PGIMER Chandigarh." />
+<meta property="og:title" content="About Dr. Arun Saroha | Neurosurgeon, Brain &amp; Spine Surgery" />
+<meta property="og:description" content="Dr. Arun Saroha is a neurosurgeon with 26+ years of experience. Read about his training, his work at Max Hospital and how to book." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 <meta property="profile:first_name" content="Arun" />
@@ -94,12 +94,6 @@
   },
   "telephone": "+91-78600-00705",
   "email": "drarunsaroha@gmail.com",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "bestRating": "5",
-    "reviewCount": "1045"
-  },
   "sameAs": [
     "https://www.youtube.com/channel/UCbz9yM8ctTflvFKerm_klAg",
     "https://www.facebook.com/spineandbrainindia",
@@ -144,13 +138,7 @@
     "latitude": "28.4613816",
     "longitude": "77.0747987"
   },
-  "telephone": "+91-78600-00705",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "reviewCount": "850"
-  }
+  "telephone": "+91-78600-00705"
 }
 </script>
 

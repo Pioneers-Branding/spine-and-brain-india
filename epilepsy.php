@@ -100,13 +100,7 @@
       {"@type": "PostalAddress", "streetAddress": "Plot No. 1, Sector 10, Dwarka", "addressLocality": "Delhi", "postalCode": "110075", "addressCountry": "IN"}
     ]
   },
-  "telephone": "+91-78600-00705",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "bestRating": "5",
-    "reviewCount": "1045"
-  }
+  "telephone": "+91-78600-00705"
 }
 </script>
 

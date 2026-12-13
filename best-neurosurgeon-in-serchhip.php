@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
   <title>Best Neurosurgeon in Serchhip Dr. Arun Saroha | Top Spine Expert</title>
   <meta name="description"
-    content="Looking for the best neurosurgeon in Serchhip? Dr. Arun Saroha at Max Hospital has 26+ years experience & 9000+ successful brain and spine surgeries. Book your appointment now!" />
+    content="Patients from Serchhip can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
   <meta name="keywords"
     content="best neurosurgeon in serchhip, top brain specialist in Serchhip, leading spine surgeon in Serchhip, neurosurgery expert Serchhip, neurology hospital, top neuro doctor in Serchhip, best neurologists in serchhip" />
 
@@ -48,14 +48,7 @@
   "name": "Best Neurosurgeon in Serchhip – Dr. Arun Saroha | Top Spine Expert",
   "image": "https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp",
   "description": "Consult Dr. Arun Saroha, one of the best neurosurgeons in Serchhip with 26+ years of expertise in brain & spine surgery. Book your appointment today!",
-  "brand": "Dr. Arun Saroha",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "worstRating": "1",
-    "ratingCount": "700"
-  }
+  "brand": "Dr. Arun Saroha"
 }
 </script>
 
@@ -1155,7 +1148,7 @@ document.getElementById("toggleLocationsState").addEventListener("click", functi
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/best-neurosurgeon-in-serchhip" />
 <meta property="og:title" content="Best Neurosurgeon in Serchhip Dr. Arun Saroha | Top Spine Expert" />
-<meta property="og:description" content="Consult Dr. Arun Saroha, one of the best neurosurgeons in Serchhip with 26+ years of expertise in brain &amp; spine surgery. Book your appointment today!" />
+<meta property="og:description" content="Patients from Serchhip can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -1169,11 +1162,6 @@ document.getElementById("toggleLocationsState").addEventListener("click", functi
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Serchhip",
@@ -1189,11 +1177,6 @@ document.getElementById("toggleLocationsState").addEventListener("click", functi
         "@type": "PostalAddress",
         "addressLocality": "Serchhip",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

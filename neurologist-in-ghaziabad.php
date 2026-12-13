@@ -7,7 +7,7 @@
         
 <title>Best Neurologist in Ghaziabad | Dr. Arun Saroha</title>
         
-<meta name="description" content="Consult the best neurologist in Ghaziabad - Dr. Arun Saroha at Max Hospital. Expert care for brain, spine and nerve disorders with 26+ years experience. Book appointment now!" />
+<meta name="description" content="Patients from Ghaziabad can consult Dr. Arun Saroha, neurosurgeon, about brain, spine and nerve conditions at Max Hospital." />
         
 <meta name="keywords" content="Best neurosurgeon in Ghaziabad, neurosurgeon in Ghaziabad, Spine Surgeon in Ghaziabad, Neurologist in Ghaziabad, Best Neurologist in Ghaziabad" />
 <link rel="canonical" href="https://spineandbrainindia.com/neurologist-in-ghaziabad" />
@@ -38,7 +38,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/neurologist-in-ghaziabad" />
 <meta property="og:title" content="Best Neurologist in Ghaziabad | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking the Best Neurologist in Ghaziabad? Dr. Arun Saroha is an expert in treating brain and spine disorders with over 26 years of experience and advanced care." />
+<meta property="og:description" content="Patients from Ghaziabad can consult Dr. Arun Saroha, neurosurgeon, about brain, spine and nerve conditions at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -52,11 +52,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Ghaziabad",
@@ -72,11 +67,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Ghaziabad",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

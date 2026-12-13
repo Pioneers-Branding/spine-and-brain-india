@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Is endoscopic spine surgery better than traditional spine surgery? A neurosurgeon compares benefits, risks, recovery time and who is really a candidate for each." />
+        <meta name="description" content="Is endoscopic spine surgery better than traditional spine surgery?" />
         <meta name="keywords" content="is endoscopic spine surgery better than traditional spine surgery, endoscopic spine surgery, minimally invasive spine surgery, open spine surgery, keyhole spine surgery, spine surgery recovery, Dr. Arun Saroha, spine surgeon India" />
 
         <title>Endoscopic vs Traditional Spine Surgery: Which Is Better? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/is-endoscopic-spine-surgery-better-than-traditional-spine-surgery/" />
 <meta property="og:title" content="Endoscopic vs Traditional Spine Surgery: Which Is Better? | Dr. Arun Saroha" />
-<meta property="og:description" content="A neurosurgeon compares endoscopic and traditional (open) spine surgery: the real benefits, the limitations, recovery time, and who each approach suits best." />
+<meta property="og:description" content="Is endoscopic spine surgery better than traditional spine surgery?" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/endoscopic%20surgery.webp" />
 <meta property="article:published_time" content="2026-07-31" />
 <meta property="article:modified_time" content="2026-07-31" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

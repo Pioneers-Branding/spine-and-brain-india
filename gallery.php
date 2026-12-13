@@ -3,10 +3,10 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="View gallery of Dr. Arun Saroha - India's leading neurosurgeon. See state-of-the-art facilities and successful patient journeys at Max Hospital. Explore now!" />
+        <meta name="description" content="Photos of Dr. Arun Saroha at work, at conferences and with the team at Max Hospital." />
         <meta name="keywords" content="" />
        
-        <title>Gallery</title>
+        <title>Photo Gallery | Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/gallery" />
         <description> </description>
         
@@ -19,8 +19,8 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/gallery" />
-<meta property="og:title" content="Gallery" />
-<meta property="og:description" content="" />
+<meta property="og:title" content="Photo Gallery | Dr. Arun Saroha" />
+<meta property="og:description" content="Photos of Dr. Arun Saroha at work, at conferences and with the team at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -34,11 +34,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -54,11 +49,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

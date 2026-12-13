@@ -7,7 +7,7 @@
         
 <title>Brachial Plexus Treatment in Jharkhand | Dr. Arun Saroha</title>
 
-<meta name="description" content="Need brachial plexus treatment in Jharkhand? Dr. Arun Saroha offers advanced nerve surgery to restore arm function. Expert care with proven results. Book consultation now!" />
+<meta name="description" content="Brachial plexus injury care for patients from Jharkhand: why timing matters, nerve tests and repair options, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/brachial-plexus-treatment-in-jharkhand" />
@@ -354,7 +354,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brachial-plexus-treatment-in-jharkhand" />
 <meta property="og:title" content="Brachial Plexus Treatment in Jharkhand | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking expert care for Brachial Plexus Treatment in Jharkhand? Dr. Arun Saroha offers surgical solutions for nerve injuries, and restoring function with expertise." />
+<meta property="og:description" content="Brachial plexus injury care for patients from Jharkhand: why timing matters, nerve tests and repair options, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -368,11 +368,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Jharkhand",
@@ -388,11 +383,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Jharkhand",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

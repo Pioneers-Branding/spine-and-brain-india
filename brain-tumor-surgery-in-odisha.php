@@ -7,7 +7,7 @@
         
 <title>Best Brain Tumor Surgery in Odisha | Dr. Arun Saroha</title>
         
-<meta name="description" content="Need expert brain tumor surgery in Odisha? Dr. Arun Saroha has performed 1000+ successful brain tumor surgeries with 85-95% success rate. Get advanced care. Consult today!" />
+<meta name="description" content="Brain tumor surgery for patients from Odisha: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="Brain Tumor Surgery in Odisha, Expert Brain Tumor Surgeon, Dr. Arun Saroha, Spine and Brain Surgery, Best Brain Tumor Surgery Care, Comprehensive Tumor Surgery" />
 <link rel="canonical" href="https://spineandbrainindia.com/brain-tumor-surgery-in-odisha" />
@@ -221,7 +221,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-odisha" />
 <meta property="og:title" content="Best Brain Tumor Surgery in Odisha | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking the best brain tumor surgery in Odisha? Dr. Arun Saroha offers advanced, precise brain tumor treatment focusing on successful outcomes." />
+<meta property="og:description" content="Brain tumor surgery for patients from Odisha: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -235,11 +235,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in Odisha with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -255,11 +250,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

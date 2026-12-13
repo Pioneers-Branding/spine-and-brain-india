@@ -7,7 +7,7 @@
 
 <title>Best Migraine Treatment in India | Dr. Arun Saroha | Expert Neurologist</title>
 
-<meta name="description" content="Expert migraine treatment in India by Dr. Arun Saroha. Advanced diagnosis and treatment for chronic migraines and headaches. 26+ years experience. Get relief. Consult now!" />
+<meta name="description" content="Migraine treatment in India by Dr. Arun Saroha. Advanced diagnosis and treatment for chronic migraines and headaches. 26+ years experience. Get relief." />
 
 <meta name="keywords" content="migraine treatment India, migraine specialist India, chronic migraine cure, migraine relief, CGRP inhibitors India, Botox for migraine" />
 <link rel="canonical" href="https://spineandbrainindia.com/migraine-treatment-in-India" />
@@ -406,7 +406,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/migraine-treatment-in-India" />
 <meta property="og:title" content="Best Migraine Treatment in India | Dr. Arun Saroha | Expert Neurologist" />
-<meta property="og:description" content="Advanced migraine treatment in India by Dr. Arun Saroha. Botox, CGRP inhibitors, neuromodulation for chronic migraines. 26+ years experience." />
+<meta property="og:description" content="Migraine treatment in India by Dr. Arun Saroha. Advanced diagnosis and treatment for chronic migraines and headaches. 26+ years experience. Get relief." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <meta name="twitter:card" content="summary_large_image" />
@@ -501,12 +501,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26 years of experience specializing in migraine and headache treatment, including Botox, CGRP inhibitors, and neuromodulation.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital, Press Enclave Road, Saket",
@@ -554,12 +548,6 @@
         "addressCountry": "IN"
       },
       "telephone": "+91-78600-00705",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "bestRating": "5",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "28.5274",

@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="What is the best treatment for sciatica? A neurosurgeon explains the treatments that actually work, from physiotherapy to injections to surgery, and when each is needed." />
+        <meta name="description" content="A neurosurgeon explains the treatments that actually work, from physiotherapy to injections to surgery, and when each is needed." />
         <meta name="keywords" content="what is the best treatment for sciatica, sciatica treatment, sciatic nerve pain relief, sciatica exercises, sciatica surgery, herniated disc sciatica, leg pain treatment, Dr. Arun Saroha, spine surgeon India" />
 
         <title>What Is the Best Treatment for Sciatica? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/what-is-the-best-treatment-for-sciatica/" />
 <meta property="og:title" content="What Is the Best Treatment for Sciatica? | Dr. Arun Saroha" />
-<meta property="og:description" content="A neurosurgeon explains the best treatment for sciatica, step by step: what works first, when injections help, and the signs that surgery is the right choice." />
+<meta property="og:description" content="A neurosurgeon explains the treatments that actually work, from physiotherapy to injections to surgery, and when each is needed." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/backoain_281724122_11zon.webp" />
 <meta property="article:published_time" content="2026-07-31" />
 <meta property="article:modified_time" content="2026-07-31" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

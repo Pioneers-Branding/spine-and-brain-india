@@ -7,7 +7,7 @@
         
 <title>Nerve Graft Surgery in Delhi | Dr Arun Saroha</title>
 
-<meta name="description" content="Seeking expert nerve graft surgery in India? Dr. Arun Saroha offers advanced nerve repair techniques to restore function after spinal cord injuries. Book consultation now!" />
+<meta name="description" content="Seeking expert nerve graft surgery in India? Dr. Arun Saroha offers advanced nerve repair techniques to restore function after spinal cord injuries." />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/nerve-graft-surgery-in-delhi" />

@@ -7,7 +7,7 @@
 
 <title>Best Headache Treatment in India | Dr. Arun Saroha | 26+ Years Experience</title>
 
-<meta name="description" content="Get expert headache treatment in India from Dr. Arun Saroha. Migraine, tension, cluster headaches treated with advanced techniques at Spine and Brain India. Book consultation now." />
+<meta name="description" content="Get expert headache treatment in India from Dr. Arun Saroha. Migraine, tension, cluster headaches treated with advanced techniques at Spine and Brain India." />
 
 <meta name="keywords" content="Best Headache Treatment in India, migraine treatment India, chronic headache specialist, tension headache relief, cluster headache treatment, headache doctor India, neurosurgeon headache, migraine specialist Delhi" />
 <link rel="canonical" href="https://spineandbrainindia.com/headache-treatment-in-India" />
@@ -406,7 +406,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/headache-treatment-in-India" />
 <meta property="og:title" content="Best Headache Treatment in India | Dr. Arun Saroha | 26+ Years Experience" />
-<meta property="og:description" content="Get expert headache treatment in India from Dr. Arun Saroha. Migraine, tension, cluster headaches treated with advanced techniques. Book consultation now." />
+<meta property="og:description" content="Get expert headache treatment in India from Dr. Arun Saroha. Migraine, tension, cluster headaches treated with advanced techniques at Spine and Brain India." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <meta name="twitter:card" content="summary_large_image" />
@@ -495,12 +495,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26 years of experience specializing in headache and migraine treatment.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital, Press Enclave Road, Saket",
@@ -540,12 +534,6 @@
         "addressCountry": "IN"
       },
       "telephone": "+91-78600-00705",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "bestRating": "5",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "28.5274",

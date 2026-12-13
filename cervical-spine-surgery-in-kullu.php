@@ -7,7 +7,7 @@
         
 <title>Expert Cervical Spine Surgery in Kullu - Dr. Arun Saroha, Leading Spine Specialist</title>
 
-<meta name="description" content="Get expert cervical spine surgery in Kullu by Dr. Arun Saroha, India's leading spine surgeon. Advanced treatment for neck pain, herniated discs and spinal stenosis. Book now!" />
+<meta name="description" content="Neck pain, slipped disc or numb hands? Cervical spine care for patients from Kullu: scans, options and surgery, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="Cervical Spine Surgery in Kullu, Cervical Spine Surgeon, Cervical Disc Surgery" />
 <link rel="canonical" href="https://spineandbrainindia.com/cervical-spine-surgery-in-himachal-pradesh" />
@@ -403,7 +403,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/cervical-spine-surgery-in-kullu" />
 <meta property="og:title" content="Expert Cervical Spine Surgery in Kullu - Dr. Arun Saroha, Leading Spine Specialist" />
-<meta property="og:description" content="Expert cervical spine surgery in Kullu with Dr. Arun Saroha, leading spine specialist offering advanced treatment for neck pain, herniated discs, and spinal stenosis." />
+<meta property="og:description" content="Neck pain, slipped disc or numb hands? Cervical spine care for patients from Kullu: scans, options and surgery, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -417,11 +417,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Kullu",
@@ -437,11 +432,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Kullu",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

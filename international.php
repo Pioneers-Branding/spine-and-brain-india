@@ -8,7 +8,7 @@
         <title>International Patients: Seek Expert Neurosurgery Care by Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/international" />
         
-        <meta name="description" content="International patients seeking world-class neurosurgery in India? Dr. Arun Saroha offers expert brain and spine surgery at Max Hospital. Affordable care, medical visa assistance. Book consultation!" />
+        <meta name="description" content="International patients seeking world-class neurosurgery in India? Dr. Arun Saroha offers expert brain and spine surgery at Max Hospital." />
         
         <meta name="keywords" content="International Patients, International Healthcare, International Patients Services, Dr. Arun Saroha, Spine and Brain Surgery" />
         
@@ -307,7 +307,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/international" />
 <meta property="og:title" content="International Patients: Seek Expert Neurosurgery Care by Dr. Arun Saroha" />
-<meta property="og:description" content="Spine and Brain India welcomes international patients seeking world-class neurosurgery . Explore our international patient services for expert neurosurgery care by Dr. Arun Saroha. Our international patients" />
+<meta property="og:description" content="International patients seeking world-class neurosurgery in India? Dr. Arun Saroha offers expert brain and spine surgery at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -321,11 +321,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -341,11 +336,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

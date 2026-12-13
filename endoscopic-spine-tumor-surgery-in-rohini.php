@@ -7,7 +7,7 @@
         
 <title>Endoscopic Spine Tumor Surgery in Rohini | Dr. Arun Saroha</title>
 
-<meta name="description" content="Seeking expert care for Endoscopic Spine Tumor Surgery in Rohini? Consult Dr. Arun Saroha for advanced, minimally invasive spine surgery with personalized care." />
+<meta name="description" content="Endoscopic spine tumor surgery for patients from Rohini: symptoms, MRI, how the operation is done and recovery, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/endoscopic-spine-tumor-surgery-in-rohini" />
@@ -420,7 +420,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/endoscopic-spine-tumor-surgery-in-rohini" />
 <meta property="og:title" content="Endoscopic Spine Tumor Surgery in Rohini | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking expert care for Endoscopic Spine Tumor Surgery in Rohini? Consult Dr. Arun Saroha for advanced, minimally invasive spine surgery with personalized care." />
+<meta property="og:description" content="Endoscopic spine tumor surgery for patients from Rohini: symptoms, MRI, how the operation is done and recovery, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -434,11 +434,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Rohini",
@@ -454,11 +449,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Rohini",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

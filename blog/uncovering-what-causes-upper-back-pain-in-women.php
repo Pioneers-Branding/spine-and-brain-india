@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="What causes upper back pain in women? From posture, bra fit and stress to pregnancy, fibromyalgia and osteoporosis - learn the causes, relief and red flags." />
+        <meta name="description" content="Back pain treatment for patients from Women: when exercise and medicines are enough, which scans help and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
         <meta name="keywords" content="upper back pain in women, causes of upper back pain, thoracic back pain, tech neck, bra fit back pain, pregnancy back pain, osteoporosis compression fracture, fibromyalgia in women, scoliosis, when to see a doctor upper back pain, Dr. Arun Saroha" />
 
         <title>What Causes Upper Back Pain in Women: Causes & Care | Dr. Arun Saroha</title>
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/uncovering-what-causes-upper-back-pain-in-women/" />
 <meta property="og:title" content="What Causes Upper Back Pain in Women: Causes & Care | Dr. Arun Saroha" />
-<meta property="og:description" content="What causes upper back pain in women? From posture, bra fit and stress to pregnancy, fibromyalgia and osteoporosis - learn the causes, relief and red flags." />
+<meta property="og:description" content="Back pain treatment for patients from Women: when exercise and medicines are enough, which scans help and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/backoain_281724122_11zon.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -71,11 +71,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

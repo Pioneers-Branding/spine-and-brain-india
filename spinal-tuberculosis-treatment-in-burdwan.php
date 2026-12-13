@@ -7,7 +7,7 @@
         
 <title>Spinal Tuberculosis Treatment in Burdwan | Dr Arun Saroha</title>
 
-<meta name="description" content="Expert spinal tuberculosis treatment in Burdwan by Dr. Arun Saroha. Advanced therapies and surgical care for optimal recovery. 26+ years experience. Book consultation today!" />
+<meta name="description" content="Spinal tuberculosis care for patients from Burdwan: early signs, tests, medicines and when surgery is needed, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/spinal-tuberculosis-treatment-in-burdwan" />
@@ -423,7 +423,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/spinal-tuberculosis-treatment-in-burdwan" />
 <meta property="og:title" content="Spinal Tuberculosis Treatment in Burdwan | Dr Arun Saroha" />
-<meta property="og:description" content="Receive expert spinal tuberculosis treatment in Burdwan with Dr. Arun Saroha, specializing in advanced therapies for optimal health outcomes." />
+<meta property="og:description" content="Spinal tuberculosis care for patients from Burdwan: early signs, tests, medicines and when surgery is needed, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -437,11 +437,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Burdwan",
@@ -457,11 +452,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Burdwan",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

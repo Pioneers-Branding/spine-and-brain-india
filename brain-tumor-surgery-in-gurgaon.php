@@ -7,7 +7,7 @@
 
 <title>Brain Tumor Surgery in Gurgaon | Dr. Arun Saroha | Max Hospital Sushant Lok</title>
 
-<meta name="description" content="Need expert brain tumor surgery in Gurgaon? Dr. Arun Saroha has performed 1000+ successful brain tumor surgeries with 85-95% success rate. Get advanced care. Consult today!" />
+<meta name="description" content="Brain tumor surgery for patients from Gurgaon: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
 <meta name="keywords" content="brain tumor surgery in Gurgaon, best brain tumor surgeon Gurgaon, neurosurgeon Gurgaon, brain tumor treatment Gurgaon, Max Hospital Gurgaon neurosurgery" />
 <link rel="canonical" href="https://spineandbrainindia.com/brain-tumor-surgery-in-gurgaon" />
@@ -244,7 +244,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-gurgaon" />
 <meta property="og:title" content="Brain Tumor Surgery in Gurgaon | Dr. Arun Saroha | Max Hospital Sushant Lok" />
-<meta property="og:description" content="Top brain tumor surgery in Gurgaon by Dr. Arun Saroha at Max Hospital Sushant Lok. 1000+ successful surgeries. Advanced minimally invasive techniques." />
+<meta property="og:description" content="Brain tumor surgery for patients from Gurgaon: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
@@ -286,12 +286,6 @@
         "addressRegion": "Haryana",
         "postalCode": "122001",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
       },
       "geo": {
         "@type": "GeoCoordinates",

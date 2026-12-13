@@ -4,15 +4,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <title>Top Neurosurgeon in India – Dr. Arun Saroha | 9000+ Successful Brain &amp; Spine Surgeries | Max Hospital</title>
+  <title>Dr. Arun Saroha | Brain &amp; Spine Surgeon | Spine and Brain India</title>
   <meta name="description"
-    content="Dr. Arun Saroha, a leading neurosurgeon in India with 26+ years' experience &amp; 9000+ successful brain &amp; spine surgeries at Max Hospital. Book a consultation." />
+    content="Dr. Arun Saroha is a neurosurgeon at Max Hospital with 26+ years of experience in brain and spine surgery. Book a consultation." />
 
   <!-- Open Graph Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://spineandbrainindia.com/" />
-  <meta property="og:title" content="Top Neurosurgeon in India – Dr. Arun Saroha | 9000+ Successful Brain &amp; Spine Surgeries | Max Hospital" />
-  <meta property="og:description" content="Looking for the #1 neurosurgeon in India? Dr. Arun Saroha offers 26+ years of expertise, 9000+ successful brain &amp; spine surgeries at Max Hospital. Get a consultation today!" />
+  <meta property="og:title" content="Dr. Arun Saroha | Brain &amp; Spine Surgeon | Spine and Brain India" />
+  <meta property="og:description" content="Dr. Arun Saroha is a neurosurgeon at Max Hospital with 26+ years of experience in brain and spine surgery. Book a consultation." />
   <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
   <!-- Geo Tags -->
@@ -1358,13 +1358,6 @@ document.getElementById('toggleLocations').addEventListener('click', function() 
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "MCh Neurosurgery"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "reviewCount": "1045"
-      },
       "address": [
         {
           "@type": "PostalAddress",
@@ -1409,13 +1402,6 @@ document.getElementById('toggleLocations').addEventListener('click', function() 
         "addressRegion": "Haryana",
         "postalCode": "122001",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "bestRating": "5",
-        "worstRating": "1",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

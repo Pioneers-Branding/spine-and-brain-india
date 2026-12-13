@@ -10,7 +10,7 @@
              nav links) resolve correctly from inside /blog/. Works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Read expert blogs on neurosurgery by Dr. Arun Saroha. Latest insights on brain surgery, spine surgery and neurological treatments in India. Stay informed. Explore now!" />
+        <meta name="description" content="Read expert blogs on neurosurgery by Dr. Arun Saroha. Latest insights on brain surgery, spine surgery and neurological treatments in India." />
         <meta name="keywords" content="" />
 
         <title>Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in India</title>
@@ -26,7 +26,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/" />
 <meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in India" />
-<meta property="og:description" content="" />
+<meta property="og:description" content="Read expert blogs on neurosurgery by Dr. Arun Saroha. Latest insights on brain surgery, spine surgery and neurological treatments in India." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -40,11 +40,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -60,11 +55,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

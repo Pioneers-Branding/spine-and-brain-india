@@ -7,7 +7,7 @@
 
 <title>Meningioma Surgery in India | Expert Removal by Dr. Arun Saroha</title>
 
-<meta name="description" content="Expert meningioma surgery in India by Dr. Arun Saroha. 90-95% success rate. Benign brain tumor removal at Max Hospital. &#8377;2.4L-4.8L cost. Book consultation." />
+<meta name="description" content="Meningioma surgery in India by Dr. Arun Saroha. Benign brain tumor removal at Max Hospital. &amp;#8377;2.4L-4.8L cost." />
 
 <meta name="keywords" content="meningioma surgery India, meningioma removal, benign brain tumor surgery India, meningioma treatment cost, meningioma surgeon India, Dr Arun Saroha meningioma" />
 <link rel="canonical" href="https://spineandbrainindia.com/meningioma-surgery-in-india" />
@@ -244,7 +244,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/meningioma-surgery-in-india" />
 <meta property="og:title" content="Meningioma Surgery in India | Expert Removal by Dr. Arun Saroha" />
-<meta property="og:description" content="Expert meningioma surgery in India by Dr. Arun Saroha. 90-95% success rate for Grade I meningioma removal. Affordable treatment at Max Hospital, Delhi NCR." />
+<meta property="og:description" content="Meningioma surgery in India by Dr. Arun Saroha. Benign brain tumor removal at Max Hospital. &amp;#8377;2.4L-4.8L cost." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
@@ -281,12 +281,6 @@
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in meningioma surgery, skull base surgery, and minimally invasive neurosurgery.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Meningioma Surgery", "Skull Base Meningioma Removal", "Convexity Meningioma", "Parasagittal Meningioma", "Sphenoid Wing Meningioma", "Craniotomy", "Minimally Invasive Neurosurgery", "Neuronavigation Surgery"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital",

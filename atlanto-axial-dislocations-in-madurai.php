@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Expert atlantoaxial dislocation treatment in Madurai by Dr. Arun Saroha. Advanced surgical solutions for spine stability and recovery. 26+ years experience. Book consultation now!" />
+        <meta name="description" content="Atlantoaxial dislocation care for patients from Madurai: warning signs in the neck, scans and stabilising surgery, with Dr. Arun Saroha, neurosurgeon." />
         <meta name="keywords" content="" />
         <link rel="canonical" href="https://spineandbrainindia.com/atlanto-axial-dislocations-in-madurai" />
        
@@ -413,7 +413,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/atlanto-axial-dislocations-in-madurai" />
 <meta property="og:title" content="Atlanto Axial Dislocations Treatment in Madurai | Dr Arun Saroha" />
-<meta property="og:description" content="Explore expert diagnosis and treatment options for Atlantoaxial Dislocation with Dr. Arun Saroha, a leading specialist in Madurai." />
+<meta property="og:description" content="Atlantoaxial dislocation care for patients from Madurai: warning signs in the neck, scans and stabilising surgery, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -427,11 +427,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Madurai",
@@ -447,11 +442,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Madurai",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

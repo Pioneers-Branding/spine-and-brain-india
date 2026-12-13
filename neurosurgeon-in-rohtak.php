@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 <title>Best Neurosurgeon in Rohtak – Dr. Arun Saroha | Top Spine Expert</title>
-<meta name="description" content="Consult the best neurosurgeon in Rohtak - Dr. Arun Saroha at Max Hospital. Expert brain and spine surgery with 9000+ successful procedures. Book appointment now!" />
+<meta name="description" content="Patients from Rohtak can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 
 <!-- Preload Critical Resources -->
 <link rel="preload" href="assets/video/sbi-banner.webp" as="image" type="image/webp">
@@ -30,14 +30,7 @@
   "name": "Best Neurosurgeon in India – Dr. Arun Saroha | Top Spine Expert",
   "image": "https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp",
   "description": "Consult Dr. Arun Saroha, one of the best neurosurgeons in India with 26+ years of expertise in brain & spine surgery. Book your appointment today!",
-  "brand": "Dr. Arun Saroha",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "worstRating": "1",
-    "ratingCount": "700"
-  }
+  "brand": "Dr. Arun Saroha"
 }
 </script>
     
@@ -988,7 +981,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/neurosurgeon-in-rohtak" />
 <meta property="og:title" content="Best Neurosurgeon in Rohtak – Dr. Arun Saroha | Top Spine Expert" />
-<meta property="og:description" content="Consult Dr. Arun Saroha, one of the best neurosurgeons in India with 26+ years of expertise in brain &amp; spine surgery. Book your appointment today!" />
+<meta property="og:description" content="Patients from Rohtak can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -1002,11 +995,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Rohtak",
@@ -1022,11 +1010,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Rohtak",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

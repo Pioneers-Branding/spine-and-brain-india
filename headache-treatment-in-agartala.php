@@ -7,7 +7,7 @@
         
 <title>Migraine Headache Treatment In Agartala | Dr. Arun Saroha</title>
         
-<meta name="description" content="Discover the best migraine Headache treatment in Agartala with Dr. Arun Saroha at Spine and Brain Agartala, ensuring Best Headache relief." />
+<meta name="description" content="Migraine and headache care for patients from Agartala: finding triggers, when a scan is needed and treatment options, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="Best Headache Treatment in Agartala" />
 <link rel="canonical" href="https://spineandbrainindia.com/headache-treatment-in-agartala" />
@@ -355,7 +355,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/headache-treatment-in-agartala" />
 <meta property="og:title" content="Migraine Headache Treatment In Agartala | Dr. Arun Saroha" />
-<meta property="og:description" content="Discover the best migraine Headache treatment in Agartala with Dr. Arun Saroha at Spine and Brain Agartala, ensuring Best Headache relief." />
+<meta property="og:description" content="Migraine and headache care for patients from Agartala: finding triggers, when a scan is needed and treatment options, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -369,11 +369,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in Agartala with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -389,11 +384,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

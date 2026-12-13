@@ -7,7 +7,7 @@
         <meta name="description" content="Expert nerve root compression treatment by Dr. Arun Saroha. Advanced minimally invasive spine surgery for lasting relief. 9000+ successful surgeries. Book consultation now!" />
         <meta name="keywords" content="" />
        
-        <title>Nerve Root Compression</title>
+        <title>Nerve Root Compression Treatment | Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/nerve-root-compression" />
 
 
@@ -19,8 +19,8 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/nerve-root-compression" />
-<meta property="og:title" content="Nerve Root Compression" />
-<meta property="og:description" content="" />
+<meta property="og:title" content="Nerve Root Compression Treatment | Dr. Arun Saroha" />
+<meta property="og:description" content="Expert nerve root compression treatment by Dr. Arun Saroha. Advanced minimally invasive spine surgery for lasting relief. 9000+ successful surgeries. Book consultation now!" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -34,11 +34,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -54,11 +49,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

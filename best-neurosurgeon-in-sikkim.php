@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
   <title>Best Neurosurgeon in Sikkim Dr. Arun Saroha | Top Spine Expert</title>
   <meta name="description"
-    content="Looking for the best neurosurgeon in Sikkim? Dr. Arun Saroha at Max Hospital has 26+ years experience & 9000+ successful brain and spine surgeries. Book your appointment now!" />
+    content="Patients from Sikkim can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
   <meta name="keywords"
     content="best neurosurgeon in sikkim, top brain specialist in Sikkim, leading spine surgeon in Sikkim, neurosurgery expert Sikkim, neurology hospital, top neuro doctor in Sikkim, best neurologists in sikkim" />
 
@@ -48,14 +48,7 @@
   "name": "Best Neurosurgeon in Sikkim – Dr. Arun Saroha | Top Spine Expert",
   "image": "https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp",
   "description": "Consult Dr. Arun Saroha, one of the best neurosurgeons in Sikkim with 26+ years of expertise in brain & spine surgery. Book your appointment today!",
-  "brand": "Dr. Arun Saroha",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "bestRating": "5",
-    "worstRating": "1",
-    "ratingCount": "700"
-  }
+  "brand": "Dr. Arun Saroha"
 }
 </script>
 
@@ -1151,7 +1144,7 @@ document.getElementById("toggleLocationsState").addEventListener("click", functi
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/best-neurosurgeon-in-sikkim" />
 <meta property="og:title" content="Best Neurosurgeon in Sikkim Dr. Arun Saroha | Top Spine Expert" />
-<meta property="og:description" content="Consult Dr. Arun Saroha, one of the best neurosurgeons in Sikkim with 26+ years of expertise in brain &amp; spine surgery. Book your appointment today!" />
+<meta property="og:description" content="Patients from Sikkim can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -1165,11 +1158,6 @@ document.getElementById("toggleLocationsState").addEventListener("click", functi
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Sikkim",
@@ -1185,11 +1173,6 @@ document.getElementById("toggleLocationsState").addEventListener("click", functi
         "@type": "PostalAddress",
         "addressLocality": "Sikkim",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

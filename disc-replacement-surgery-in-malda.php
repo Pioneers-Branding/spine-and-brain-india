@@ -7,7 +7,7 @@
         
 <title>Artificial Disc Replacement Surgery in Malda | Dr. Arun Saroha</title>
         
-<meta name="description" content="Get artificial disc replacement surgery in Malda by Dr. Arun Saroha. Minimally invasive techniques for lasting pain relief and restored mobility. 9000+ surgeries. Consult today!" />
+<meta name="description" content="Artificial disc replacement for patients from Malda: who it suits, how it differs from fusion and what recovery involves, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="Disc Replacement Surgery in Malda, Disc Replacement Surgeon, Best Disc Replacement Care" />
 <link rel="canonical" href="https://spineandbrainindia.com/disc-replacement-surgery-in-west-bengal" />
@@ -284,7 +284,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/disc-replacement-surgery-in-malda" />
 <meta property="og:title" content="Artificial Disc Replacement Surgery in Malda | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking Artificial Disc Replacement Surgery in Malda? Dr. Arun Saroha offers expert care with minimally invasive techniques, ensuring effective treatment." />
+<meta property="og:description" content="Artificial disc replacement for patients from Malda: who it suits, how it differs from fusion and what recovery involves, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -298,11 +298,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Malda",
@@ -318,11 +313,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Malda",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

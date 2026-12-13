@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Expert hydrocephalus treatment in Purnia by Dr. Arun Saroha. Advanced VP shunt surgery and endoscopic procedures with 9000+ successful surgeries. Consult today!" />
+        <meta name="description" content="Hydrocephalus care for patients from Purnia: symptoms by age, scans, VP shunt and endoscopic surgery, with Dr. Arun Saroha, neurosurgeon." />
         <meta name="keywords" content="" />
        
         <title>Dr. Arun Saroha: Best Neurosurgeon & Spine Surgeon in Purnia</title>
@@ -211,7 +211,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/hydrocephalus-treatment-in-purnia" />
 <meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in Purnia" />
-<meta property="og:description" content="" />
+<meta property="og:description" content="Hydrocephalus care for patients from Purnia: symptoms by age, scans, VP shunt and endoscopic surgery, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -225,11 +225,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in Purnia with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -245,11 +240,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

@@ -4,10 +4,10 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Expert spinal cord injury treatment by Dr. Arun Saroha. Advanced rehabilitation and surgical care. 9000+ successful surgeries. Get expert care. Consult now!" />
+        <meta name="description" content="Spinal cord injury treatment by Dr. Arun Saroha. Advanced rehabilitation and surgical care." />
         <meta name="keywords" content="" />
        
-        <title>Spinal Cord Injury</title>
+        <title>Spinal Cord Injury Treatment | Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/spinal-cord-injury" />
 
 
@@ -19,8 +19,8 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/spinal-cord-injury" />
-<meta property="og:title" content="Spinal Cord Injury" />
-<meta property="og:description" content="" />
+<meta property="og:title" content="Spinal Cord Injury Treatment | Dr. Arun Saroha" />
+<meta property="og:description" content="Spinal cord injury treatment by Dr. Arun Saroha. Advanced rehabilitation and surgical care." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -34,11 +34,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -54,11 +49,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

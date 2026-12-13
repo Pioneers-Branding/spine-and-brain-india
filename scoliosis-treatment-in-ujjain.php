@@ -7,7 +7,7 @@
         
         <title>Scoliosis Treatment in Ujjain | Dr. Arun Saroha</title>
         
-        <meta name="description" content="Expert scoliosis treatment in Ujjain by Dr. Arun Saroha. Advanced minimally invasive spine correction with 9000+ successful surgeries. Effective recovery. Book consultation!" />
+        <meta name="description" content="Scoliosis care for patients from Ujjain: how the curve is measured, when a brace is enough and when surgery is considered, with Dr. Arun Saroha, neurosurgeon." />
         
         <meta name="keywords" content="Scoliosis Treatment in Ujjain, Expert Scoliosis Specialist, Best Scoliosis Care" />
         <link rel="canonical" href="https://spineandbrainindia.com/scoliosis-treatment-in-madhya-pradesh" />
@@ -418,7 +418,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/scoliosis-treatment-in-ujjain" />
 <meta property="og:title" content="Scoliosis Treatment in Ujjain | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking expert scoliosis treatment in Ujjain? Dr. Arun Saroha offers advanced, personalized care with minimally invasive techniques for effective recovery." />
+<meta property="og:description" content="Scoliosis care for patients from Ujjain: how the curve is measured, when a brace is enough and when surgery is considered, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -432,11 +432,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Ujjain",
@@ -452,11 +447,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Ujjain",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

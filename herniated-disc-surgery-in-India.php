@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Need herniated disc surgery in India? Dr. Arun Saroha offers advanced minimally invasive spine surgery. 9000+ successful surgeries. Get lasting relief. Consult today!" />
+        <meta name="description" content="Need herniated disc surgery in India? Dr. Arun Saroha offers advanced minimally invasive spine surgery." />
         <meta name="keywords" content="" />
        
         <title>Herniated Disc Surgery in India | Dr. Arun Saroha</title>
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/herniated-disc-surgery-in-India" />
 <meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in India" />
-<meta property="og:description" content="" />
+<meta property="og:description" content="Need herniated disc surgery in India? Dr. Arun Saroha offers advanced minimally invasive spine surgery." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -34,11 +34,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -54,11 +49,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

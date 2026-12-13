@@ -7,7 +7,7 @@
         
 <title>Best Neurologist in Bahadurgarh | Dr. Arun Saroha</title>
         
-<meta name="description" content="Consult the best neurologist in Bahadurgarh - Dr. Arun Saroha at Max Hospital. Expert care for brain, spine and nerve disorders with 26+ years experience. Book appointment now!" />
+<meta name="description" content="Patients from Bahadurgarh can consult Dr. Arun Saroha, neurosurgeon, about brain, spine and nerve conditions at Max Hospital." />
         
 <meta name="keywords" content="Best neurosurgeon in Bahadurgarh, neurosurgeon in Bahadurgarh, Spine Surgeon in Bahadurgarh, Neurologist in Bahadurgarh, Best Neurologist in Bahadurgarh" />
 <link rel="canonical" href="https://spineandbrainindia.com/neurologist-in-bahadurgarh" />
@@ -38,7 +38,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/neurologist-in-bahadurgarh" />
 <meta property="og:title" content="Best Neurologist in Bahadurgarh | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking the Best Neurologist in Bahadurgarh? Dr. Arun Saroha is renowned for treating brain, spine, and neurological disorders with advanced care." />
+<meta property="og:description" content="Patients from Bahadurgarh can consult Dr. Arun Saroha, neurosurgeon, about brain, spine and nerve conditions at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -52,11 +52,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bahadurgarh",
@@ -72,11 +67,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Bahadurgarh",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

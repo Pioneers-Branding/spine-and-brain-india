@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Lower back pain in women has causes from period pain and pregnancy to disc problems. Learn how to tell them apart, easy self-care and the warning signs to never ignore." />
+        <meta name="description" content="Lower back pain in women has causes from period pain and pregnancy to disc problems." />
         <meta name="keywords" content="lower back pain in women, causes of back pain in females, period back pain, back pain during pregnancy, postpartum back pain, endometriosis back pain, PCOS back pain, postmenopausal osteoporosis, sciatica in women, pelvic floor back pain, when to worry about back pain, back pain treatment India, Dr. Arun Saroha" />
 
         <title>Lower Back Pain in Women: Causes &amp; Red Flags | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/lower-back-pain-in-women-common-causes-and-when-to-worry/" />
 <meta property="og:title" content="Lower Back Pain in Women: Causes &amp; Red Flags | Dr. Arun Saroha" />
-<meta property="og:description" content="Lower back pain in women has causes from period pain and pregnancy to disc problems. Learn how to tell them apart, easy self-care and the warning signs to never ignore." />
+<meta property="og:description" content="Lower back pain in women has causes from period pain and pregnancy to disc problems." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/shutterstock_133427678_11zon.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

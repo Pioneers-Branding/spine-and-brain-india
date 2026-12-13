@@ -7,7 +7,7 @@
         
 <title>Spinal Stenosis Surgery in Ladakh | Dr. Arun Saroha</title>
 
-<meta name="description" content="Need spinal stenosis surgery in Ladakh? Dr. Arun Saroha offers advanced minimally invasive techniques for effective relief and faster recovery. 26+ years experience. Book now!" />
+<meta name="description" content="Spinal stenosis care for patients from Ladakh: leg pain on walking, MRI, non-surgical options and decompression, with Dr. Arun Saroha, neurosurgeon." />
         
 <link rel="canonical" href="https://spineandbrainindia.com/spinal-stenosis-surgery-in-ladakh" />
         
@@ -421,7 +421,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/spinal-stenosis-surgery-in-ladakh" />
 <meta property="og:title" content="Spinal Stenosis Surgery in Ladakh | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking expert Spinal Stenosis Surgery in Ladakh? Dr. Arun Saroha offers advanced, minimally invasive techniques for effective relief and faster recovery." />
+<meta property="og:description" content="Spinal stenosis care for patients from Ladakh: leg pain on walking, MRI, non-surgical options and decompression, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -435,11 +435,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Ladakh",
@@ -455,11 +450,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Ladakh",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

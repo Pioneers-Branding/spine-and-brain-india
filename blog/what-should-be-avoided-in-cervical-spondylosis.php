@@ -8,7 +8,7 @@
              Internal links in this page are therefore absolute (start with /). -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Cervical spondylosis do&#039;s and don&#039;ts: avoid text-neck posture, heavy overhead lifting, risky yoga and bad pillows. Learn safer habits and when to see a doctor." />
+        <meta name="description" content="Cervical spondylosis do&amp;#039;s and don&amp;#039;ts: avoid text-neck posture, heavy overhead lifting, risky yoga and bad pillows." />
         <meta name="keywords" content="what to avoid in cervical spondylosis, cervical spondylosis do&#039;s and don&#039;ts, cervical spondylosis precautions, text neck, neck pain habits to avoid, pillow for cervical spondylosis, yoga to avoid cervical spondylosis, Dr Arun Saroha neurosurgeon" />
 
         <title>What to Avoid in Cervical Spondylosis: Do&#039;s and Don&#039;ts Guide</title>
@@ -23,7 +23,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/what-should-be-avoided-in-cervical-spondylosis/" />
 <meta property="og:title" content="What to Avoid in Cervical Spondylosis: Do&#039;s and Don&#039;ts Guide" />
-<meta property="og:description" content="Cervical spondylosis do&#039;s and don&#039;ts: avoid text-neck posture, heavy overhead lifting, risky yoga and bad pillows. Learn safer habits and when to see a doctor." />
+<meta property="og:description" content="Cervical spondylosis do&amp;#039;s and don&amp;#039;ts: avoid text-neck posture, heavy overhead lifting, risky yoga and bad pillows." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Cervical%20Spine%201.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -87,11 +87,6 @@
             "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
             "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
             "medicalSpecialty": "Neurosurgery",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "1045"
-            },
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "India",

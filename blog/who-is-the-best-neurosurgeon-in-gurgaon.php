@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Wondering who is the best neurosurgeon in Gurgaon? Learn how to choose the right neuro &amp; spine surgeon by qualifications, experience, sub-specialisation and outcomes." />
+        <meta name="description" content="Patients from Gurgaon can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
         <meta name="keywords" content="best neurosurgeon in Gurgaon, best neurosurgeon in Gurugram, top neuro and spine surgeon Gurgaon, how to choose a neurosurgeon, brain surgery Gurgaon, spine surgery Gurgaon, minimally invasive spine surgery, Max Hospital Gurugram neurosurgeon, Dr. Arun Saroha, neurosurgeon consultation India" />
 
         <title>Who Is the Best Neurosurgeon in Gurgaon? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/who-is-the-best-neurosurgeon-in-gurgaon/" />
 <meta property="og:title" content="Who Is the Best Neurosurgeon in Gurgaon? | Dr. Arun Saroha" />
-<meta property="og:description" content="Wondering who is the best neurosurgeon in Gurgaon? Learn how to choose the right neuro &amp; spine surgeon by qualifications, experience, sub-specialisation and outcomes." />
+<meta property="og:description" content="Patients from Gurgaon can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/resources/best-neurosurgeon-in-india.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

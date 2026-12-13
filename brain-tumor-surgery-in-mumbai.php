@@ -7,7 +7,7 @@
 
 <title>Brain Tumor Surgery in Mumbai | Expert Neurosurgeon Dr. Arun Saroha</title>
 
-<meta name="description" content="Need expert brain tumor surgery in Mumbai? Dr. Arun Saroha has performed 1000+ successful brain tumor surgeries with 85-95% success rate. Get advanced care. Consult today!" />
+<meta name="description" content="Brain tumor surgery for patients from Mumbai: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
 <meta name="keywords" content="brain tumor surgery Mumbai, brain tumor surgeon Mumbai, neurosurgeon Mumbai, brain tumor treatment Mumbai, brain surgery cost Mumbai" />
 <link rel="canonical" href="https://spineandbrainindia.com/brain-tumor-surgery-in-mumbai" />
@@ -242,7 +242,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-mumbai" />
 <meta property="og:title" content="Brain Tumor Surgery in Mumbai | Expert Neurosurgeon Dr. Arun Saroha" />
-<meta property="og:description" content="Affordable brain tumor surgery for Mumbai patients by Dr. Arun Saroha at Max Hospital Delhi NCR. 1000+ successful surgeries. 85-95% success rate. Book a consultation." />
+<meta property="og:description" content="Brain tumor surgery for patients from Mumbai: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
@@ -283,12 +283,6 @@
         "addressLocality": "Gurgaon",
         "addressRegion": "Haryana",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
       },
       "geo": {
         "@type": "GeoCoordinates",

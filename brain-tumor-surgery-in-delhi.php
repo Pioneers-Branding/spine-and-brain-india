@@ -7,7 +7,7 @@
 
 <title>Brain Tumor Surgery in Delhi | Best Neurosurgeon Dr. Arun Saroha | Max Hospital</title>
 
-<meta name="description" content="Need expert brain tumor surgery in Delhi? Dr. Arun Saroha has performed 1000+ successful brain tumor surgeries with 85-95% success rate. Get advanced care. Consult today!" />
+<meta name="description" content="Brain tumor surgery for patients from Delhi: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
 <meta name="keywords" content="brain tumor surgery in Delhi, best brain tumor surgeon Delhi, neurosurgeon Delhi, brain tumor treatment Delhi, brain tumor surgery cost Delhi" />
 <link rel="canonical" href="https://spineandbrainindia.com/brain-tumor-surgery-in-delhi" />
@@ -244,7 +244,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-delhi" />
 <meta property="og:title" content="Brain Tumor Surgery in Delhi | Best Neurosurgeon Dr. Arun Saroha | Max Hospital" />
-<meta property="og:description" content="Expert brain tumor surgery in Delhi by Dr. Arun Saroha at Max Hospital. 1000+ successful surgeries. 85-95% success rate. Affordable treatment options available." />
+<meta property="og:description" content="Brain tumor surgery for patients from Delhi: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
@@ -285,12 +285,6 @@
         "addressLocality": "Delhi",
         "addressRegion": "Delhi",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
       },
       "geo": {
         "@type": "GeoCoordinates",

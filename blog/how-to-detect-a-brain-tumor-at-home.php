@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Learn how to spot early warning signs of a brain tumor at home - headaches, seizures, vision changes, weakness. No home test can confirm it; only an MRI or CT can." />
+        <meta name="description" content="Learn how to spot early warning signs of a brain tumor at home - headaches, seizures, vision changes, weakness." />
         <meta name="keywords" content="how to detect a brain tumor at home, brain tumor symptoms, early signs of brain tumor, brain tumor headache, brain tumor warning signs, brain tumor first symptoms, seizures, vision changes, MRI brain tumor, brain tumor treatment in India, neurosurgeon in India, when to see a doctor for headache, Dr. Arun Saroha" />
 
         <title>Detect a Brain Tumor at Home: Early Signs | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/how-to-detect-a-brain-tumor-at-home/" />
 <meta property="og:title" content="Detect a Brain Tumor at Home: Early Signs | Dr. Arun Saroha" />
-<meta property="og:description" content="Learn how to spot early warning signs of a brain tumor at home - headaches, seizures, vision changes, weakness. No home test can confirm it; only an MRI or CT can." />
+<meta property="og:description" content="Learn how to spot early warning signs of a brain tumor at home - headaches, seizures, vision changes, weakness." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20Tumor%20Surgery.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

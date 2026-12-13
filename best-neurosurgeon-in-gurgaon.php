@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
   <title>Dr. Arun Saroha – Best Neurosurgeon in Gurgaon | 9000+ Surgeries | Max Hospital</title>
   <meta name="description"
-    content="Looking for the best neurosurgeon in Gurgaon? Dr. Arun Saroha at Max Hospital has 26+ years experience & 9000+ successful brain and spine surgeries. Book your appointment now!" />
+    content="Patients from Gurgaon can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
   <meta name="keywords"
     content="best neurosurgeon in delhi, top neurosurgeon delhi, brain surgeon delhi, spine surgeon delhi, dr arun saroha, neurosurgery delhi gurgaon" />
   <meta name="robots" content="index, follow" />
@@ -33,7 +33,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php" />
   <meta property="og:title" content="Dr. Arun Saroha – Best Neurosurgeon in Gurgaon | 9000+ Surgeries | Max Hospital" />
-  <meta property="og:description" content="Meet Dr. Arun Saroha — Gurgaon's leading neurosurgeon at Max Hospital with 26+ years & 9,000+ successful brain & spine surgeries. Book consultation today." />
+  <meta property="og:description" content="Patients from Gurgaon can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
   <meta property="og:image" content="https://spineandbrainindia.com/assets/img/drimg.webp" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -106,12 +106,6 @@
     "addressRegion": "Haryana",
     "postalCode": "122001",
     "addressCountry": "IN"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "bestRating": "5",
-    "reviewCount": "500"
   },
   "hasMap": "https://maps.google.com/?q=Max+Hospital+Gurugram+Sushant+Lok"
 }

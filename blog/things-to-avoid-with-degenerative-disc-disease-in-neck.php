@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Living with cervical degenerative disc disease? Learn which neck habits, sleep positions and activities to avoid, plus safer alternatives to protect discs." />
+        <meta name="description" content="Degenerative disc disease care for patients from Neck: exercise, medicines, injections and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
         <meta name="keywords" content="things to avoid with degenerative disc disease in neck, cervical degenerative disc disease, cervical DDD, neck disc wear, text neck, neck pain relief, cervical spine care, sleeping position for neck pain, cervical myelopathy, Dr. Arun Saroha, neurosurgeon India" />
 
         <title>Things to Avoid With Neck Disc Disease | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/things-to-avoid-with-degenerative-disc-disease-in-neck/" />
 <meta property="og:title" content="Things to Avoid With Neck Disc Disease | Dr. Arun Saroha" />
-<meta property="og:description" content="Living with cervical degenerative disc disease? Learn which neck habits, sleep positions and activities to avoid, plus safer alternatives to protect discs." />
+<meta property="og:description" content="Degenerative disc disease care for patients from Neck: exercise, medicines, injections and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Degenerated%20Disc%20Disease.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

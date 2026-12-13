@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Expert hydrocephalus treatment by Dr. Arun Saroha. Advanced VP shunt surgery and endoscopic procedures. 9000+ successful surgeries. Get expert care. Consult today!" />
+        <meta name="description" content="Hydrocephalus treatment by Dr. Arun Saroha. Advanced VP shunt surgery and endoscopic procedures." />
         <meta name="keywords" content="" />
        
         <title>Hydrocephalus Treatment | Dr. Arun Saroha</title>
@@ -211,7 +211,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/hydrocephalus" />
 <meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in India" />
-<meta property="og:description" content="" />
+<meta property="og:description" content="Hydrocephalus treatment by Dr. Arun Saroha. Advanced VP shunt surgery and endoscopic procedures." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -225,11 +225,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -245,11 +240,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Get the best cervical spondylosis treatment in Gurgaon by Dr. Arun Saroha. Advanced minimally invasive spine surgery for neck pain relief. 26+ years experience. Book now!" />
+        <meta name="description" content="Get cervical spondylosis treatment in Gurgaon by Dr. Arun Saroha. Advanced minimally invasive spine surgery for neck pain relief. 26+ years experience." />
         <meta name="keywords" content="" />
        
         <title>Best treatment cervical spondylosis in gurgaon</title>
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/best-treatment-cervical-spondylosis-in-gurgaon" />
 <meta property="og:title" content="Best treatment cervical spondylosis in gurgaon" />
-<meta property="og:description" content="" />
+<meta property="og:description" content="Get cervical spondylosis treatment in Gurgaon by Dr. Arun Saroha. Advanced minimally invasive spine surgery for neck pain relief. 26+ years experience." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -34,11 +34,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Gurgaon",
@@ -54,11 +49,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Gurgaon",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

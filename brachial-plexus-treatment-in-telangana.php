@@ -8,7 +8,7 @@
     <title>Brachial Plexus Treatment in Telangana | Dr. Arun Saroha</title>
 
     <meta name="description"
-        content="Need brachial plexus treatment in Telangana? Dr. Arun Saroha offers advanced nerve surgery to restore arm function. Expert care with proven results. Book consultation now!" />
+        content="Brachial plexus injury care for patients from Telangana: why timing matters, nerve tests and repair options, with Dr. Arun Saroha, neurosurgeon." />
 
     <meta name="keywords" content="" />
     <link rel="canonical" href="https://spineandbrainindia.com/brachial-plexus-treatment-in-telangana" />
@@ -371,11 +371,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Telangana",
@@ -391,11 +386,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Telangana",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

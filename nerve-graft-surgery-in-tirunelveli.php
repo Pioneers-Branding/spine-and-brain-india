@@ -7,7 +7,7 @@
         
 <title>Nerve Graft Surgery in Tirunelveli | Dr Arun Saroha</title>
 
-<meta name="description" content="Need nerve graft surgery in Tirunelveli? Dr. Arun Saroha offers advanced nerve repair techniques to restore function after injury. 26+ years expertise. Book consultation now!" />
+<meta name="description" content="Nerve graft surgery for patients from Tirunelveli: which injuries need it, how it is done and the long recovery, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/nerve-graft-surgery-in-tirunelveli" />
@@ -421,7 +421,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/nerve-graft-surgery-in-tirunelveli" />
 <meta property="og:title" content="Nerve Graft Surgery in Tirunelveli | Dr Arun Saroha" />
-<meta property="og:description" content="Seeking expert care for nerve graft surgery in Tirunelveli? Dr. Arun Saroha offers advanced nerve repair techniques to restore function after spinal cord injuries." />
+<meta property="og:description" content="Nerve graft surgery for patients from Tirunelveli: which injuries need it, how it is done and the long recovery, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -435,11 +435,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Tirunelveli",
@@ -455,11 +450,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Tirunelveli",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

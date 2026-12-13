@@ -7,7 +7,7 @@
 
 <title>CyberKnife vs Gamma Knife vs Surgery | Brain Tumor Treatment Comparison</title>
 
-<meta name="description" content="Compare CyberKnife, Gamma Knife &amp; open brain surgery for brain tumors. Success rates, costs, recovery time comparison. Expert guidance by Dr. Arun Saroha." />
+<meta name="description" content="Compare CyberKnife, Gamma Knife &amp; open brain surgery for brain tumors. Expert guidance by Dr. Arun Saroha." />
 
 <meta name="keywords" content="CyberKnife vs Gamma Knife, stereotactic radiosurgery comparison, brain tumor surgery options, CyberKnife India, Gamma Knife India, radiosurgery vs surgery" />
 <link rel="canonical" href="https://spineandbrainindia.com/cyberknife-vs-gamma-knife-vs-surgery" />
@@ -242,7 +242,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/cyberknife-vs-gamma-knife-vs-surgery" />
 <meta property="og:title" content="CyberKnife vs Gamma Knife vs Surgery | Brain Tumor Treatment Comparison" />
-<meta property="og:description" content="Compare CyberKnife, Gamma Knife &amp; open brain surgery for brain tumors. Success rates, costs, recovery time comparison. Expert guidance by Dr. Arun Saroha." />
+<meta property="og:description" content="Compare CyberKnife, Gamma Knife &amp; open brain surgery for brain tumors. Expert guidance by Dr. Arun Saroha." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 

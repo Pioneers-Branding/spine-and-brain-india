@@ -7,7 +7,7 @@
         
         <title>Degenerative Disc Disease Treatment in India | Degenerative Disc Treatment </title>
         
-        <meta name="description" content="Get degenerative disc disease treatment in India by Dr. Arun Saroha. Advanced non-surgical and surgical options including artificial disc replacement. Lasting relief. Book now!" />
+        <meta name="description" content="Degenerative disc disease care for patients from India: exercise, medicines, injections and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
         
         <meta name="keywords" content="Degenerative Disc Disease Treatment in India, Disc Disease Specialist" />
         <link rel="canonical" href="https://spineandbrainindia.com/degenerative-disc-disease-treatment-in-India" />
@@ -423,7 +423,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/degenerative-disc-disease-treatment-in-India" />
 <meta property="og:title" content="Degenerative Disc Disease Treatment in India | Degenerative Disc Treatment" />
-<meta property="og:description" content="Meet Dr. Arun Saroha a leading expert in Degenerative Disc Disease Treatment in India. Offering artificial discs for Degenerative Disc Surgery in India." />
+<meta property="og:description" content="Degenerative disc disease care for patients from India: exercise, medicines, injections and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -437,11 +437,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -457,11 +452,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

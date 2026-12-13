@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Can stress cause brain tumors? There is no proven link. A neurosurgeon explains the real causes, how stress affects your health, and warning signs to watch." />
+        <meta name="description" content="Can stress cause brain tumors? A neurosurgeon explains the real causes, how stress affects your health, and warning signs to watch." />
         <meta name="keywords" content="can stress cause brain tumors, does stress cause brain tumours, brain tumor causes, brain tumor risk factors, brain tumor symptoms, stress and brain health, brain tumor myths, ionising radiation brain tumor, brain tumor treatment India, neurosurgeon India, Dr. Arun Saroha, chronic stress management, brain tumour warning signs" />
 
         <title>Can Stress Cause Brain Tumors? The Facts | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/can-stress-cause-brain-tumors/" />
 <meta property="og:title" content="Can Stress Cause Brain Tumors? The Facts | Dr. Arun Saroha" />
-<meta property="og:description" content="Can stress cause brain tumors? There is no proven link. A neurosurgeon explains the real causes, how stress affects your health, and warning signs to watch." />
+<meta property="og:description" content="Can stress cause brain tumors? A neurosurgeon explains the real causes, how stress affects your health, and warning signs to watch." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/brain%20cancer.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

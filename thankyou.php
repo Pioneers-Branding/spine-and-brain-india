@@ -6,7 +6,7 @@
         <meta name="description" content="Thank you for choosing Spine and Brain India. Dr. Arun Saroha and team are committed to your neurological care. We will contact you shortly. Stay healthy!" />
         <meta name="keywords" content="" />
        
-        <title>Thankyou</title>
+        <title>Thank You | Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/thankyou" />
         
 
@@ -18,8 +18,8 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/thankyou" />
-<meta property="og:title" content="Thankyou" />
-<meta property="og:description" content="" />
+<meta property="og:title" content="Thank You | Dr. Arun Saroha" />
+<meta property="og:description" content="Thank you for choosing Spine and Brain India. Dr. Arun Saroha and team are committed to your neurological care. We will contact you shortly. Stay healthy!" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -33,11 +33,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -53,11 +48,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

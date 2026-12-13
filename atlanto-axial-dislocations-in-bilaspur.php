@@ -7,7 +7,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description"
-        content="Expert atlantoaxial dislocation treatment in Bilaspur by Dr. Arun Saroha. Advanced surgical solutions for spine stability and recovery. 26+ years experience. Book consultation now!" />
+        content="Atlantoaxial dislocation care for patients from Bilaspur: warning signs in the neck, scans and stabilising surgery, with Dr. Arun Saroha, neurosurgeon." />
     <meta name="keywords" content="" />
     <link rel="canonical" href="https://spineandbrainindia.com/atlanto-axial-dislocations-in-bilaspur" />
 
@@ -441,11 +441,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bilaspur",
@@ -461,11 +456,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Bilaspur",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

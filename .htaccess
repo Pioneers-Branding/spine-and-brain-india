@@ -2,6 +2,9 @@
 RewriteEngine On
 RewriteCond %{HTTPS} !on
 RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+# BP 14 Dec 2026: template demos, a site copy and one-off scripts are not pages
+RewriteRule ^(code|copy|analytics)(/|$) - [R=404,L]
+RewriteRule ^(add_[a-z_]+|old\ sitemap)\.(php|xml)$ - [R=404,L]
 
 ﻿Options -MultiViews
 RewriteEngine On
@@ -78,3 +81,7 @@ RewriteRule ^hydrocephalus-treatment-in-india/?$ /hydrocephalus [R=301,L,NC]
 # php -- BEGIN cPanel-generated handler, do not edit
 # This domain inherits the “PHP” package.
 # php -- END cPanel-generated handler, do not edit
+
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>

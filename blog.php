@@ -13,7 +13,7 @@ exit;
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Read expert blogs on neurosurgery by Dr. Arun Saroha. Latest insights on brain surgery, spine surgery and neurological treatments in India. Stay informed. Explore now!" />
+        <meta name="description" content="Articles on brain, spine and nerve conditions by Dr. Arun Saroha: symptoms, scans, treatment choices and recovery in plain language." />
         <meta name="keywords" content="" />
        
         <title>Dr. Arun Saroha: Best Neurosurgeon & Spine Surgeon in India</title>
@@ -45,7 +45,7 @@ exit;
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog" />
 <meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in India" />
-<meta property="og:description" content="" />
+<meta property="og:description" content="Articles on brain, spine and nerve conditions by Dr. Arun Saroha: symptoms, scans, treatment choices and recovery in plain language." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -59,11 +59,6 @@ exit;
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -79,11 +74,6 @@ exit;
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

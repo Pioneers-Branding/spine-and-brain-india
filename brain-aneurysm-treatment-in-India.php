@@ -7,7 +7,7 @@
         
 <title>Brain Aneurysm Treatment in India | Dr. Arun Saroha</title>
         
-<meta name="description" content="Need expert brain aneurysm treatment in India? Dr. Arun Saroha offers advanced aneurysm clipping and coiling with high success rate. 26+ years experience. Consult today!" />
+<meta name="description" content="Need expert brain aneurysm treatment in India? Dr. Arun Saroha offers advanced aneurysm clipping and coiling with high success rate. 26+ years experience." />
         
         <meta name="keywords" content="Brain Aneurysm Treatment in India, Brain Aneurysm Specialist" />
         <link rel="canonical" href="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India" />
@@ -229,7 +229,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India" />
 <meta property="og:title" content="Brain Aneurysm Treatment in India | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking expert care for brain aneurysm treatment in India? Dr. Arun Saroha offers advanced solutions to treat brain aneurysms with precision and care safely." />
+<meta property="og:description" content="Need expert brain aneurysm treatment in India? Dr. Arun Saroha offers advanced aneurysm clipping and coiling with high success rate. 26+ years experience." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -243,11 +243,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -263,11 +258,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

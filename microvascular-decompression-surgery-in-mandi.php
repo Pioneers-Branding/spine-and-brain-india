@@ -8,7 +8,7 @@
 <title>Microvascular Decompression Surgery in Mandi | Cost of MVD Surgery
 </title>
 
-<meta name="description" content="Expert microvascular decompression surgery in Mandi by Dr. Arun Saroha. Advanced treatment for trigeminal neuralgia and nerve compression. 9000+ surgeries. Consult now!" />
+<meta name="description" content="Microvascular decompression for trigeminal neuralgia: who it suits, how it is done and recovery, for patients from Mandi, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/microvascular-decompression-surgery-in-mandi" />
@@ -290,7 +290,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/microvascular-decompression-surgery-in-mandi" />
 <meta property="og:title" content="Microvascular Decompression Surgery in Mandi | Cost of MVD Surgery" />
-<meta property="og:description" content="Dr. Arun Saroha provides the best Microvascular Decompression Surgery in Mandi. Learn about the cost and options for Microvascular Decompression Surgery." />
+<meta property="og:description" content="Microvascular decompression for trigeminal neuralgia: who it suits, how it is done and recovery, for patients from Mandi, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -304,11 +304,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Mandi",
@@ -324,11 +319,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Mandi",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

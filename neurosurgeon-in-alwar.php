@@ -7,7 +7,7 @@
         
 <title>Best Neurosurgeon in Alwar | Dr. Arun Saroha</title>
         
-<meta name="description" content="Consult the best neurosurgeon in Alwar - Dr. Arun Saroha at Max Hospital. Expert brain and spine surgery with 9000+ successful procedures. Book appointment now!" />
+<meta name="description" content="Patients from Alwar can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
         
 <meta name="keywords" content="Best neurosurgeon in Alwar, neurosurgeon in Alwar, Spine Surgeon in Alwar" />
 <link rel="canonical" href="https://spineandbrainindia.com/neurosurgeon-in-alwar" />
@@ -38,7 +38,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/neurosurgeon-in-alwar" />
 <meta property="og:title" content="Best Neurosurgeon in Alwar | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking the best neurosurgeon in Alwar? Dr. Arun Saroha offers expert care for brain &amp; spine conditions, utilizing advanced techniques for effective treatments" />
+<meta property="og:description" content="Patients from Alwar can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -52,11 +52,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Alwar",
@@ -72,11 +67,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Alwar",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

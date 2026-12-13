@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="What is the best treatment for cervical spondylosis? A stepwise, specialist guide from physiotherapy and medication to injections and surgery, matched to your severity." />
+        <meta name="description" content="A stepwise, specialist guide from physiotherapy and medication to injections and surgery, matched to your severity." />
         <meta name="keywords" content="best treatment for cervical spondylosis, cervical spondylosis treatment, cervical spondylosis physiotherapy, cervical spondylosis exercises, neck arthritis treatment, cervical radiculopathy treatment, epidural steroid injection neck, cervical spine surgery in India, ACDF, artificial disc replacement, cervical myelopathy, neck pain treatment, Dr. Arun Saroha, spine specialist India" />
 
         <title>Best Treatment for Cervical Spondylosis | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/what-is-the-best-treatment-for-cervical-spondylosis/" />
 <meta property="og:title" content="Best Treatment for Cervical Spondylosis | Dr. Arun Saroha" />
-<meta property="og:description" content="What is the best treatment for cervical spondylosis? A stepwise, specialist guide from physiotherapy and medication to injections and surgery, matched to your severity." />
+<meta property="og:description" content="A stepwise, specialist guide from physiotherapy and medication to injections and surgery, matched to your severity." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Cervical%20Spine%201.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

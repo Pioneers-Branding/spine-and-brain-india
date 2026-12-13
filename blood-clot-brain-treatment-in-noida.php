@@ -7,7 +7,7 @@
         
 <title>Blood Clot Brain Treatment in Noida | Dr. Arun Saroha</title>
          
-<meta name="description" content="Seeking blood clot brain treatment in Noida? Dr. Arun Saroha specializes in advanced brain clot removal and treatment with 26+ years expertise. Get emergency care. Consult now!" />
+<meta name="description" content="Blood clot in the brain: warning signs, why hours matter, scans and surgery, for patients from Noida, with Dr. Arun Saroha, neurosurgeon." />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/blood-clot-brain-treatment-in-noida" />
@@ -359,7 +359,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/blood-clot-brain-treatment-in-noida" />
 <meta property="og:title" content="Blood Clot Brain Treatment in Noida | Dr. Arun Saroha" />
-<meta property="og:description" content="Looking for expert Blood Clot Brain Treatment in Noida? Dr. Arun Saroha specializes in advanced treatments &amp; surgeries to provide optimal care for brain clots." />
+<meta property="og:description" content="Blood clot in the brain: warning signs, why hours matter, scans and surgery, for patients from Noida, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -373,11 +373,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in Noida with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Noida",
@@ -393,11 +388,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Noida",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

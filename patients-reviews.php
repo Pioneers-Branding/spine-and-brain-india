@@ -6,7 +6,7 @@
         <title>Patients Reviews - Dr.Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/patients-reviews" />
         
-        <meta name="description" content="Read patient reviews and testimonials for Dr. Arun Saroha - India's top neurosurgeon. 9000+ successful surgeries and happy patients. See their stories!" />
+        <meta name="description" content="Read patient reviews and testimonials for Dr. Arun Saroha - India's neurosurgeon. See their stories!" />
         <meta name="keywords" content="" />
        
         
@@ -21,7 +21,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/patients-reviews" />
 <meta property="og:title" content="Patients Reviews - Dr.Arun Saroha" />
-<meta property="og:description" content="Discover inspiring Patients Reviews, Dr. Arun Saroha. Real stories of exceptional brain and spine care at Spine and Brain India." />
+<meta property="og:description" content="Read patient reviews and testimonials for Dr. Arun Saroha - India's neurosurgeon. See their stories!" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -35,11 +35,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -55,11 +50,6 @@
         "@type": "PostalAddress",
         "addressLocality": "India",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

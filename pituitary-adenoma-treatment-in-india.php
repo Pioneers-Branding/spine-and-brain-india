@@ -7,7 +7,7 @@
 
 <title>Pituitary Adenoma Treatment in India | Endoscopic Surgery by Dr. Arun Saroha</title>
 
-<meta name="description" content="Expert pituitary adenoma treatment in India by Dr. Arun Saroha. Advanced endoscopic skull base surgery. 1000+ successful brain surgeries. Consult today!" />
+<meta name="description" content="Pituitary adenoma treatment in India by Dr. Arun Saroha. Advanced endoscopic skull base surgery." />
 
 <meta name="keywords" content="pituitary adenoma treatment India, pituitary tumor surgery, endoscopic transsphenoidal surgery India, pituitary adenoma surgeon, pituitary gland tumor treatment, Dr Arun Saroha pituitary" />
 <link rel="canonical" href="https://spineandbrainindia.com/pituitary-adenoma-treatment-in-india" />
@@ -244,7 +244,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/pituitary-adenoma-treatment-in-india" />
 <meta property="og:title" content="Pituitary Adenoma Treatment in India | Endoscopic Surgery by Dr. Arun Saroha" />
-<meta property="og:description" content="Expert pituitary adenoma treatment in India by Dr. Arun Saroha. Minimally invasive endoscopic transsphenoidal surgery. 90%+ success rate. No visible scar." />
+<meta property="og:description" content="Pituitary adenoma treatment in India by Dr. Arun Saroha. Advanced endoscopic skull base surgery." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
@@ -305,12 +305,6 @@
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in endoscopic pituitary surgery, brain tumor surgery, and minimally invasive neurosurgery.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Pituitary Adenoma Surgery", "Endoscopic Transsphenoidal Surgery", "Brain Tumor Surgery", "Minimally Invasive Neurosurgery", "Neuro-Oncology", "Skull Base Surgery"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital",

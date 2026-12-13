@@ -7,7 +7,7 @@
 
 <title>Brain Tumor Surgery in India | Expert Neurosurgeon Dr. Arun Saroha</title>
 
-<meta name="description" content="Need expert brain tumor surgery in India? Dr. Arun Saroha has performed 1000+ successful brain tumor surgeries with 85-95% success rate. Get advanced care. Consult today!" />
+<meta name="description" content="Brain tumor surgery for patients from India: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
 <meta name="keywords" content="brain tumor surgery in India, brain tumor removal, best neurosurgeon Delhi, brain tumor treatment, affordable brain tumor surgery, minimally invasive brain surgery, Dr. Arun Saroha, glioblastoma treatment india, meningioma surgery india, pituitary adenoma surgery, brain tumor surgery cost india, craniotomy india" />
 <link rel="canonical" href="https://spineandbrainindia.com/brain-tumor-surgery-in-India" />
@@ -240,7 +240,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-India" />
 <meta property="og:title" content="Brain Tumor Surgery in India | Expert Neurosurgeon Dr. Arun Saroha" />
-<meta property="og:description" content="World-class brain tumor surgery in India by Dr. Arun Saroha. 1000+ successful surgeries. 85-95% success rate. Minimally invasive options available." />
+<meta property="og:description" content="Brain tumor surgery for patients from India: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
@@ -277,12 +277,6 @@
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Brain Tumor Surgery", "Craniotomy", "Minimally Invasive Neurosurgery", "Meningioma Removal", "Glioblastoma Treatment", "Pituitary Adenoma Surgery", "Neuronavigation Surgery", "Endoscopic Brain Surgery"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital",
@@ -306,12 +300,6 @@
         "addressLocality": "Gurgaon",
         "addressRegion": "Haryana",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "bestRating": "5",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

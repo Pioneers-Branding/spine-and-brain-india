@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Get degenerative disc disease treatment in Gurgaon by Dr. Arun Saroha. Advanced surgical and non-surgical options. Lasting relief. 9000+ surgeries. Book now!" />
+        <meta name="description" content="Degenerative disc disease care for patients from Gurgaon: exercise, medicines, injections and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
         <meta name="keywords" content="" />
        
         <title>Dr. Arun Saroha: Best Neurosurgeon & Spine Surgeon in Gurgaon</title>
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/degenerative-disc-disease-treatment-in-gurgaon" />
 <meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in Gurgaon" />
-<meta property="og:description" content="" />
+<meta property="og:description" content="Degenerative disc disease care for patients from Gurgaon: exercise, medicines, injections and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -34,11 +34,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Gurgaon",
@@ -54,11 +49,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Gurgaon",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",

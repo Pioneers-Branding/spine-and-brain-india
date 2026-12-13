@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Brain tumor treatment success rates depend on tumor type, grade and location. A neurosurgeon explains survival statistics, benign vs malignant outcomes and what improves results." />
+        <meta name="description" content="A neurosurgeon explains survival statistics, benign vs malignant outcomes and what improves results." />
         <meta name="keywords" content="brain tumor treatment success rate, brain tumor survival rate, brain tumor statistics, benign brain tumor survival, glioblastoma survival rate, meningioma survival rate, malignant brain tumor outcomes, brain tumor surgery success rate, brain tumor treatment in India, 5-year survival brain tumor, neurosurgeon, Dr. Arun Saroha" />
 
         <title>Brain Tumor Treatment Success Rate: Latest Statistics &amp; Outcomes | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/brain-tumor-treatment-success-rate-latest-statistics-outcomes/" />
 <meta property="og:title" content="Brain Tumor Treatment Success Rate: Latest Statistics &amp; Outcomes | Dr. Arun Saroha" />
-<meta property="og:description" content="How brain tumor treatment success and survival rates vary by tumor type, grade and location, what improves outcomes, and how modern treatment has raised results." />
+<meta property="og:description" content="A neurosurgeon explains survival statistics, benign vs malignant outcomes and what improves results." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20tumor%20surgery_11zon.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -76,11 +76,6 @@
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",

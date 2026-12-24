@@ -372,6 +372,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/symptoms-of-slipped-disc-in-lower-back/">Symptoms of a Slipped Disc in the Lower Back</a></li>
                             <li><a href="/blog/when-does-back-pain-require-surgery/">When Does Back Pain Require Surgery?</a></li>
                             <li><a href="/blog/what-is-the-best-treatment-for-sciatica/">What Is the Best Treatment for Sciatica?</a></li>
+                            <li><a href="/blog/back-pain-from-riding-on-potholes-in-monsoon/">Back Pain From Riding a Bike or Scooter on Potholed Roads in the Monsoon</a></li>
                 </ul>
             </div>
         </div>

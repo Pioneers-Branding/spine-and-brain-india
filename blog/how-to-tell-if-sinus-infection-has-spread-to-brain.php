@@ -437,6 +437,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon</a></li>
                             <li><a href="/blog/brain-stroke-symptoms/">Brain Stroke Symptoms: How to Recognise a Stroke Fast (BE-FAST)</a></li>
                             <li><a href="/blog/brain-tumor-symptoms-most-patients-miss-until-its-too-late-early-warning-guide/">Brain Tumor Symptoms Most Patients Miss Until It&#039;s Too Late: An Early Warning Guide</a></li>
+                            <li><a href="/blog/monsoon-fever-with-headache-and-stiff-neck/">Monsoon Fever With Headache and Stiff Neck: Is It Dengue, Flu or Meningitis?</a></li>
                 </ul>
             </div>
         </div>

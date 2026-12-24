@@ -434,6 +434,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/what-are-the-symptoms-of-brain-hemorrhage/">What Are the Symptoms of a Brain Hemorrhage? Warning Signs You Should Never Ignore</a></li>
                             <li><a href="/blog/what-are-the-symptoms-of-brain-tumor/">What Are the Symptoms of a Brain Tumor? A Complete Guide</a></li>
                             <li><a href="/blog/are-all-brain-tumors-cancerous/">Are All Brain Tumors Cancerous? Benign vs. Malignant Explained</a></li>
+                            <li><a href="/blog/why-stroke-risk-rises-in-winter/">Why Stroke Risk Can Rise in Winter and How to Protect Your Family</a></li>
                 </ul>
             </div>
         </div>

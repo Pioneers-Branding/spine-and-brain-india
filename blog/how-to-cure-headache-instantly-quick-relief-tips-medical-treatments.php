@@ -417,6 +417,8 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/can-cervical-spondylosis-affect-the-brain-key-medical-facts/">Can Cervical Spondylosis Affect the Brain? Key Medical Facts</a></li>
                             <li><a href="/blog/can-cold-cause-headache-causes-symptoms-when-to-worry/">Can a Cold Cause Headache? Causes, Symptoms &amp;amp; When to Worry</a></li>
                             <li><a href="/blog/easy-tips-to-avoid-back-pain-quickly/">Easy Tips to Avoid Back Pain Quickly: A Neurosurgeon&#039;s Guide</a></li>
+                            <li><a href="/blog/summer-headache-heat-and-dehydration/">Summer Headache: Is It Heat, Dehydration or Migraine?</a></li>
+                            <li><a href="/blog/fasting-headache-navratri-karwa-chauth/">Fasting Headache During Navratri or Karwa Chauth: Prevention and Safe Relief</a></li>
                 </ul>
             </div>
         </div>

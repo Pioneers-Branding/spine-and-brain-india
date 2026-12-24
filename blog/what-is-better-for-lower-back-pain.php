@@ -382,6 +382,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/what-is-the-best-treatment-for-lower-back-pain/">What Is the Best Treatment for Lower Back Pain?</a></li>
                             <li><a href="/blog/back-pain-in-the-morning/">Back Pain in the Morning: Why It Happens and How to Fix It</a></li>
                             <li><a href="/blog/easy-tips-to-avoid-back-pain-quickly/">Easy Tips to Avoid Back Pain Quickly: A Neurosurgeon&#039;s Guide</a></li>
+                            <li><a href="/blog/back-pain-after-starting-exercise-in-spring/">Back Pain After Restarting Exercise in Spring? How to Return Safely</a></li>
                 </ul>
             </div>
         </div>

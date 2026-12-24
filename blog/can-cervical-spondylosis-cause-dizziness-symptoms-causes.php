@@ -430,6 +430,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/cervical-pain-causes-symptoms-expert-treatment-options/">Cervical Pain: Causes, Symptoms and Expert Treatment Options</a></li>
                             <li><a href="/blog/can-cervical-spondylosis-affect-the-brain-key-medical-facts/">Can Cervical Spondylosis Affect the Brain? Key Medical Facts</a></li>
                             <li><a href="/blog/can-cervical-spondylosis-be-cured-recovery-treatment-guide/">Can Cervical Spondylosis Be Cured? A Recovery and Treatment Guide</a></li>
+                            <li><a href="/blog/numb-hands-and-feet-in-winter/">Numb Hands and Feet in Winter: Just the Cold or a Nerve Problem?</a></li>
                 </ul>
             </div>
         </div>

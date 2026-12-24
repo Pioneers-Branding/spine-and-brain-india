@@ -105,6 +105,64 @@
                 <div class="w-100 pt-110 pb-180">
                     <div class="container">
 
+<!-- seasonal-index -->
+<style>/* theme hides links inside .news-img3 (meant for a hover icon); here the link holds the thumbnail */
+.news-wrap3 .news-img3 > a, .news-wrap3 .news-box3:hover .news-img3 > a { position: static; display: block; opacity: 1; visibility: visible; transform: none; }
+.news-wrap3 .news-img3 img { aspect-ratio: 16 / 9; object-fit: cover; height: auto; }
+.news-wrap3 .news-box3:hover .news-img3:before { opacity: 0; }
+</style>
+<div class="w-100" style="background:#f6f8fb; border-radius:12px; padding:28px; margin-bottom:44px;">
+<h2 style="font-size:26px; color:#16243e; margin-bottom:6px;">Seasonal Health Guides</h2>
+<p style="margin-bottom:20px;">Back, neck, headache and brain health problems that tend to appear at certain times of the year.</p>
+<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px;">
+<div><h3 style="font-size:18px; color:#16243e; margin-bottom:2px;">Winter</h3><p style="font-size:14px; margin-bottom:8px;">December to February</p>
+<ul class="list-unstyled mb-0">
+<li style="margin-bottom:6px;"><a href="/blog/why-back-pain-gets-worse-in-winter/">Why Back Pain Gets Worse in Winter</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/stiff-neck-on-winter-mornings/">Stiff Neck on Winter Mornings</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/why-stroke-risk-rises-in-winter/">Stroke Risk in Winter</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/headache-from-room-heater-in-winter/">Headache From a Room Heater</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/sciatica-pain-worse-in-cold-weather/">Sciatica in Cold Weather</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/facial-pain-in-cold-wind-trigeminal-neuralgia/">Facial Pain in Cold Wind</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/numb-hands-and-feet-in-winter/">Numb Hands and Feet in Winter</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/winter-fog-road-accidents-head-injury/">Head Injury in Fog Accidents</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/vitamin-d-deficiency-back-pain-in-winter/">Vitamin D and Winter Back Pain</a></li>
+</ul></div>
+<div><h3 style="font-size:18px; color:#16243e; margin-bottom:2px;">Spring and Holi</h3><p style="font-size:14px; margin-bottom:8px;">February to April</p>
+<ul class="list-unstyled mb-0">
+<li style="margin-bottom:6px;"><a href="/blog/holi-neck-and-back-injury-safety/">Holi: Protect Your Neck and Back</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/migraine-when-the-weather-changes-in-spring/">Migraine When the Weather Changes</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/exam-season-headache-and-neck-pain-in-students/">Exam Season Headache and Neck Pain</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/back-pain-after-starting-exercise-in-spring/">Back Pain After Restarting Exercise</a></li>
+</ul></div>
+<div><h3 style="font-size:18px; color:#16243e; margin-bottom:2px;">Summer</h3><p style="font-size:14px; margin-bottom:8px;">April to June</p>
+<ul class="list-unstyled mb-0">
+<li style="margin-bottom:6px;"><a href="/blog/summer-headache-heat-and-dehydration/">Summer Headache and Dehydration</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/heat-stroke-vs-brain-stroke/">Heat Stroke vs Brain Stroke</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/neck-pain-from-ac-air/">Neck Pain From AC Air</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/back-pain-on-long-summer-journeys/">Back Pain on Long Journeys</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/muscle-cramps-and-back-spasms-in-summer/">Summer Cramps and Back Spasms</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/swimming-and-diving-neck-injury-safety/">Diving and Neck Injury Safety</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/heavy-school-bag-back-pain-in-children/">Heavy School Bag and Back Pain</a></li>
+</ul></div>
+<div><h3 style="font-size:18px; color:#16243e; margin-bottom:2px;">Monsoon</h3><p style="font-size:14px; margin-bottom:8px;">July to September</p>
+<ul class="list-unstyled mb-0">
+<li style="margin-bottom:6px;"><a href="/blog/does-rainy-weather-make-back-pain-worse/">Does Rain Make Back Pain Worse?</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/slipped-and-fell-in-the-rain-spine-injury-signs/">Slipped in the Rain? Spine Checks</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/monsoon-migraine-humidity-and-pressure-changes/">Monsoon Migraine</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/back-pain-from-riding-on-potholes-in-monsoon/">Back Pain From Potholes</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/monsoon-fever-with-headache-and-stiff-neck/">Monsoon Fever, Headache, Stiff Neck</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/seizures-and-raw-vegetables-neurocysticercosis/">Seizures and Unwashed Vegetables</a></li>
+</ul></div>
+<div><h3 style="font-size:18px; color:#16243e; margin-bottom:2px;">Navratri, Diwali and smog season</h3><p style="font-size:14px; margin-bottom:8px;">September to November</p>
+<ul class="list-unstyled mb-0">
+<li style="margin-bottom:6px;"><a href="/blog/fasting-headache-navratri-karwa-chauth/">Fasting Headache</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/back-pain-after-diwali-cleaning/">Back Pain After Diwali Cleaning</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/garba-and-dandiya-back-pain/">Garba and Dandiya Back Pain</a></li>
+<li style="margin-bottom:6px;"><a href="/blog/smog-and-air-pollution-headache/">Smog and Pollution Headache</a></li>
+</ul></div>
+</div>
+</div>
+<!-- /seasonal-index -->
                         <!-- Manually-maintained blog listing.
                              To add a post: copy one .col-md-6 card block below, update the
                              href (always /blog/<slug>/), image, title and date.
@@ -1793,6 +1851,488 @@
                                     </div>
                                 </div>
 
+<!-- seasonal-cards -->
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/why-back-pain-gets-worse-in-winter/" title="Why Does Back Pain Get Worse in Winter? Causes and Simple Fixes">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/why-back-pain-gets-worse-in-winter.webp" width="1200" height="675" loading="lazy" alt="Why Does Back Pain Get Worse in Winter? Causes and Simple Fixes">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/why-back-pain-gets-worse-in-winter/" title="Why Does Back Pain Get Worse in Winter? Causes and Simple Fixes">Why Does Back Pain Get Worse in Winter? Causes and Simple Fixes</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/why-back-pain-gets-worse-in-winter/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/stiff-neck-on-winter-mornings/" title="Waking Up With a Stiff Neck in Winter? Causes, Relief and Warning Signs">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/stiff-neck-on-winter-mornings.webp" width="1200" height="675" loading="lazy" alt="Waking Up With a Stiff Neck in Winter? Causes, Relief and Warning Signs">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/stiff-neck-on-winter-mornings/" title="Waking Up With a Stiff Neck in Winter? Causes, Relief and Warning Signs">Waking Up With a Stiff Neck in Winter? Causes, Relief and Warning Signs</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/stiff-neck-on-winter-mornings/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/why-stroke-risk-rises-in-winter/" title="Why Stroke Risk Can Rise in Winter and How to Protect Your Family">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/why-stroke-risk-rises-in-winter.webp" width="1200" height="675" loading="lazy" alt="Why Stroke Risk Can Rise in Winter and How to Protect Your Family">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/why-stroke-risk-rises-in-winter/" title="Why Stroke Risk Can Rise in Winter and How to Protect Your Family">Why Stroke Risk Can Rise in Winter and How to Protect Your Family</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/why-stroke-risk-rises-in-winter/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/headache-from-room-heater-in-winter/" title="Headache From a Room Heater or Angithi? What Your Body Is Telling You">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/headache-from-room-heater-in-winter.webp" width="1200" height="675" loading="lazy" alt="Headache From a Room Heater or Angithi? What Your Body Is Telling You">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/headache-from-room-heater-in-winter/" title="Headache From a Room Heater or Angithi? What Your Body Is Telling You">Headache From a Room Heater or Angithi? What Your Body Is Telling You</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/headache-from-room-heater-in-winter/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/sciatica-pain-worse-in-cold-weather/" title="Why Does Sciatica Feel Worse in Cold Weather? What Actually Helps">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/sciatica-pain-worse-in-cold-weather.webp" width="1200" height="675" loading="lazy" alt="Why Does Sciatica Feel Worse in Cold Weather? What Actually Helps">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/sciatica-pain-worse-in-cold-weather/" title="Why Does Sciatica Feel Worse in Cold Weather? What Actually Helps">Why Does Sciatica Feel Worse in Cold Weather? What Actually Helps</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/sciatica-pain-worse-in-cold-weather/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/facial-pain-in-cold-wind-trigeminal-neuralgia/" title="Sharp Facial Pain in Cold Wind: Could It Be Trigeminal Neuralgia?">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/facial-pain-in-cold-wind-trigeminal-neuralgia.webp" width="1200" height="675" loading="lazy" alt="Sharp Facial Pain in Cold Wind: Could It Be Trigeminal Neuralgia?">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/facial-pain-in-cold-wind-trigeminal-neuralgia/" title="Sharp Facial Pain in Cold Wind: Could It Be Trigeminal Neuralgia?">Sharp Facial Pain in Cold Wind: Could It Be Trigeminal Neuralgia?</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/facial-pain-in-cold-wind-trigeminal-neuralgia/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/numb-hands-and-feet-in-winter/" title="Numb Hands and Feet in Winter: Just the Cold or a Nerve Problem?">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/numb-hands-and-feet-in-winter.webp" width="1200" height="675" loading="lazy" alt="Numb Hands and Feet in Winter: Just the Cold or a Nerve Problem?">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/numb-hands-and-feet-in-winter/" title="Numb Hands and Feet in Winter: Just the Cold or a Nerve Problem?">Numb Hands and Feet in Winter: Just the Cold or a Nerve Problem?</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/numb-hands-and-feet-in-winter/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/winter-fog-road-accidents-head-injury/" title="Head Injury in a Winter Fog Accident: What to Do in the First Hour">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/winter-fog-road-accidents-head-injury.webp" width="1200" height="675" loading="lazy" alt="Head Injury in a Winter Fog Accident: What to Do in the First Hour">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/winter-fog-road-accidents-head-injury/" title="Head Injury in a Winter Fog Accident: What to Do in the First Hour">Head Injury in a Winter Fog Accident: What to Do in the First Hour</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/winter-fog-road-accidents-head-injury/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/vitamin-d-deficiency-back-pain-in-winter/" title="Vitamin D Deficiency and Back Pain in Winter: Signs, Tests and Safe Steps">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/vitamin-d-deficiency-back-pain-in-winter.webp" width="1200" height="675" loading="lazy" alt="Vitamin D Deficiency and Back Pain in Winter: Signs, Tests and Safe Steps">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/vitamin-d-deficiency-back-pain-in-winter/" title="Vitamin D Deficiency and Back Pain in Winter: Signs, Tests and Safe Steps">Vitamin D Deficiency and Back Pain in Winter: Signs, Tests and Safe Steps</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/vitamin-d-deficiency-back-pain-in-winter/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/holi-neck-and-back-injury-safety/" title="Holi Injuries: How to Protect Your Neck, Back and Head While You Celebrate">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/holi-neck-and-back-injury-safety.webp" width="1200" height="675" loading="lazy" alt="Holi Injuries: How to Protect Your Neck, Back and Head While You Celebrate">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/holi-neck-and-back-injury-safety/" title="Holi Injuries: How to Protect Your Neck, Back and Head While You Celebrate">Holi Injuries: How to Protect Your Neck, Back and Head While You Celebrate</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/holi-neck-and-back-injury-safety/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/migraine-when-the-weather-changes-in-spring/" title="Why Do Migraines Flare When the Weather Changes in Spring?">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/migraine-when-the-weather-changes-in-spring.webp" width="1200" height="675" loading="lazy" alt="Why Do Migraines Flare When the Weather Changes in Spring?">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/migraine-when-the-weather-changes-in-spring/" title="Why Do Migraines Flare When the Weather Changes in Spring?">Why Do Migraines Flare When the Weather Changes in Spring?</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/migraine-when-the-weather-changes-in-spring/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/exam-season-headache-and-neck-pain-in-students/" title="Exam Season Headaches and Neck Pain in Students: A Parent and Teen Guide">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/exam-season-headache-and-neck-pain-in-students.webp" width="1200" height="675" loading="lazy" alt="Exam Season Headaches and Neck Pain in Students: A Parent and Teen Guide">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/exam-season-headache-and-neck-pain-in-students/" title="Exam Season Headaches and Neck Pain in Students: A Parent and Teen Guide">Exam Season Headaches and Neck Pain in Students: A Parent and Teen Guide</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/exam-season-headache-and-neck-pain-in-students/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/back-pain-after-starting-exercise-in-spring/" title="Back Pain After Restarting Exercise in Spring? How to Return Safely">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/back-pain-after-starting-exercise-in-spring.webp" width="1200" height="675" loading="lazy" alt="Back Pain After Restarting Exercise in Spring? How to Return Safely">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/back-pain-after-starting-exercise-in-spring/" title="Back Pain After Restarting Exercise in Spring? How to Return Safely">Back Pain After Restarting Exercise in Spring? How to Return Safely</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/back-pain-after-starting-exercise-in-spring/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/summer-headache-heat-and-dehydration/" title="Summer Headache: Is It Heat, Dehydration or Migraine?">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/summer-headache-heat-and-dehydration.webp" width="1200" height="675" loading="lazy" alt="Summer Headache: Is It Heat, Dehydration or Migraine?">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/summer-headache-heat-and-dehydration/" title="Summer Headache: Is It Heat, Dehydration or Migraine?">Summer Headache: Is It Heat, Dehydration or Migraine?</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/summer-headache-heat-and-dehydration/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/heat-stroke-vs-brain-stroke/" title="Heat Stroke vs Brain Stroke: How to Tell the Difference and Act Fast">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/heat-stroke-vs-brain-stroke.webp" width="1200" height="675" loading="lazy" alt="Heat Stroke vs Brain Stroke: How to Tell the Difference and Act Fast">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/heat-stroke-vs-brain-stroke/" title="Heat Stroke vs Brain Stroke: How to Tell the Difference and Act Fast">Heat Stroke vs Brain Stroke: How to Tell the Difference and Act Fast</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/heat-stroke-vs-brain-stroke/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/neck-pain-from-ac-air/" title="Neck Pain From AC Air: Why It Happens and How to Sleep Better">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/neck-pain-from-ac-air.webp" width="1200" height="675" loading="lazy" alt="Neck Pain From AC Air: Why It Happens and How to Sleep Better">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/neck-pain-from-ac-air/" title="Neck Pain From AC Air: Why It Happens and How to Sleep Better">Neck Pain From AC Air: Why It Happens and How to Sleep Better</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/neck-pain-from-ac-air/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/back-pain-on-long-summer-journeys/" title="How to Prevent Back Pain on Long Summer Journeys by Car, Train or Flight">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/back-pain-on-long-summer-journeys.webp" width="1200" height="675" loading="lazy" alt="How to Prevent Back Pain on Long Summer Journeys by Car, Train or Flight">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/back-pain-on-long-summer-journeys/" title="How to Prevent Back Pain on Long Summer Journeys by Car, Train or Flight">How to Prevent Back Pain on Long Summer Journeys by Car, Train or Flight</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/back-pain-on-long-summer-journeys/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/muscle-cramps-and-back-spasms-in-summer/" title="Muscle Cramps and Back Spasms in Summer: Causes, Relief and Prevention">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/muscle-cramps-and-back-spasms-in-summer.webp" width="1200" height="675" loading="lazy" alt="Muscle Cramps and Back Spasms in Summer: Causes, Relief and Prevention">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/muscle-cramps-and-back-spasms-in-summer/" title="Muscle Cramps and Back Spasms in Summer: Causes, Relief and Prevention">Muscle Cramps and Back Spasms in Summer: Causes, Relief and Prevention</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/muscle-cramps-and-back-spasms-in-summer/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/swimming-and-diving-neck-injury-safety/" title="Swimming and Diving Safety: How to Avoid a Serious Neck Injury This Summer">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/swimming-and-diving-neck-injury-safety.webp" width="1200" height="675" loading="lazy" alt="Swimming and Diving Safety: How to Avoid a Serious Neck Injury This Summer">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/swimming-and-diving-neck-injury-safety/" title="Swimming and Diving Safety: How to Avoid a Serious Neck Injury This Summer">Swimming and Diving Safety: How to Avoid a Serious Neck Injury This Summer</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/swimming-and-diving-neck-injury-safety/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/heavy-school-bag-back-pain-in-children/" title="Heavy School Bag and Back Pain: What Parents Should Check When School Reopens">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/heavy-school-bag-back-pain-in-children.webp" width="1200" height="675" loading="lazy" alt="Heavy School Bag and Back Pain: What Parents Should Check When School Reopens">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/heavy-school-bag-back-pain-in-children/" title="Heavy School Bag and Back Pain: What Parents Should Check When School Reopens">Heavy School Bag and Back Pain: What Parents Should Check When School Reopens</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/heavy-school-bag-back-pain-in-children/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/does-rainy-weather-make-back-pain-worse/" title="Does Rainy Weather Really Make Back Pain Worse? Myth, Evidence and Relief">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/does-rainy-weather-make-back-pain-worse.webp" width="1200" height="675" loading="lazy" alt="Does Rainy Weather Really Make Back Pain Worse? Myth, Evidence and Relief">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/does-rainy-weather-make-back-pain-worse/" title="Does Rainy Weather Really Make Back Pain Worse? Myth, Evidence and Relief">Does Rainy Weather Really Make Back Pain Worse? Myth, Evidence and Relief</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/does-rainy-weather-make-back-pain-worse/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/slipped-and-fell-in-the-rain-spine-injury-signs/" title="Slipped and Fell in the Rain? How to Check for a Spine Injury">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/slipped-and-fell-in-the-rain-spine-injury-signs.webp" width="1200" height="675" loading="lazy" alt="Slipped and Fell in the Rain? How to Check for a Spine Injury">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/slipped-and-fell-in-the-rain-spine-injury-signs/" title="Slipped and Fell in the Rain? How to Check for a Spine Injury">Slipped and Fell in the Rain? How to Check for a Spine Injury</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/slipped-and-fell-in-the-rain-spine-injury-signs/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/monsoon-migraine-humidity-and-pressure-changes/" title="Monsoon Migraine: How Humidity and Pressure Changes Can Affect You">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/monsoon-migraine-humidity-and-pressure-changes.webp" width="1200" height="675" loading="lazy" alt="Monsoon Migraine: How Humidity and Pressure Changes Can Affect You">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/monsoon-migraine-humidity-and-pressure-changes/" title="Monsoon Migraine: How Humidity and Pressure Changes Can Affect You">Monsoon Migraine: How Humidity and Pressure Changes Can Affect You</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/monsoon-migraine-humidity-and-pressure-changes/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/back-pain-from-riding-on-potholes-in-monsoon/" title="Back Pain From Riding a Bike or Scooter on Potholed Roads in the Monsoon">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/back-pain-from-riding-on-potholes-in-monsoon.webp" width="1200" height="675" loading="lazy" alt="Back Pain From Riding a Bike or Scooter on Potholed Roads in the Monsoon">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/back-pain-from-riding-on-potholes-in-monsoon/" title="Back Pain From Riding a Bike or Scooter on Potholed Roads in the Monsoon">Back Pain From Riding a Bike or Scooter on Potholed Roads in the Monsoon</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/back-pain-from-riding-on-potholes-in-monsoon/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/monsoon-fever-with-headache-and-stiff-neck/" title="Monsoon Fever With Headache and Stiff Neck: Is It Dengue, Flu or Meningitis?">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/monsoon-fever-with-headache-and-stiff-neck.webp" width="1200" height="675" loading="lazy" alt="Monsoon Fever With Headache and Stiff Neck: Is It Dengue, Flu or Meningitis?">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/monsoon-fever-with-headache-and-stiff-neck/" title="Monsoon Fever With Headache and Stiff Neck: Is It Dengue, Flu or Meningitis?">Monsoon Fever With Headache and Stiff Neck: Is It Dengue, Flu or Meningitis?</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/monsoon-fever-with-headache-and-stiff-neck/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/seizures-and-raw-vegetables-neurocysticercosis/" title="Seizures and Unwashed Raw Vegetables: Understanding Neurocysticercosis">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/seizures-and-raw-vegetables-neurocysticercosis.webp" width="1200" height="675" loading="lazy" alt="Seizures and Unwashed Raw Vegetables: Understanding Neurocysticercosis">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/seizures-and-raw-vegetables-neurocysticercosis/" title="Seizures and Unwashed Raw Vegetables: Understanding Neurocysticercosis">Seizures and Unwashed Raw Vegetables: Understanding Neurocysticercosis</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/seizures-and-raw-vegetables-neurocysticercosis/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/fasting-headache-navratri-karwa-chauth/" title="Fasting Headache During Navratri or Karwa Chauth: Prevention and Safe Relief">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/fasting-headache-navratri-karwa-chauth.webp" width="1200" height="675" loading="lazy" alt="Fasting Headache During Navratri or Karwa Chauth: Prevention and Safe Relief">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/fasting-headache-navratri-karwa-chauth/" title="Fasting Headache During Navratri or Karwa Chauth: Prevention and Safe Relief">Fasting Headache During Navratri or Karwa Chauth: Prevention and Safe Relief</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/fasting-headache-navratri-karwa-chauth/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/back-pain-after-diwali-cleaning/" title="Back Pain After Diwali Cleaning: How to Clean Smart and Recover Faster">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/back-pain-after-diwali-cleaning.webp" width="1200" height="675" loading="lazy" alt="Back Pain After Diwali Cleaning: How to Clean Smart and Recover Faster">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/back-pain-after-diwali-cleaning/" title="Back Pain After Diwali Cleaning: How to Clean Smart and Recover Faster">Back Pain After Diwali Cleaning: How to Clean Smart and Recover Faster</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/back-pain-after-diwali-cleaning/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/garba-and-dandiya-back-pain/" title="Garba and Dandiya Back Pain: Dance All Nine Nights Without Hurting Your Spine">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/garba-and-dandiya-back-pain.webp" width="1200" height="675" loading="lazy" alt="Garba and Dandiya Back Pain: Dance All Nine Nights Without Hurting Your Spine">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/garba-and-dandiya-back-pain/" title="Garba and Dandiya Back Pain: Dance All Nine Nights Without Hurting Your Spine">Garba and Dandiya Back Pain: Dance All Nine Nights Without Hurting Your Spine</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/garba-and-dandiya-back-pain/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6 col-sm-6 col-lg-4">
+                                    <div class="news-box3 position-relative w-100">
+                                        <div class="news-img3 brd-rd5 position-relative overflow-hidden w-100">
+                                            <a href="/blog/smog-and-air-pollution-headache/" title="Smog and Air Pollution Headache: Protecting Your Head When AQI Is High">
+                                                <img class="img-fluid w-100" src="assets/img/blog/seasonal/smog-and-air-pollution-headache.webp" width="1200" height="675" loading="lazy" alt="Smog and Air Pollution Headache: Protecting Your Head When AQI Is High">
+                                            </a>
+                                        </div>
+                                        <div class="news-info3 w-100">
+                                            <h3 class="mb-0"><a href="/blog/smog-and-air-pollution-headache/" title="Smog and Air Pollution Headache: Protecting Your Head When AQI Is High">Smog and Air Pollution Headache: Protecting Your Head When AQI Is High</a></h3>
+                                            <ul class="meta2 mb-0 list-unstyled d-flex flex-wrap align-items-center w-100">
+                                                <li class="thm-clr"><a href="/blog/smog-and-air-pollution-headache/" title="">Spine and Brain India</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+<!-- /seasonal-cards -->
                             </div>
                         </div>
 

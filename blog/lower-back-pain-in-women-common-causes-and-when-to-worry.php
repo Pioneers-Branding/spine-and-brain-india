@@ -418,6 +418,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/can-cold-cause-headache-causes-symptoms-when-to-worry/">Can a Cold Cause Headache? Causes, Symptoms &amp;amp; When to Worry</a></li>
                             <li><a href="/blog/what-causes-chronic-back-pain/">What Causes Chronic Back Pain? A Neurosurgeon Explains</a></li>
                             <li><a href="/blog/what-is-better-for-lower-back-pain/">What Is Better for Lower Back Pain? A Practical Comparison Guide</a></li>
+                            <li><a href="/blog/vitamin-d-deficiency-back-pain-in-winter/">Vitamin D Deficiency and Back Pain in Winter: Signs, Tests and Safe Steps</a></li>
                 </ul>
             </div>
         </div>

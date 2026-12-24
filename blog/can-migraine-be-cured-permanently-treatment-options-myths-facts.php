@@ -374,6 +374,8 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/cervical-pain-causes-symptoms-expert-treatment-options/">Cervical Pain: Causes, Symptoms and Expert Treatment Options</a></li>
                             <li><a href="/blog/how-to-cure-cervical-spondylosis-permanently-treatment-guide/">How to Cure Cervical Spondylosis Permanently: A Practical Treatment Guide</a></li>
                             <li><a href="/blog/brain-tumor-treatment-success-rate-latest-statistics-outcomes/">Brain Tumor Treatment Success Rate: Latest Statistics and Outcomes</a></li>
+                            <li><a href="/blog/migraine-when-the-weather-changes-in-spring/">Why Do Migraines Flare When the Weather Changes in Spring?</a></li>
+                            <li><a href="/blog/monsoon-migraine-humidity-and-pressure-changes/">Monsoon Migraine: How Humidity and Pressure Changes Can Affect You</a></li>
                 </ul>
             </div>
         </div>

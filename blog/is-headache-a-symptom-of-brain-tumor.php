@@ -419,6 +419,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/brain-tumor-symptoms-most-patients-miss-until-its-too-late-early-warning-guide/">Brain Tumor Symptoms Most Patients Miss Until It&#039;s Too Late: An Early Warning Guide</a></li>
                             <li><a href="/blog/brain-tumor-treatment-success-rate-latest-statistics-outcomes/">Brain Tumor Treatment Success Rate: Latest Statistics and Outcomes</a></li>
                             <li><a href="/blog/brain-tumor-treatment-without-surgery/">Brain Tumor Treatment Without Surgery: Non-Surgical Options Explained</a></li>
+                            <li><a href="/blog/seizures-and-raw-vegetables-neurocysticercosis/">Seizures and Unwashed Raw Vegetables: Understanding Neurocysticercosis</a></li>
                 </ul>
             </div>
         </div>

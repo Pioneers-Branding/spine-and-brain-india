@@ -418,6 +418,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/lower-back-pain-in-women-common-causes-and-when-to-worry/">Lower Back Pain in Women: Common Causes and When to Worry</a></li>
                             <li><a href="/blog/uncovering-what-causes-upper-back-pain-in-women/">Uncovering What Causes Upper Back Pain in Women</a></li>
                             <li><a href="/blog/back-pain-in-the-morning/">Back Pain in the Morning: Why It Happens and How to Fix It</a></li>
+                            <li><a href="/blog/slipped-and-fell-in-the-rain-spine-injury-signs/">Slipped and Fell in the Rain? How to Check for a Spine Injury</a></li>
                 </ul>
             </div>
         </div>

@@ -428,6 +428,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/what-causes-chronic-back-pain/">What Causes Chronic Back Pain? A Neurosurgeon Explains</a></li>
                             <li><a href="/blog/cervical-pain-causes-symptoms-expert-treatment-options/">Cervical Pain: Causes, Symptoms and Expert Treatment Options</a></li>
                             <li><a href="/blog/lower-back-pain-in-women-common-causes-and-when-to-worry/">Lower Back Pain in Women: Common Causes and When to Worry</a></li>
+                            <li><a href="/blog/stiff-neck-on-winter-mornings/">Waking Up With a Stiff Neck in Winter? Causes, Relief and Warning Signs</a></li>
                 </ul>
             </div>
         </div>

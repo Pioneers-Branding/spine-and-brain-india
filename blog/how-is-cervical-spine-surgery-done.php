@@ -428,6 +428,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/do-i-really-need-brain-or-spine-surgery-7-warning-signs-you-should-never-ignore/">Do I Really Need Brain or Spine Surgery? 7 Warning Signs You Should Never Ignore</a></li>
                             <li><a href="/blog/how-long-does-it-take-to-recover-from-spine-surgery/">How Long Does It Take to Recover From Spine Surgery?</a></li>
                             <li><a href="/blog/is-endoscopic-spine-surgery-safe/">Is Endoscopic Spine Surgery Safe? Risks, Benefits and Recovery</a></li>
+                            <li><a href="/blog/swimming-and-diving-neck-injury-safety/">Swimming and Diving Safety: How to Avoid a Serious Neck Injury This Summer</a></li>
                 </ul>
             </div>
         </div>

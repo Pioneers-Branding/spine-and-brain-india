@@ -404,6 +404,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/easy-tips-to-avoid-back-pain-quickly/">Easy Tips to Avoid Back Pain Quickly: A Neurosurgeon&#039;s Guide</a></li>
                             <li><a href="/blog/how-to-cure-back-pain-after-cesarean/">How to Cure Back Pain After a Cesarean: Causes, Relief and Prevention</a></li>
                             <li><a href="/blog/how-to-get-instant-relief-from-back-pain/">How to Get Instant Relief From Back Pain: Safe, Fast Steps</a></li>
+                            <li><a href="/blog/does-rainy-weather-make-back-pain-worse/">Does Rainy Weather Really Make Back Pain Worse? Myth, Evidence and Relief</a></li>
                 </ul>
             </div>
         </div>

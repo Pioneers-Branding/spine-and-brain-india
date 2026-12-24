@@ -425,6 +425,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/how-to-relieve-back-pain-teenager/">How to Relieve Back Pain in a Teenager: A Spine Surgeon&#039;s Guide</a></li>
                             <li><a href="/blog/uncovering-what-causes-upper-back-pain-in-women/">Uncovering What Causes Upper Back Pain in Women</a></li>
                             <li><a href="/blog/back-pain-in-the-morning/">Back Pain in the Morning: Why It Happens and How to Fix It</a></li>
+                            <li><a href="/blog/garba-and-dandiya-back-pain/">Garba and Dandiya Back Pain: Dance All Nine Nights Without Hurting Your Spine</a></li>
                 </ul>
             </div>
         </div>

@@ -417,6 +417,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/back-pain-in-the-morning/">Back Pain in the Morning: Why It Happens and How to Fix It</a></li>
                             <li><a href="/blog/easy-tips-to-avoid-back-pain-quickly/">Easy Tips to Avoid Back Pain Quickly: A Neurosurgeon&#039;s Guide</a></li>
                             <li><a href="/blog/how-to-cure-back-pain-after-cesarean/">How to Cure Back Pain After a Cesarean: Causes, Relief and Prevention</a></li>
+                            <li><a href="/blog/exam-season-headache-and-neck-pain-in-students/">Exam Season Headaches and Neck Pain in Students: A Parent and Teen Guide</a></li>
                 </ul>
             </div>
         </div>

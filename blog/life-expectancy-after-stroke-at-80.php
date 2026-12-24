@@ -489,6 +489,7 @@ document.addEventListener('click', function (e) {
                 <h2 style="font-size:24px; color:#16243e; margin-bottom:16px;">Related Articles</h2>
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/brain-stroke-symptoms/">Brain Stroke Symptoms: How to Recognise a Stroke Fast (BE-FAST)</a></li>
+                            <li><a href="/blog/heat-stroke-vs-brain-stroke/">Heat Stroke vs Brain Stroke: How to Tell the Difference and Act Fast</a></li>
                 </ul>
             </div>
         </div>

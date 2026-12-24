@@ -448,6 +448,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/how-to-cure-back-pain-after-cesarean/">How to Cure Back Pain After a Cesarean: Causes, Relief and Prevention</a></li>
                             <li><a href="/blog/how-to-get-instant-relief-from-back-pain/">How to Get Instant Relief From Back Pain: Safe, Fast Steps</a></li>
                             <li><a href="/blog/how-to-reduce-back-pain-after-c-section/">How to Reduce Back Pain After a C-Section: A Practical Guide</a></li>
+                            <li><a href="/blog/why-back-pain-gets-worse-in-winter/">Why Does Back Pain Get Worse in Winter? Causes and Simple Fixes</a></li>
                 </ul>
             </div>
         </div>

@@ -440,6 +440,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/brain-tumor-symptoms-most-patients-miss-until-its-too-late-early-warning-guide/">Brain Tumor Symptoms Most Patients Miss Until It&#039;s Too Late: An Early Warning Guide</a></li>
                             <li><a href="/blog/what-are-the-symptoms-of-brain-tumor/">What Are the Symptoms of a Brain Tumor? A Complete Guide</a></li>
                             <li><a href="/blog/are-all-brain-tumors-cancerous/">Are All Brain Tumors Cancerous? Benign vs. Malignant Explained</a></li>
+                            <li><a href="/blog/winter-fog-road-accidents-head-injury/">Head Injury in a Winter Fog Accident: What to Do in the First Hour</a></li>
                 </ul>
             </div>
         </div>

@@ -418,6 +418,8 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/lower-back-pain-in-women-common-causes-and-when-to-worry/">Lower Back Pain in Women: Common Causes and When to Worry</a></li>
                             <li><a href="/blog/cervical-pain-causes-symptoms-expert-treatment-options/">Cervical Pain: Causes, Symptoms and Expert Treatment Options</a></li>
                             <li><a href="/blog/brain-stroke-symptoms/">Brain Stroke Symptoms: How to Recognise a Stroke Fast (BE-FAST)</a></li>
+                            <li><a href="/blog/headache-from-room-heater-in-winter/">Headache From a Room Heater or Angithi? What Your Body Is Telling You</a></li>
+                            <li><a href="/blog/smog-and-air-pollution-headache/">Smog and Air Pollution Headache: Protecting Your Head When AQI Is High</a></li>
                 </ul>
             </div>
         </div>

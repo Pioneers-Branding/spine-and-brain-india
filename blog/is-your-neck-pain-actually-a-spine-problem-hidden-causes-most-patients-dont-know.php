@@ -415,6 +415,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/brain-tumor-symptoms-most-patients-miss-until-its-too-late-early-warning-guide/">Brain Tumor Symptoms Most Patients Miss Until It&#039;s Too Late: An Early Warning Guide</a></li>
                             <li><a href="/blog/cervical-pain-causes-symptoms-expert-treatment-options/">Cervical Pain: Causes, Symptoms and Expert Treatment Options</a></li>
                             <li><a href="/blog/lower-back-pain-in-women-common-causes-and-when-to-worry/">Lower Back Pain in Women: Common Causes and When to Worry</a></li>
+                            <li><a href="/blog/neck-pain-from-ac-air/">Neck Pain From AC Air: Why It Happens and How to Sleep Better</a></li>
                 </ul>
             </div>
         </div>

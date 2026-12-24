@@ -422,6 +422,8 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/how-to-cure-back-pain-after-cesarean/">How to Cure Back Pain After a Cesarean: Causes, Relief and Prevention</a></li>
                             <li><a href="/blog/how-to-get-instant-relief-from-back-pain/">How to Get Instant Relief From Back Pain: Safe, Fast Steps</a></li>
                             <li><a href="/blog/how-to-reduce-back-pain-after-c-section/">How to Reduce Back Pain After a C-Section: A Practical Guide</a></li>
+                            <li><a href="/blog/holi-neck-and-back-injury-safety/">Holi Injuries: How to Protect Your Neck, Back and Head While You Celebrate</a></li>
+                            <li><a href="/blog/back-pain-after-diwali-cleaning/">Back Pain After Diwali Cleaning: How to Clean Smart and Recover Faster</a></li>
                 </ul>
             </div>
         </div>

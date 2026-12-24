@@ -371,6 +371,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/how-do-i-know-if-my-slip-disc-is-serious/">How Do I Know If My Slipped Disc Is Serious?</a></li>
                             <li><a href="/blog/what-is-the-best-treatment-for-lower-back-pain/">What Is the Best Treatment for Lower Back Pain?</a></li>
                             <li><a href="/blog/when-does-back-pain-require-surgery/">When Does Back Pain Require Surgery?</a></li>
+                            <li><a href="/blog/sciatica-pain-worse-in-cold-weather/">Why Does Sciatica Feel Worse in Cold Weather? What Actually Helps</a></li>
                 </ul>
             </div>
         </div>

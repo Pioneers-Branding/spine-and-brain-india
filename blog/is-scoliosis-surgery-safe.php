@@ -425,6 +425,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/brain-tumor-treatment-without-surgery/">Brain Tumor Treatment Without Surgery: Non-Surgical Options Explained</a></li>
                             <li><a href="/blog/can-brain-tumor-be-treated-without-surgery/">Can a Brain Tumor Be Treated Without Surgery?</a></li>
                             <li><a href="/blog/do-i-really-need-brain-or-spine-surgery-7-warning-signs-you-should-never-ignore/">Do I Really Need Brain or Spine Surgery? 7 Warning Signs You Should Never Ignore</a></li>
+                            <li><a href="/blog/heavy-school-bag-back-pain-in-children/">Heavy School Bag and Back Pain: What Parents Should Check When School Reopens</a></li>
                 </ul>
             </div>
         </div>

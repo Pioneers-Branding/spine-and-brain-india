@@ -414,6 +414,7 @@ document.addEventListener('click', function (e) {
                 <h2 style="font-size:24px; color:#16243e; margin-bottom:16px;">Related Articles</h2>
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/who-is-the-best-neurosurgeon-in-gurgaon/">Who Is the Best Neurosurgeon in Gurgaon? How to Choose the Right One</a></li>
+                            <li><a href="/blog/facial-pain-in-cold-wind-trigeminal-neuralgia/">Sharp Facial Pain in Cold Wind: Could It Be Trigeminal Neuralgia?</a></li>
                 </ul>
             </div>
         </div>

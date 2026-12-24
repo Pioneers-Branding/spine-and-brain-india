@@ -410,6 +410,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/what-is-better-for-lower-back-pain/">What Is Better for Lower Back Pain? A Practical Comparison Guide</a></li>
                             <li><a href="/blog/back-pain-in-the-morning/">Back Pain in the Morning: Why It Happens and How to Fix It</a></li>
                             <li><a href="/blog/cervical-pain-causes-symptoms-expert-treatment-options/">Cervical Pain: Causes, Symptoms and Expert Treatment Options</a></li>
+                            <li><a href="/blog/back-pain-on-long-summer-journeys/">How to Prevent Back Pain on Long Summer Journeys by Car, Train or Flight</a></li>
                 </ul>
             </div>
         </div>

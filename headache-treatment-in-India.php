@@ -5,11 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Best Headache Treatment in India | Dr. Arun Saroha | 26+ Years Experience</title>
+<title>Headache Treatment in India | Dr. Arun Saroha | 26+ Years Experience</title>
 
 <meta name="description" content="Get expert headache treatment in India from Dr. Arun Saroha. Migraine, tension, cluster headaches treated with advanced techniques at Spine and Brain India. Book consultation now." />
 
-<meta name="keywords" content="Best Headache Treatment in India, migraine treatment India, chronic headache specialist, tension headache relief, cluster headache treatment, headache doctor India, neurosurgeon headache, migraine specialist Delhi" />
+<meta name="keywords" content="Headache Treatment in India, migraine treatment India, chronic headache specialist, tension headache relief, cluster headache treatment, headache doctor India, neurosurgeon headache, migraine specialist Delhi" />
 <link rel="canonical" href="https://spineandbrainindia.com/headache-treatment-in-India" />
 
 <style>
@@ -405,12 +405,12 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/headache-treatment-in-India" />
-<meta property="og:title" content="Best Headache Treatment in India | Dr. Arun Saroha | 26+ Years Experience" />
+<meta property="og:title" content="Headache Treatment in India | Dr. Arun Saroha | 26+ Years Experience" />
 <meta property="og:description" content="Get expert headache treatment in India from Dr. Arun Saroha. Migraine, tension, cluster headaches treated with advanced techniques. Book consultation now." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Best Headache Treatment in India | Dr. Arun Saroha" />
+<meta name="twitter:title" content="Headache Treatment in India | Dr. Arun Saroha" />
 <meta name="twitter:description" content="Expert headache & migraine treatment by Dr. Arun Saroha with 26+ years experience. Advanced diagnosis and treatment at Spine and Brain India." />
 
 <!-- BreadcrumbList Schema -->
@@ -434,7 +434,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Best Headache Treatment in India",
+      "name": "Headache Treatment in India",
       "item": "https://spineandbrainindia.com/headache-treatment-in-India"
     }
   ]
@@ -446,8 +446,8 @@
 {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Best Headache Treatment in India",
-  "headline": "Best Headache Treatment in India | Expert Care by Dr. Arun Saroha",
+  "name": "Headache Treatment in India",
+  "headline": "Headache Treatment in India | Expert Care by Dr. Arun Saroha",
   "description": "Comprehensive guide to headache treatment in India covering migraine, tension, cluster, and sinus headaches. Expert diagnosis and treatment by Dr. Arun Saroha with 26+ years of neurosurgical experience.",
   "url": "https://spineandbrainindia.com/headache-treatment-in-India",
   "datePublished": "2024-01-15",
@@ -493,14 +493,8 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26 years of experience specializing in headache and migraine treatment.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with over 26 years of experience specializing in headache and migraine treatment.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital, Press Enclave Road, Saket",
@@ -540,12 +534,6 @@
         "addressCountry": "IN"
       },
       "telephone": "+91-78600-00705",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "bestRating": "5",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "28.5274",
@@ -578,10 +566,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the best headache treatment in India?",
+      "name": "What is the headache treatment in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The best headache treatment in India depends on the type and severity of headache. Dr. Arun Saroha at Spine and Brain India provides comprehensive headache treatment including medication management, nerve blocks, Botox injections for chronic migraines, CGRP inhibitors, and neuromodulation therapy. With 26+ years of experience, Dr. Saroha creates personalized treatment plans based on thorough diagnostic evaluation including MRI, CT scans, and neurological assessments."
+        "text": "The headache treatment in India depends on the type and severity of headache. Dr. Arun Saroha at Spine and Brain India provides comprehensive headache treatment including medication management, nerve blocks, Botox injections for chronic migraines, CGRP inhibitors, and neuromodulation therapy. With 26+ years of experience, Dr. Saroha creates personalized treatment plans based on thorough diagnostic evaluation including MRI, CT scans, and neurological assessments."
       }
     },
     {
@@ -750,11 +738,11 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">Best Headache Treatment in India | Expert Care by Dr. Arun Saroha</h1>
+                                <h1 class="mb-0">Headache Treatment in India | Expert Care by Dr. Arun Saroha</h1>
                                 <ol class="breadcrumb mb-0 justify-content-center">
                                     <li class="breadcrumb-item"><a href="index.php" title="spineandbrainindia.com">Home</a></li>
                                     <li class="breadcrumb-item"><a href="headache-treatment-in-India" title="Best headache treatment in India">Brain Procedures</a></li>
-                                    <li class="breadcrumb-item active">Best Headache Treatment in India</li>
+                                    <li class="breadcrumb-item active">Headache Treatment in India</li>
                                 </ol>
                             </div>
                         </div>
@@ -986,7 +974,7 @@
                                                         </div>
                                                     </div>
                                                     <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
-                                                        <p>When it comes to finding the <strong>best headache treatment in India</strong>, Dr. Arun Saroha stands out as a leading expert with unmatched credentials and a track record of excellence. Here is why patients from across India and over 30 countries trust Dr. Saroha for their headache care:</p>
+                                                        <p>When it comes to finding the <strong>headache treatment in India</strong>, Dr. Arun Saroha stands out as a leading expert with unmatched credentials and a track record of excellence. Here is why patients from across India and over 30 countries trust Dr. Saroha for their headache care:</p>
 
                                                         <ul class="mb-3">
                                                             <li><strong>26+ years of neurosurgical experience</strong> with specialized expertise in headache diagnosis and treatment</li>
@@ -1122,12 +1110,12 @@
 
                                             <div class="faq-item mt-4">
                                                 <div class="faq-question" onclick="toggleFAQ(this)">
-                                                    <span>What is the best headache treatment in India?</span>
+                                                    <span>What is the headache treatment in India?</span>
                                                     <div class="plus-icon"></div>
                                                 </div>
                                                 <div class="faq-answer">
                                                     <div class="faq-answer-content">
-                                                        The <span class="keyword-highlight">best headache treatment in India</span> depends on the type and severity of your headache. Dr. Arun Saroha at Spine and Brain India provides comprehensive headache treatment including medication management, nerve blocks, Botox injections for chronic migraines, CGRP inhibitors, and neuromodulation therapy. With 26+ years of experience, Dr. Saroha creates personalized treatment plans based on thorough diagnostic evaluation including MRI, CT scans, and neurological assessments. The key is accurate diagnosis followed by targeted treatment addressing the root cause.
+                                                        The <span class="keyword-highlight">headache treatment in India</span> depends on the type and severity of your headache. Dr. Arun Saroha at Spine and Brain India provides comprehensive headache treatment including medication management, nerve blocks, Botox injections for chronic migraines, CGRP inhibitors, and neuromodulation therapy. With 26+ years of experience, Dr. Saroha creates personalized treatment plans based on thorough diagnostic evaluation including MRI, CT scans, and neurological assessments. The key is accurate diagnosis followed by targeted treatment addressing the root cause.
                                                     </div>
                                                 </div>
                                             </div>
@@ -1595,7 +1583,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Headache Treatment in India: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on headaches and migraine for patients in India and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on headaches and migraine for patients in India and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

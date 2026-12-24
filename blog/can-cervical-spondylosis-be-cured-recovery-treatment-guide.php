@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Can cervical spondylosis be cured? It cannot be fully reversed, but symptoms are very controllable. A neurosurgeon explains treatment, recovery and self-care." />
+        <meta name="description" content="Can cervical spondylosis be cured? It cannot be fully reversed, but symptoms are very controllable. This guide explains treatment, recovery and self-care." />
         <meta name="keywords" content="can cervical spondylosis be cured, cervical spondylosis, cervical spondylosis treatment, cervical spondylosis cure, neck arthritis, cervical spondylosis exercises, cervical radiculopathy, cervical myelopathy, neck pain treatment in India, spondylosis recovery, cervical spine specialist, Dr. Arun Saroha, neurosurgeon Gurugram" />
 
         <title>Can Cervical Spondylosis Be Cured? A Guide | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/can-cervical-spondylosis-be-cured-recovery-treatment-guide/" />
 <meta property="og:title" content="Can Cervical Spondylosis Be Cured? A Guide | Dr. Arun Saroha" />
-<meta property="og:description" content="Can cervical spondylosis be cured? It cannot be fully reversed, but symptoms are very controllable. A neurosurgeon explains treatment, recovery and self-care." />
+<meta property="og:description" content="Can cervical spondylosis be cured? It cannot be fully reversed, but symptoms are very controllable. This guide explains treatment, recovery and self-care." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Cervical%20Spine.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -54,12 +54,7 @@
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Cervical%20Spine.webp",
       "about": { "@type": "MedicalCondition", "name": "Cervical Spondylosis" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Cervical Spine.webp" alt="Illustration of the cervical spine showing age-related wear-and-tear changes linked to cervical spondylosis">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expertise: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>&ldquo;Doctor, can my cervical spondylosis be cured completely?&rdquo; This is one of the most common and most worried questions I hear in my clinic. Often the patient has just been handed an MRI report full of intimidating words like &ldquo;degenerative changes&rdquo;, &ldquo;disc bulge&rdquo; and &ldquo;osteophytes&rdquo;, and they fear a future of permanent pain. So let me give you the honest, reassuring answer straight away.</p>
@@ -277,7 +269,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Worried your neck pain is more than simple wear-and-tear?</h3>
-                                            <p>If your cervical spondylosis is causing pain that radiates into the arm, tingling, numbness, weakness or any of the warning signs above, do not wait it out alone. Consult Dr. Arun Saroha, one of India&rsquo;s leading neuro and spine surgeons, for an accurate diagnosis and a clear, personalised path to lasting relief.</p>
+                                            <p>If your cervical spondylosis is causing pain that radiates into the arm, tingling, numbness, weakness or any of the warning signs above, do not wait it out alone. Consult Dr. Arun Saroha, neuro and spine surgeon, for an accurate diagnosis and a clear, personalised path to lasting relief.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -419,7 +412,7 @@ document.addEventListener('click', function (e) {
             <div class="related-articles" style="border-top:2px solid #e5e9f0; padding-top:26px;">
                 <h2 style="font-size:24px; color:#16243e; margin-bottom:16px;">Related Articles</h2>
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
-                            <li><a href="/blog/how-to-cure-cervical-spondylosis-permanently-treatment-guide/">How to Cure Cervical Spondylosis Permanently: A Practical Treatment Guide</a></li>
+                            <li><a href="/blog/how-to-cure-cervical-spondylosis-permanently-treatment-guide/">Can Cervical Spondylosis Be Cured Permanently? A Practical Treatment Guide</a></li>
                             <li><a href="/blog/what-is-the-best-treatment-for-cervical-spondylosis/">What Is the Best Treatment for Cervical Spondylosis?</a></li>
                             <li><a href="/blog/can-cervical-spondylosis-affect-the-brain-key-medical-facts/">Can Cervical Spondylosis Affect the Brain? Key Medical Facts</a></li>
                             <li><a href="/blog/can-cervical-spondylosis-cause-dizziness-symptoms-causes/">Can Cervical Spondylosis Cause Dizziness? Symptoms and Causes Explained</a></li>
@@ -436,7 +429,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on spine health and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on spine health and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

@@ -268,7 +268,7 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
@@ -298,19 +298,13 @@
     },
     {
       "@type": "Physician",
-      "@id": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "@id": "https://spineandbrainindia.com/about",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in endoscopic pituitary surgery, brain tumor surgery, and minimally invasive neurosurgery.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with over 26+ years of experience specializing in endoscopic pituitary surgery, brain tumor surgery, and minimally invasive neurosurgery.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Pituitary Adenoma Surgery", "Endoscopic Transsphenoidal Surgery", "Brain Tumor Surgery", "Minimally Invasive Neurosurgery", "Neuro-Oncology", "Skull Base Surgery"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital",
@@ -652,7 +646,7 @@
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive neurosurgical treatment for all types of brain tumors</li>
                                             <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; full range of neurosurgical services for brain conditions</li>
                                             <li><a href="brain-aneurysm-treatment-in-India" title="Brain Aneurysm Treatment in India">Brain Aneurysm Treatment</a> &mdash; microsurgical clipping and endovascular coiling</li>
-                                            <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients trust Dr. Arun Saroha</li>
+                                            <li><a href="best-neurosurgeon-in-delhi" title="Neurosurgeon in Delhi">Neurosurgeon in Delhi</a> &mdash; why patients trust Dr. Arun Saroha</li>
                                         </ul>
 
                                     </div>
@@ -871,15 +865,9 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Pituitary Adenoma Treatment in India: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on brain tumour diagnosis and surgery for patients in India and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on brain tumour diagnosis and surgery for patients in India and across India.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>

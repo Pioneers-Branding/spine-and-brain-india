@@ -30,15 +30,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -55,11 +50,6 @@
         "addressLocality": "India",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -70,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Meningioma",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -233,130 +223,6 @@
             </section>
             
             <!--Testimonials-->
-            <section>
-                <div class="w-100 scndry-layer opc98 position-relative">
-                    <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1.jpg);"></div>
-                    <div class="testi-storie-wrap w-100">
-                        <div class="row mrg">
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                                    <div class="testi-nav-caro">
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 1"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 2"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 3"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 4"></div>
-                                    </div>
-                                    <div class="testi-inner d-inline-block w-100">
-                                        <div class="testi-list-caro">
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 1">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Karen B.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I am so grateful to Dr. Saroha for the incredible care he provided during my meningioma treatment. He was always so patient and understanding, and took the time to answer all of my questions and concerns. I am now tumor-free and feeling better than ever thanks to his expertise and skill.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 2">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Kevin S.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is a true professional and an expert in his field. He was able to successfully remove my meningioma and I have had no complications or recurrences since. I highly recommend him to anyone facing a similar situation.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Lisa P.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I was so scared when I was diagnosed with a meningioma, but Dr. Saroha's calm and reassuring demeanor put me at ease right away. He carefully explained the treatment options and helped me make the best decision for my health. I am so grateful for his guidance and support.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 4">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Jason K.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">My meningioma surgery was a complete success thanks to Dr. Saroha. He is a true master of his craft and I couldn't be happier with the results. I am now back to living my life to the fullest and I am forever grateful to him for that.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 4">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Rachel D.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is an amazing neurosurgeon. Not only is he incredibly knowledgeable and skilled, but he is also kind, compassionate, and patient. He made sure I understood every step of the process and was always available to answer my questions. I can't recommend him enough.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 4">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Peter G.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I am so grateful to Dr. Saroha for his exceptional care during my meningioma treatment. His dedication to his patients is unparalleled and I am so thankful to have been in his capable hands. I highly recommend him to anyone in need of a neurosurgeon.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                                    <div class="storie-inner d-inline-block w-100">
-                                        <i class="flaticon-neurology d-inline-block"></i>
-                                        <h2 class="mb-0">What our patient say</h2>
-                                        <p class="mb-0">Praising pain was born give you a complete.</p>
-                                        <!--<a class="simple-link scndry-clr d-inline-block" href="stories.html" title="">MORE STORIES</a>-->
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div><!-- Testimonials & Stories Wrap -->
-                </div>
-            </section>
-            
             <?php include 'single-line-form.php';?>
 
 
@@ -366,15 +232,9 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Watch: Meningioma Videos by Dr. Arun Saroha</h2>
-      <p>Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, shares patient testimonials and expert insights on brain tumour diagnosis and surgery.</p>
+      <p>Dr. Arun Saroha, a neuro and spine surgeon, shares patient testimonials and expert insights on brain tumour diagnosis and surgery.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>
@@ -390,7 +250,7 @@
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Brain Tumour Surgery Recovery \u2014 Patient Testimonial","description":"A patient shares their recovery journey after brain tumour surgery with neurosurgeon Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg","uploadDate":"2025-09-17","contentUrl":"https://www.youtube.com/watch?v=mOv1ZCC1UY8","embedUrl":"https://www.youtube-nocookie.com/embed/mOv1ZCC1UY8","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include 'footer.php';?>

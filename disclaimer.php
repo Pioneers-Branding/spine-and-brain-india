@@ -51,8 +51,8 @@
                             <p>Please do not send urgent medical questions, medical reports or detailed health history through website forms or chat. We cannot give a diagnosis or treatment advice through these channels.</p>
 
                             <h2>3. AI-assisted content</h2>
-                            <p>Some articles on this website, including blog posts, are written with the help of artificial intelligence (AI) tools. Some images on this website are illustrations, which may be AI-generated, and do not show real patients, scans or outcomes.</p>
-                            <p>AI-assisted content can contain errors or become outdated. We do not claim that an article has been reviewed by a doctor unless the article itself says so and names the reviewer and review date.</p>
+                            <p>Some articles on this website, including blog posts, are written with the help of artificial intelligence (AI) tools. Some images on this website are illustrations, which may be AI-generated, and do not show real patients, scans or outcomes. Each blog post carries a notice saying that it is AI-assisted.</p>
+                            <p>AI-assisted content can contain errors or become outdated. We do not claim that an article has been reviewed by a doctor unless the article itself says so and names the reviewer and review date. Our approach is described in our <a href="/editorial-policy">Editorial Policy</a>.</p>
 
                             <h2>4. Every patient is different</h2>
                             <p>Treatment options, risks, recovery times and results differ from person to person and depend on the diagnosis, general health and many other factors. Any figures, timelines or outcomes described on this website are general information drawn from published medical literature or typical clinical experience. They are not a promise or guarantee of any result for you. All surgical and medical procedures carry risks, which your treating doctor will discuss with you before you decide on treatment.</p>
@@ -67,7 +67,7 @@
                             <p>If advertisements appear on this website, they are served by third-party networks. Their appearance does not mean that we or any doctor named on this website recommend or endorse the advertised product or service.</p>
 
                             <h2>8. Contact</h2>
-                            <p>Questions about this disclaimer can be sent to <a href="mailto:drarunsaroha@gmail.com">drarunsaroha@gmail.com</a> or by phone on <a href="tel:+917860000705">+91 78600 00705</a>.</p>
+                            <p>Questions about this disclaimer can be sent to <a href="mailto:drarunsaroha@gmail.com">drarunsaroha@gmail.com</a> or by phone on <a href="tel:+917860000705">+91 78600 00705</a>. See also our <a href="/privacy-policy">Privacy Policy</a>, <a href="/cookie-policy">Cookie Policy</a> and <a href="/terms-of-use">Terms of Use</a>.</p>
                         </div>
                     </div>
                 </div>

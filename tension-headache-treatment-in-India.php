@@ -493,14 +493,8 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26 years of experience specializing in headache and tension headache treatment.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with over 26 years of experience specializing in headache and tension headache treatment.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital, Press Enclave Road, Saket",
@@ -540,12 +534,6 @@
         "addressCountry": "IN"
       },
       "telephone": "+91-78600-00705",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "bestRating": "5",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "28.5274",
@@ -1358,7 +1346,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Tension Headache Treatment in India: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on headaches and migraine for patients in India and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on headaches and migraine for patients in India and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

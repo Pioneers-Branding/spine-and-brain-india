@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Can a herniated disc heal without surgery? A neurosurgeon explains how discs heal on their own, the non-surgical treatments that work, and when surgery is still needed." />
+        <meta name="description" content="Can a herniated disc heal without surgery? This guide explains how discs heal on their own, the non-surgical treatments that work, and when surgery is still needed." />
         <meta name="keywords" content="can a herniated disc heal without surgery, herniated disc without surgery, slipped disc natural healing, disc reabsorption, non-surgical herniated disc treatment, sciatica, Dr. Arun Saroha, spine surgeon India" />
 
         <title>Can a Herniated Disc Heal Without Surgery? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/can-a-herniated-disc-heal-without-surgery/" />
 <meta property="og:title" content="Can a Herniated Disc Heal Without Surgery? | Dr. Arun Saroha" />
-<meta property="og:description" content="Most herniated discs heal without surgery. A neurosurgeon explains how, which treatments actually help, how long it takes, and the signs that surgery is needed." />
+<meta property="og:description" content="Most herniated discs heal without surgery. This guide explains how, which treatments actually help, how long it takes, and the signs that surgery is needed." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Degenerative%20disc%20disease_11zon.webp" />
 <meta property="article:published_time" content="2026-07-31" />
 <meta property="article:modified_time" content="2026-07-31" />
@@ -54,12 +54,7 @@
       "dateModified": "2026-07-31",
       "image": "https://spineandbrainindia.com/assets/img/services/Degenerative%20disc%20disease_11zon.webp",
       "about": { "@type": "MedicalCondition", "name": "Herniated Disc" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -145,6 +135,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -180,11 +171,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Degenerative disc disease_11zon.webp" alt="Illustration of a herniated disc in the spine that can heal without surgery over time">
                                         </div>
 
-                                        <p class="post-byline">Published: 31 July 2026 &nbsp;|&nbsp; Medically reviewed by Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 31 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>If you have just been told you have a herniated (slipped) disc, the fear of surgery is often the first thing on your mind. Here is the honest, evidence-based answer: <strong>yes — most herniated discs heal without surgery.</strong> Around 9 out of 10 people recover with non-surgical treatment alone.</p>
@@ -233,7 +225,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Want to Heal Your Herniated Disc Without Surgery?</h3>
-                                            <p>The right non-surgical plan helps most people recover fully. Consult Dr. Arun Saroha, a leading neuro &amp; spine surgeon in India, for an accurate diagnosis and a treatment plan designed to get you better without an operation wherever possible.</p>
+                                            <p>The right non-surgical plan helps most people recover fully. Consult Dr. Arun Saroha, a neuro &amp; spine surgeon, for an accurate diagnosis and a treatment plan designed to get you better without an operation wherever possible.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -367,7 +360,7 @@ document.addEventListener('click', function (e) {
                 <h2 style="font-size:24px; color:#16243e; margin-bottom:16px;">Related Articles</h2>
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/how-do-i-know-if-my-slip-disc-is-serious/">How Do I Know If My Slipped Disc Is Serious?</a></li>
-                            <li><a href="/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/">Herniated Disc Treatment: 90% Improve Without Surgery</a></li>
+                            <li><a href="/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/">Herniated Disc Treatment: Most Improve Without Surgery</a></li>
                             <li><a href="/blog/when-does-back-pain-require-surgery/">When Does Back Pain Require Surgery?</a></li>
                             <li><a href="/blog/what-is-the-best-treatment-for-sciatica/">What Is the Best Treatment for Sciatica?</a></li>
                 </ul>
@@ -383,7 +376,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on disc problems and disc replacement &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on disc problems and disc replacement &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

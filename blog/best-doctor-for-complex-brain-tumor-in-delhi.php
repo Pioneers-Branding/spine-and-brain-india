@@ -12,7 +12,7 @@
         <meta name="description" content="Facing a complex brain tumor in Delhi? Learn what makes a tumor complex and how to choose the right neurosurgeon and centre, guided by Dr. Arun Saroha." />
         <meta name="keywords" content="best doctor for complex brain tumor in Delhi, best neurosurgeon for brain tumor in Delhi, complex brain tumor surgery Delhi, skull base tumor surgeon Delhi, awake craniotomy Delhi, eloquent brain tumor treatment, brain tumor second opinion Delhi, recurrent brain tumor surgery, Max Super Speciality Hospital Dwarka neurosurgeon, Dr. Arun Saroha neuro and spine surgeon" />
 
-        <title>Best Doctor for a Complex Brain Tumor in Delhi | Dr. Arun Saroha</title>
+        <title>Best Doctor for a Complex Brain Tumor in Delhi? How to Choose | Spine and Brain India</title>
         <link rel="canonical" href="https://spineandbrainindia.com/blog/best-doctor-for-complex-brain-tumor-in-delhi/" />
 
 <meta name="geo.region" content="IN" />
@@ -23,7 +23,7 @@
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/best-doctor-for-complex-brain-tumor-in-delhi/" />
-<meta property="og:title" content="Best Doctor for a Complex Brain Tumor in Delhi | Dr. Arun Saroha" />
+<meta property="og:title" content="Best Doctor for a Complex Brain Tumor in Delhi? How to Choose | Spine and Brain India" />
 <meta property="og:description" content="Facing a complex brain tumor in Delhi? Learn what makes a tumor complex and how to choose the right neurosurgeon and centre, guided by Dr. Arun Saroha." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20Tumor%20Surgery.webp" />
 <meta property="article:published_time" content="2026-07-10" />
@@ -51,7 +51,7 @@
                 {
                     "@type": "ListItem",
                     "position": 3,
-                    "name": "Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon",
+                    "name": "Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon",
                     "item": "https://spineandbrainindia.com/blog/best-doctor-for-complex-brain-tumor-in-delhi/"
                 }
             ]
@@ -59,19 +59,14 @@
         {
             "@type": "MedicalWebPage",
             "@id": "https://spineandbrainindia.com/blog/best-doctor-for-complex-brain-tumor-in-delhi/#article",
-            "headline": "Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon",
+            "headline": "Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon",
             "description": "Facing a complex brain tumor in Delhi? Learn what makes a tumor complex and how to choose the right neurosurgeon and centre, guided by Dr. Arun Saroha.",
             "inLanguage": "en",
             "url": "https://spineandbrainindia.com/blog/best-doctor-for-complex-brain-tumor-in-delhi/",
             "datePublished": "2026-07-10",
             "dateModified": "2026-07-10",
             "image": "https://spineandbrainindia.com/assets/img/services/Brain%20Tumor%20Surgery.webp",
-            "author": {
-                "@type": "Physician",
-                "name": "Dr. Arun Saroha",
-                "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-                "medicalSpecialty": "Neurosurgery"
-            },
+            "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
             "publisher": {
                 "@type": "MedicalClinic",
                 "name": "Spine and Brain India",
@@ -84,15 +79,10 @@
         {
             "@type": "Physician",
             "name": "Dr. Arun Saroha",
-            "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+            "url": "https://spineandbrainindia.com/about",
             "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-            "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+            "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
             "medicalSpecialty": "Neurosurgery",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "1045"
-            },
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "India",
@@ -107,7 +97,7 @@
                     "name": "Who is the best doctor for a complex brain tumor in Delhi?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "There is no single \"best\" doctor for everyone, because the right choice depends on your specific tumor. For a complex brain tumor, the best surgeon for you is a highly experienced neurosurgeon with a strong focus on brain tumor and skull base surgery, high case volume with tumors like yours, access to modern technology and a multidisciplinary team, and a habit of honest counselling. Dr. Arun Saroha, a neuro and spine surgeon with more than 26 years of experience practising at Max Super Speciality Hospital, Dwarka, Delhi, and in Gurugram, is one example of a surgeon who combines these qualities. The most reliable approach is to judge any specialist against clear criteria and, for major surgery, to seek a second opinion."
+                        "text": "There is no single \"best\" doctor for everyone, because the right choice depends on your specific tumor. For a complex brain tumor, the best surgeon for you is a highly experienced neurosurgeon with a strong focus on brain tumor and skull base surgery, high case volume with tumors like yours, access to modern technology and a multidisciplinary team, and a habit of honest counselling. The most reliable approach is to judge any specialist against clear criteria and, for major surgery, to seek a second opinion."
                     }
                 },
                 {
@@ -185,6 +175,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; margin-top: 30px; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -201,11 +192,11 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon</h1>
+                                <h1 class="mb-0">Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon</h1>
                                 <ol class="breadcrumb mb-0 justify-content-center">
                                     <li class="breadcrumb-item"><a href="/" title="Home">Home</a></li>
                                     <li class="breadcrumb-item"><a href="/blog/" title="Blog">Blog</a></li>
-                                    <li class="breadcrumb-item">Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon</li>
+                                    <li class="breadcrumb-item">Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon</li>
                                 </ol>
                             </div>
                         </div>
@@ -220,16 +211,17 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain Tumor Surgery.webp" alt="Experienced neurosurgeon studying detailed brain MRI scans to plan complex brain tumor surgery in Delhi">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expert insight: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Being told that you or someone you love has a <strong>complex brain tumor</strong> is one of the most frightening moments a family can face. In that moment, a single question rises above all others: <em>who is the best doctor to handle this in Delhi?</em> It is a natural and important question, because with a difficult tumor the choice of surgeon and centre can genuinely shape the outcome and the quality of life that follows.</p>
                                             <p>The honest answer is that there is no single name that is automatically "best" for everyone. What matters far more is finding a highly experienced neurosurgeon, working within a well-equipped centre and a strong multidisciplinary team, whose specific expertise matches your specific tumor. A tumor at the base of the skull, wrapped around vital blood vessels or sitting in an area that controls speech, is a very different challenge from a small, easily reachable growth, and it calls for a different depth of experience and technology.</p>
-                                            <p>This guide explains what actually makes a brain tumor "complex", why such cases need more than a talented pair of hands, and the practical criteria you can use to choose the right doctor and hospital in Delhi with confidence. It also covers when to seek a second opinion, the red-flag symptoms that need urgent care, and why many patients choose Dr. Arun Saroha, a neuro and spine surgeon with more than 26 years of experience practising in Delhi and Gurugram. This is educational information and not a substitute for a personal medical consultation.</p>
+                                            <p>This guide explains what actually makes a brain tumor "complex", why such cases need more than a talented pair of hands, and the practical criteria you can use to choose the right doctor and hospital in Delhi with confidence. It also covers when to seek a second opinion, the red-flag symptoms that need urgent care, and the questions to ask any specialist. It is published by the practice of Dr. Arun Saroha, a neuro and spine surgeon in Delhi and Gurugram, and does not rank any doctor. This is educational information and not a substitute for a personal medical consultation.</p>
                                         </div>
 
                                         <h2>What Makes a Brain Tumor "Complex"?</h2>
@@ -304,15 +296,14 @@
                                             <li><strong>Any sudden, severe or fast-changing neurological symptom</strong>, which should be treated as an emergency.</li>
                                         </ul>
                                         </div>
-                                        <h2>Why Patients Choose Dr. Arun Saroha in Delhi and Gurugram</h2>
-                                        <p>To see how these principles come together in practice, many patients and families in the region turn to <strong>Dr. Arun Saroha</strong>, a neuro and spine surgeon with more than 26 years of experience who practises at <strong>Max Super Speciality Hospital, Dwarka, Delhi</strong>, and in Gurugram. His work reflects the checklist described in this guide: extensive experience with brain tumor surgery, including complex and delicate cases, and the routine use of modern techniques such as neuronavigation, intraoperative neuromonitoring and awake craniotomy where they benefit the patient.</p>
-                                        <p>Just as important as technical skill is the surrounding support. Operating within a leading hospital means access to advanced imaging, a dedicated neuro intensive care unit, experienced neuro-anaesthetists, and neuro-oncology and radiation support, so that complex cases can be planned and managed by a full multidisciplinary team rather than a single individual.</p>
-                                        <p>Patients also value the approach to communication. That means explaining the diagnosis in plain, honest language, laying out all reasonable options, including non-surgical ones, and recommending surgery only when it is genuinely in the patient's best interest. Second opinions are welcomed, not resisted. For a decision as significant as complex brain tumor surgery, this combination of experience, technology, teamwork and transparency is exactly what patients should be looking for.</p>
+                                        <h2>About This Guide and Its Publisher</h2>
+                                        <p>This guide is published by Spine and Brain India, the practice of <strong>Dr. Arun Saroha</strong>, a neuro and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka. Because we have an interest in your choice, it does not rank or recommend any individual surgeon, including Dr. Saroha. Please apply the same criteria to every specialist you are considering, and feel free to seek a second opinion.</p>
                                         <p>A gentle reminder: every tumor and every scan is different, so the right plan can only be decided after a proper, in-person evaluation. If you have a diagnosis that worries you, or symptoms that concern you, the wisest step is to consult a qualified specialist directly — you are welcome to book a consultation with Dr. Arun Saroha to have your scans reviewed and your options explained in plain language.</p>
 
                                         <div class="blog-cta">
                                             <h3>Have a concern that needs expert advice?</h3>
-                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, one of India's leading neuro and spine surgeons, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, neuro and spine surgeon, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a consultation">Book a Consultation</a>
                                         </div>
 
@@ -360,7 +351,7 @@
                                     <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                                 </button>
                                 <div class="accordion__content">
-                                    <p>There is no single "best" doctor for everyone, because the right choice depends on your specific tumor. For a complex brain tumor, the best surgeon for you is a highly experienced neurosurgeon with a strong focus on brain tumor and skull base surgery, high case volume with tumors like yours, access to modern technology and a multidisciplinary team, and a habit of honest counselling. Dr. Arun Saroha, a neuro and spine surgeon with more than 26 years of experience practising at Max Super Speciality Hospital, Dwarka, Delhi, and in Gurugram, is one example of a surgeon who combines these qualities. The most reliable approach is to judge any specialist against clear criteria and, for major surgery, to seek a second opinion.</p>
+                                    <p>There is no single "best" doctor for everyone, because the right choice depends on your specific tumor. For a complex brain tumor, the best surgeon for you is a highly experienced neurosurgeon with a strong focus on brain tumor and skull base surgery, high case volume with tumors like yours, access to modern technology and a multidisciplinary team, and a habit of honest counselling. The most reliable approach is to judge any specialist against clear criteria and, for major surgery, to seek a second opinion.</p>
                                 </div>
                             </div>
 
@@ -471,15 +462,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain tumour diagnosis and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain tumour diagnosis and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>
@@ -495,7 +480,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Brain Tumour Surgery Recovery \u2014 Patient Testimonial","description":"A patient shares their recovery journey after brain tumour surgery with neurosurgeon Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg","uploadDate":"2025-09-17","contentUrl":"https://www.youtube.com/watch?v=mOv1ZCC1UY8","embedUrl":"https://www.youtube-nocookie.com/embed/mOv1ZCC1UY8","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

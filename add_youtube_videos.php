@@ -46,6 +46,9 @@ $V = [
     'YaqEacpw-kE' => ['title' => "Understanding a Complex Neurological Condition", 'date' => '2024-02-19', 'desc' => "Dr. Arun Saroha explains the intricacies of a complex neurological condition."],
     'LvqwN1WwQ14' => ['title' => "Disc Replacement Surgery — Overview", 'date' => '2024-02-09', 'desc' => "An overview of artificial disc replacement surgery by Dr. Arun Saroha."],
 ];
+/* NMC Guidelines on Ethical Advertising (06-10-2026), cl. 8.1(xi): no patient testimonials in promotion.
+ * Testimonial videos stay in the list above for reference but are never rendered. */
+$V = array_filter($V, function ($v) { return stripos($v['title'], 'Patient Testimonial') === false; });
 
 /* ---------------------------------------------------------------------------
  * 2. Topic buckets -> ordered video ids + human label
@@ -377,16 +380,16 @@ foreach ($files as $file) {
     // Headings / copy
     if ($isBlog) {
         $heading  = 'Related Videos by Dr. Arun Saroha';
-        $subtitle = 'Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on ' . htmlspecialchars($label) . ' &mdash; related to this article.';
+        $subtitle = 'Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on ' . htmlspecialchars($label) . ' &mdash; related to this article.';
         $withSchema = true;
     } elseif ($city !== '') {
         $locationTitle = ucwords(str_replace('-', ' ', $city));
         $heading  = htmlspecialchars($treatmentTitle) . ' in ' . htmlspecialchars($locationTitle) . ': Watch Expert Videos';
-        $subtitle = 'Dr. Arun Saroha shares patient testimonials and expert guidance on ' . htmlspecialchars($label) . ' for patients in ' . htmlspecialchars($locationTitle) . ' and across India.';
+        $subtitle = 'Dr. Arun Saroha shares guidance on ' . htmlspecialchars($label) . ' for patients in ' . htmlspecialchars($locationTitle) . ' and across India.';
         $withSchema = false;
     } else {
         $heading  = 'Watch: ' . htmlspecialchars($treatmentTitle) . ' Videos by Dr. Arun Saroha';
-        $subtitle = 'Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, shares patient testimonials and expert insights on ' . htmlspecialchars($label) . '.';
+        $subtitle = 'Dr. Arun Saroha, brain &amp; spine surgeon, shares insights on ' . htmlspecialchars($label) . '.';
         $withSchema = true;
     }
 

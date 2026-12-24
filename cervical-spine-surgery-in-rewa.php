@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-<title>Expert Cervical Spine Surgery in Rewa - Dr. Arun Saroha, Leading Spine Specialist</title>
+<title>Expert Cervical Spine Surgery in Rewa - Dr. Arun Saroha, Neuro &amp; Spine Surgeon</title>
 
-<meta name="description" content="Get expert cervical spine surgery in Rewa by Dr. Arun Saroha, India's leading spine surgeon. Advanced treatment for neck pain, herniated discs and spinal stenosis. Book now!" />
+<meta name="description" content="Get expert cervical spine surgery in Rewa by Dr. Arun Saroha, neuro and spine surgeon. Advanced treatment for neck pain, herniated discs and spinal stenosis. Book now!" />
         
 <meta name="keywords" content="Cervical Spine Surgery in Rewa, Cervical Spine Surgeon, Cervical Disc Surgery" />
 <link rel="canonical" href="https://spineandbrainindia.com/cervical-spine-surgery-in-madhya-pradesh" />
@@ -47,7 +47,7 @@
           "name": "Which surgery is best for cervical spine?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The best cervical spine surgeons recommend surgery based on individual conditions. ACDF is ideal for herniated discs with nerve compression. Cervical disc replacement suits younger patients wanting mobility preservation. Top cervical spine surgeons like Dr. Arun Saroha evaluate each case using advanced imaging to determine the optimal surgical approach for long-term success."
+            "text": "The cervical spine surgeons recommend surgery based on individual conditions. ACDF is ideal for herniated discs with nerve compression. Cervical disc replacement suits younger patients wanting mobility preservation. Cervical spine surgeons like Dr. Arun Saroha evaluate each case using advanced imaging to determine the optimal surgical approach for long-term success."
           }
         },
         {
@@ -402,8 +402,8 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/cervical-spine-surgery-in-rewa" />
-<meta property="og:title" content="Expert Cervical Spine Surgery in Rewa - Dr. Arun Saroha, Leading Spine Specialist" />
-<meta property="og:description" content="Expert cervical spine surgery in Rewa with Dr. Arun Saroha, leading spine specialist offering advanced treatment for neck pain, herniated discs, and spinal stenosis." />
+<meta property="og:title" content="Expert Cervical Spine Surgery in Rewa - Dr. Arun Saroha, Neuro &amp; Spine Surgeon" />
+<meta property="og:description" content="Expert cervical spine surgery in Rewa with Dr. Arun Saroha, neuro and spine surgeon offering advanced treatment for neck pain, herniated discs, and spinal stenosis." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -413,15 +413,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Rewa",
@@ -438,11 +433,6 @@
         "addressLocality": "Rewa",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -453,7 +443,7 @@
       "@type": "MedicalProcedure",
       "name": "Cervical Spine Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -468,7 +458,7 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">Expert Cervical Spine Surgery in Rewa - Dr. Arun Saroha, Leading Spine Specialist</h1>
+                                <h1 class="mb-0">Expert Cervical Spine Surgery in Rewa - Dr. Arun Saroha, Neuro &amp; Spine Surgeon</h1>
                                 
                             </div>
                         </div><!-- Page Title Wrap -->
@@ -610,7 +600,7 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p class="lead mb-4 mb-md-5 fs-6 fs-md-5">Dr. Arun Saroha is a renowned <a href="https://spineandbrainindia.com/">Best neurosurgeon in rewa</a> specializing in advanced Cervical Spine Surgery in Rewa with over 26+ years of experience, making him one of the top specialists for Cervical Spine Surgery in Rewa. His expertise in treating complex spine conditions, including degenerative disc disease, herniated discs, and spinal cord compression, has earned him a reputation for delivering excellent outcomes. As a leading cervical surgeon, Dr. Saroha has successfully performed thousands of surgeries, including minimally invasive procedures like Anterior Cervical Discectomy and Fusion (ACDF) and cervical disc replacement, which are known for their precision and faster recovery times. He is committed to offering personalized care, ensuring that each patient receives a thorough evaluation and the most appropriate treatment for their specific condition.
+                    <p class="lead mb-4 mb-md-5 fs-6 fs-md-5">Dr. Arun Saroha is a renowned <a href="https://spineandbrainindia.com/">neurosurgeon in rewa</a> specializing in advanced Cervical Spine Surgery in Rewa with over 26+ years of experience, making him a specialist for Cervical Spine Surgery in Rewa. His expertise in treating complex spine conditions, including degenerative disc disease, herniated discs, and spinal cord compression, has earned him a reputation for delivering excellent outcomes. As a leading cervical surgeon, Dr. Saroha has successfully performed thousands of surgeries, including minimally invasive procedures like Anterior Cervical Discectomy and Fusion (ACDF) and cervical disc replacement, which are known for their precision and faster recovery times. He is committed to offering personalized care, ensuring that each patient receives a thorough evaluation and the most appropriate treatment for their specific condition.
                     </p>                   
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -643,7 +633,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    The <span class="keyword-highlight">best cervical spine surgeons</span> recommend surgery based on individual conditions. ACDF is ideal for herniated discs with nerve compression. Cervical disc replacement suits younger patients wanting mobility preservation. <span class="keyword-highlight">Top cervical spine surgeons</span> like Dr. Arun Saroha evaluate each case using advanced imaging to determine the optimal surgical approach for long-term success.
+                    The <span class="keyword-highlight">cervical spine surgeons</span> recommend surgery based on individual conditions. ACDF is ideal for herniated discs with nerve compression. Cervical disc replacement suits younger patients wanting mobility preservation. <span class="keyword-highlight">Cervical spine surgeons</span> like Dr. Arun Saroha evaluate each case using advanced imaging to determine the optimal surgical approach for long-term success.
                 </div>
             </div>
         </div>
@@ -745,11 +735,11 @@
                     <div class="container">
                         <div class="request-consult-wrap d-flex flex-wrap align-items-center position-relative w-100">
                             <div class="request-consult-title">
-                                <h3 class="mb-0"> Consult Dr. Arun Saroha, For The Best Cervical Spine Surgery in Rewa</h3>
+                                <h3 class="mb-0"> Consult Dr. Arun Saroha, For The Cervical Spine Surgery in Rewa</h3>
                                
                             </div>
                             <div class="request-consult-form">
-                                <p class="mb-0">Choose The Best Cervical Spine Surgery in Rewa. Contact our top Spine Surgeon in Rewa to book your consultation now.</p>
+                                <p class="mb-0">Choose The Cervical Spine Surgery in Rewa. Contact our top Spine Surgeon in Rewa to book your consultation now.</p>
                             
                             <!--CTA Form-->
                             <?php include 'cta-form.php';?>
@@ -819,7 +809,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Cervical Spine Surgery in Rewa: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on spine health and surgery for patients in Rewa and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on spine health and surgery for patients in Rewa and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

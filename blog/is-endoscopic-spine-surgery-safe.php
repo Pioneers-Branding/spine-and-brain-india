@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Is endoscopic spine surgery safe? A neurosurgeon explains the real risks, benefits, ideal cases and recovery so you can decide with confidence." />
+        <meta name="description" content="Is endoscopic spine surgery safe? This guide explains the real risks, benefits, ideal cases and recovery so you can decide with confidence." />
         <meta name="keywords" content="endoscopic spine surgery, is endoscopic spine surgery safe, endoscopic discectomy, minimally invasive spine surgery, keyhole spine surgery, herniated disc surgery, spinal stenosis treatment, endoscopic spine surgery risks, endoscopic spine surgery recovery, spine surgery in India, best spine surgeon in India, Dr. Arun Saroha, neurosurgeon Gurugram" />
 
         <title>Is Endoscopic Spine Surgery Safe? The Facts | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/is-endoscopic-spine-surgery-safe/" />
 <meta property="og:title" content="Is Endoscopic Spine Surgery Safe? The Facts | Dr. Arun Saroha" />
-<meta property="og:description" content="Is endoscopic spine surgery safe? A neurosurgeon explains the real risks, benefits, ideal cases and recovery so you can decide with confidence." />
+<meta property="og:description" content="Is endoscopic spine surgery safe? This guide explains the real risks, benefits, ideal cases and recovery so you can decide with confidence." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/endoscopic%20surgery.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/is-endoscopic-spine-surgery-safe/#article",
       "headline": "Is Endoscopic Spine Surgery Safe? Risks, Benefits and Recovery",
-      "description": "A neurosurgeon's honest guide to the safety of endoscopic spine surgery, including how it works, the conditions it treats, its benefits, real risks and recovery timeline.",
+      "description": "A honest guide to the safety of endoscopic spine surgery, including how it works, the conditions it treats, its benefits, real risks and recovery timeline.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/is-endoscopic-spine-surgery-safe/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/endoscopic%20surgery.webp",
       "about": { "@type": "MedicalCondition", "name": "Herniated Disc and Spinal Stenosis" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/endoscopic surgery.webp" alt="Surgeon performing minimally invasive endoscopic spine surgery using a camera-guided tube through a small keyhole incision">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expertise: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>The word "surgery" on the spine understandably makes people anxious. When patients hear that a slipped disc or a pinched nerve may need an operation, the very next thought is often, "Is it safe? Could something go wrong so close to my nerves?" And if you have read about <strong>endoscopic (keyhole) spine surgery</strong> — where the whole procedure is done through a cut smaller than a fingernail — it is natural to wonder whether something that looks so simple can really be safe and effective.</p>
@@ -276,7 +268,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Considering endoscopic spine surgery?</h3>
-                                            <p>If you are living with sciatica, a slipped disc or a pinched nerve and want to know whether a safe, keyhole approach is right for you, do not decide alone. Book a consultation with Dr. Arun Saroha, a leading neuro &amp; spine surgeon, for an honest assessment of your MRI, your options and the safest path forward.</p>
+                                            <p>If you are living with sciatica, a slipped disc or a pinched nerve and want to know whether a safe, keyhole approach is right for you, do not decide alone. Book a consultation with Dr. Arun Saroha, a neuro &amp; spine surgeon, for an honest assessment of your MRI, your options and the safest path forward.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -435,7 +428,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on spine health and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on spine health and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

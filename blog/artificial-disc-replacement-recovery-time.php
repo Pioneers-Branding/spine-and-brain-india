@@ -42,19 +42,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/artificial-disc-replacement-recovery-time/#article",
       "headline": "Artificial Disc Replacement Recovery Time: A Week-by-Week Guide",
-      "description": "A neurosurgeon's realistic, week-by-week guide to artificial disc replacement recovery time for cervical and lumbar ADR, including timelines, physiotherapy, and warning signs.",
+      "description": "A realistic, week-by-week guide to artificial disc replacement recovery time for cervical and lumbar ADR, including timelines, physiotherapy, and warning signs.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/artificial-disc-replacement-recovery-time/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Disc%20Replacement%20Surgery_11zon.webp",
       "about": { "@type": "MedicalProcedure", "name": "Artificial Disc Replacement" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -64,11 +59,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1045" },
       "address": { "@type": "PostalAddress", "addressLocality": "India", "addressCountry": "IN" }
     },
     {
@@ -102,6 +96,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -137,11 +132,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Disc Replacement Surgery_11zon.webp" alt="Artificial disc replacement recovery time — cervical and lumbar ADR healing guide by Dr. Arun Saroha">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Reviewed by: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>If you are preparing for artificial disc replacement, one question is almost always at the top of your mind: <strong>how long will it take to feel like yourself again?</strong> It is a fair question. You want to plan work, family responsibilities, travel, and the small everyday freedoms &mdash; driving to the market, playing with your grandchildren, sleeping through the night &mdash; that a painful neck or back has been quietly taking away.</p>
@@ -251,7 +247,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Considering disc replacement, or unsure about your recovery?</h3>
-                                            <p>Every spine is different, and so is every recovery. Get a clear, personalised assessment of whether artificial disc replacement is right for you, along with a realistic timeline and rehabilitation plan. Consult Dr. Arun Saroha, one of India&rsquo;s leading neuro &amp; spine surgeons, and move forward with confidence.</p>
+                                            <p>Every spine is different, and so is every recovery. Get a clear, personalised assessment of whether artificial disc replacement is right for you, along with a realistic timeline and rehabilitation plan. Consult Dr. Arun Saroha, neuro &amp; spine surgeon, and move forward with confidence.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -385,7 +382,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/is-disc-replacement-surgery-worth-it/">Is Disc Replacement Surgery Worth It? An Honest Guide</a></li>
                             <li><a href="/blog/minimally-invasive-spine-surgery-is-it-right-for-you-benefits-risks-recovery-time/">Minimally Invasive Spine Surgery: Is It Right for You?</a></li>
                             <li><a href="/blog/can-cervical-spondylosis-be-cured-recovery-treatment-guide/">Can Cervical Spondylosis Be Cured? A Recovery and Treatment Guide</a></li>
-                            <li><a href="/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/">Herniated Disc Treatment: 90% of Patients Improve Without Surgery — Here&#039;s How</a></li>
+                            <li><a href="/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/">Herniated Disc Treatment: Why Most Patients Improve Without Surgery — Here&#039;s How</a></li>
                 </ul>
             </div>
         </div>
@@ -399,7 +396,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on artificial disc replacement surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on artificial disc replacement surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

@@ -8,7 +8,7 @@
 <title>Microvascular Decompression Surgery in Anantapur | Cost of MVD Surgery
 </title>
 
-<meta name="description" content="Expert microvascular decompression surgery in Anantapur by Dr. Arun Saroha. Advanced treatment for trigeminal neuralgia and nerve compression. 9000+ surgeries. Consult now!" />
+<meta name="description" content="Expert microvascular decompression surgery in Anantapur by Dr. Arun Saroha. Advanced treatment for trigeminal neuralgia and nerve compression. Consult now!" />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/microvascular-decompression-surgery-in-anantapur" />
@@ -82,7 +82,7 @@
       "name": "Why choose Dr. Arun Saroha for MVD surgery in Anantapur?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "He is a leading neurosurgeon in Anantapur with vast experience in MVD. Patients trust him for precision, care, and excellent outcomes."
+        "text": "He is a neurosurgeon with experience in MVD. Patients trust him for precision, care, and excellent outcomes."
       }
     }
   ]
@@ -300,15 +300,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Anantapur",
@@ -325,11 +320,6 @@
         "addressLocality": "Anantapur",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -340,7 +330,7 @@
       "@type": "MedicalProcedure",
       "name": "Microvascular Decompression Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -419,7 +409,7 @@
                     
                     <p>Dr. Arun Saroha is a highly regarded neurosurgeon with over two decades of experience specializing in Microvascular Decompression Surgery, including spine tumor surgery in Anantapur. He is renowned for his expertise in treating both benign and malignant spinal tumors using advanced techniques like endoscopic and minimally invasive spine surgeries, which ensure quicker recovery, reduced pain, and minimal scarring. Dr. Saroha leads a multidisciplinary team that works together to provide comprehensive care tailored to each patient’s needs.
                     </p>
-                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to ensure precision during surgery, making him one of the most trusted specialists in the field. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
+                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to ensure precision during surgery, making him a specialist in the field. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -512,7 +502,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                     Dr. Arun Saroha is a highly skilled neurosurgeon with expertise in cranial nerve decompression. His success rate, precision, and patient-first care make him a top choice for MVD in Anantapur.
+                     Dr. Arun Saroha is a highly skilled neurosurgeon with expertise in cranial nerve decompression. His success rate, precision, and patient-first care make him an option for MVD in Anantapur.
                 </div>
             </div>
         </div>
@@ -648,7 +638,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Microvascular Decompression Surgery in Anantapur: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on neurological conditions and brain care for patients in Anantapur and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on neurological conditions and brain care for patients in Anantapur and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

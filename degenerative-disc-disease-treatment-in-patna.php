@@ -433,15 +433,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Patna",
@@ -458,11 +453,6 @@
         "addressLocality": "Patna",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -473,7 +463,7 @@
       "@type": "MedicalProcedure",
       "name": "Degenerative Disc Disease Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -547,8 +537,8 @@
 
 
 
-                                  <h3 class="mt-3">Professional Memberships and Awards</h3>
-                                       <p>Dr. Saroha is a member of many prestigious organizations in the field of neurology and spine surgery in Patna and the USA. He has been honored with many prestigious awards in the field of neurosurgery, including the Spine Surgeon Award by Big Research Awards. He has participated in various symposiums and workshops and has attended numerous national and international conferences.</p>
+                                  <h3 class="mt-3">Professional Memberships</h3>
+                                       <p>Dr. Saroha is a member of many prestigious organizations in the field of neurology and spine surgery in Patna and the USA. He has participated in various symposiums and workshops and has attended numerous national and international conferences.</p>
                                        
                                   <h3>Degenerative Disc Surgery in Patna</h3>
                                         <p>Degenerative disc surgery is a treatment option for patients with severe symptoms of degenerative disc disease that have not responded to non-surgical treatments. Dr. Saroha has performed more than nine thousand surgeries successfully over the years and is an expert in the field of degenerative disc surgery.</p>
@@ -576,13 +566,13 @@
                         <div class="container">
                             
                             <div class="team-detail-wrap">
-                               <h3 class="mb-0">Best Doctor for Degenerative Disc in Patna</h3>
+                               <h3 class="mb-0">Doctor for Degenerative Disc in Patna</h3>
                                
                                
                                
                                
                                
-                               <p>Dr. Arun Saroha is widely regarded as one of the best doctors for degenerative discs in Patna. His vast experience, skills, and expertise in the field of neurosurgery and spine surgery make him a sought-after specialist for the treatment of degenerative disc disease. He is known for his compassionate approach toward patients and his commitment to providing the best possible care and treatment.</p>
+                               <p>Dr. Arun Saroha is widely regarded as a doctor for degenerative discs in Patna. His vast experience, skills, and expertise in the field of neurosurgery and spine surgery make him a sought-after specialist for the treatment of degenerative disc disease. He is known for his compassionate approach toward patients and his commitment to providing the best possible care and treatment.</p>
                                
                             </div>
                             
@@ -678,11 +668,11 @@
                                
 
 <!--                                            <p><ol>-->
-<!--                                                <li>Vast Experience: Dr. Saroha has over 26 years of experience in the field of neurosurgery, having worked with some of the top neurosurgical hospitals in Patna, including VIMHANS, Paras Hospital, Artemis Hospital, and Max Hospital. He has performed over nine thousand successful surgeries, making him a highly skilled and experienced surgeon.</li></p>-->
+<!--                                                <li>Vast Experience: Dr. Saroha has over 26 years of experience in the field of neurosurgery, having worked at hospitals including VIMHANS, Paras Hospital, Artemis Hospital and Max Hospital. This makes him a highly skilled and experienced surgeon.</li></p>-->
                                                
 <!--                                               <li>Specialization in Spine Disorders: Dr. Saroha has a particular interest in treating spine disorders and is an expert in degenerative spine disorders, disc replacements, and complex spine fixation. He offers comprehensive care for all types of neurological problems, and his team provides the best possible treatment options for patients.-->
 <!--</li>-->
-<!--                                                <li>Awards and Accolades: Dr. Saroha has received many prestigious awards in the field of neurosurgery, including the Spine Surgeon Award by Big Research Awards. He has also participated in various symposiums and workshops and has attended numerous national and international conferences, showcasing his expertise in the field.-->
+<!--                                                <li>Academic activity: He has participated in various symposiums and workshops and has attended numerous national and international conferences, showcasing his expertise in the field.-->
 
 <!--</li>                                         <li>Association with Prestigious Organizations: Dr. Saroha is associated with many prestigious organizations in the field of neurology and spine surgery in Patna and the USA. He is a member of the American Association of Neurological Surgeons, the Neurological Society of India, and the Spinal Cord Society, to name a few.-->
 <!--</li>-->
@@ -714,11 +704,11 @@
                                
 
                                             <p><ol>
-                                                <li>Vast Experience: Dr. Saroha has over 26 years of experience in the field of neurosurgery, having worked with some of the top neurosurgical hospitals in Patna, including VIMHANS, Paras Hospital, Artemis Hospital, and Max Hospital. He has performed over nine thousand successful surgeries, making him a highly skilled and experienced surgeon.</li></p>
+                                                <li>Vast Experience: Dr. Saroha has over 26 years of experience in the field of neurosurgery, having worked at hospitals including VIMHANS, Paras Hospital, Artemis Hospital and Max Hospital. This makes him a highly skilled and experienced surgeon.</li></p>
                                                
                                                <li>Specialization in Spine Disorders: Dr. Saroha has a particular interest in treating spine disorders and is an expert in degenerative spine disorders, disc replacements, and complex spine fixation. He offers comprehensive care for all types of neurological problems, and his team provides the best possible treatment options for patients.
 </li>
-                                                <li>Awards and Accolades: Dr. Saroha has received many prestigious awards in the field of neurosurgery, including the Spine Surgeon Award by Big Research Awards. He has also participated in various symposiums and workshops and has attended numerous national and international conferences, showcasing his expertise in the field.
+                                                <li>Academic activity: He has participated in various symposiums and workshops and has attended numerous national and international conferences, showcasing his expertise in the field.
 
 </li>                                         <li>Association with Prestigious Organizations: Dr. Saroha is associated with many prestigious organizations in the field of neurology and spine surgery in Patna and the USA. He is a member of the American Association of Neurological Surgeons, the Neurological Society of India, and the Spinal Cord Society, to name a few.
 </li>
@@ -729,7 +719,7 @@
                                             
                                             </div>
                     
-                    <!--<p class="lead mb-4 mb-md-5 fs-6 fs-md-5">Dr. Arun Saroha is a renowned <a href="https://spineandbrainindia.com/">Best neurosurgeon in patna</a> specializing in advanced Cervical Spine Surgery in Patna with over 26+ years of experience, making him one of the top specialists for Cervical Spine Surgery in Patna. His expertise in treating complex spine conditions, including degenerative disc disease, herniated discs, and spinal cord compression, has earned him a reputation for delivering excellent outcomes. As a leading cervical surgeon, Dr. Saroha has successfully performed thousands of surgeries, including minimally invasive procedures like Anterior Cervical Discectomy and Fusion (ACDF) and cervical disc replacement, which are known for their precision and faster recovery times. He is committed to offering personalized care, ensuring that each patient receives a thorough evaluation and the most appropriate treatment for their specific condition.-->
+                    <!--<p class="lead mb-4 mb-md-5 fs-6 fs-md-5">Dr. Arun Saroha is a renowned <a href="https://spineandbrainindia.com/">neurosurgeon in patna</a> specializing in advanced Cervical Spine Surgery in Patna with over 26+ years of experience, making him a specialist for Cervical Spine Surgery in Patna. His expertise in treating complex spine conditions, including degenerative disc disease, herniated discs, and spinal cord compression, has earned him a reputation for delivering excellent outcomes. As a leading cervical surgeon, Dr. Saroha has successfully performed thousands of surgeries, including minimally invasive procedures like Anterior Cervical Discectomy and Fusion (ACDF) and cervical disc replacement, which are known for their precision and faster recovery times. He is committed to offering personalized care, ensuring that each patient receives a thorough evaluation and the most appropriate treatment for their specific condition.-->
                     <!--</p>                   -->
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -872,7 +862,7 @@
                     <div class="container">
                         <div class="request-consult-wrap d-flex flex-wrap align-items-center position-relative w-100">
                             <div class="request-consult-title">
-                                <h3 class="mb-0"> Consult Dr. Arun Saroha, For The Best Degenerative Disc Disease Treatment in Patna</h3>
+                                <h3 class="mb-0"> Consult Dr. Arun Saroha, For The Degenerative Disc Disease Treatment in Patna</h3>
                                
                             </div>
                             <div class="request-consult-form">
@@ -946,7 +936,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Degenerative Disc Disease Treatment in Patna: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on disc problems and disc replacement for patients in Patna and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on disc problems and disc replacement for patients in Patna and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

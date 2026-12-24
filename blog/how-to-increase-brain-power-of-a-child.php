@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="A neurosurgeon's evidence-based guide for parents on how to increase a child's brain power: nutrition, sleep, play, reading and warning signs to watch." />
+        <meta name="description" content="An evidence-based guide for parents on how to increase a child's brain power: nutrition, sleep, play, reading and warning signs to watch." />
         <meta name="keywords" content="how to increase brain power of a child, child brain development, boost child memory, brain foods for kids, child neuroplasticity, sleep and child brain, screen time for children, developmental milestones, learning through play, Dr. Arun Saroha, neurosurgeon in India" />
 
         <title>How to Increase Brain Power of a Child: Parent Guide | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/how-to-increase-brain-power-of-a-child/" />
 <meta property="og:title" content="How to Increase Brain Power of a Child: Parent Guide | Dr. Arun Saroha" />
-<meta property="og:description" content="A neurosurgeon's evidence-based guide for parents on how to increase a child's brain power: nutrition, sleep, play, reading and warning signs to watch." />
+<meta property="og:description" content="An evidence-based guide for parents on how to increase a child's brain power: nutrition, sleep, play, reading and warning signs to watch." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/brainsurgery.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/how-to-increase-brain-power-of-a-child/#article",
       "headline": "How to Increase the Brain Power of a Child",
-      "description": "A practical, neurosurgeon-reviewed guide for parents on boosting a child's brain power through nutrition, sleep, play, reading, activity and emotional security, plus the warning signs that need a doctor.",
+      "description": "A practical guide for parents on boosting a child's brain power through nutrition, sleep, play, reading, activity and emotional security, plus the warning signs that need a doctor.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/how-to-increase-brain-power-of-a-child/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/brainsurgery.webp",
       "about": { "@type": "MedicalCondition", "name": "Child Brain Development" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -151,6 +141,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -186,16 +177,17 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/brainsurgery.webp" alt="Child learning and playing, illustrating healthy brain development">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Reviewed by: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Every parent wants a bright, curious, confident child &mdash; and it is natural to wonder whether there is a secret formula that makes a young brain sharper. The good news is that "brain power" is not fixed at birth. A child's brain is remarkably shapeable, and the everyday choices you make about food, sleep, play and love genuinely help it grow.</p>
                                             <p>There is no magic pill and no need for expensive gadgets or flashcards from the cradle. What the science actually points to is refreshingly ordinary: nourishing meals, enough sleep, plenty of talking and reading, real play, movement, music, and a home where a child feels safe. These are the true "brain foods" of childhood.</p>
-                                            <p>In this guide, written from a neurosurgeon's perspective, we explain how a child's brain develops and then walk through practical, evidence-based ways to support it &mdash; along with the warning signs that mean it is time to have your child checked by a doctor.</p>
+                                            <p>In this guide, written for patients and families, we explain how a child's brain develops and then walk through practical, evidence-based ways to support it &mdash; along with the warning signs that mean it is time to have your child checked by a doctor.</p>
                                         </div>
 
                                         <h2>How a child's brain actually develops</h2>
@@ -259,7 +251,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Concerned about your child's headaches, seizures or development?</h3>
-                                            <p>If your child has persistent severe headaches, a seizure, delayed or lost milestones, or worrying symptoms after a head injury, do not wait and wonder. Consult Dr. Arun Saroha, one of India's leading neuro &amp; spine surgeons, for an accurate assessment and clear, compassionate guidance on the right next step.</p>
+                                            <p>If your child has persistent severe headaches, a seizure, delayed or lost milestones, or worrying symptoms after a head injury, do not wait and wonder. Consult Dr. Arun Saroha, neuro &amp; spine surgeon, for an accurate assessment and clear, compassionate guidance on the right next step.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -403,7 +396,7 @@ document.addEventListener('click', function (e) {
                 <h2 style="font-size:24px; color:#16243e; margin-bottom:16px;">Related Articles</h2>
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/are-all-brain-tumors-cancerous/">Are All Brain Tumors Cancerous? Benign vs. Malignant Explained</a></li>
-                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon</a></li>
+                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon</a></li>
                             <li><a href="/blog/brain-stroke-symptoms/">Brain Stroke Symptoms: How to Recognise a Stroke Fast (BE-FAST)</a></li>
                             <li><a href="/blog/brain-tumor-symptoms-most-patients-miss-until-its-too-late-early-warning-guide/">Brain Tumor Symptoms Most Patients Miss Until It&#039;s Too Late: An Early Warning Guide</a></li>
                 </ul>
@@ -419,7 +412,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain health, memory and nutrition &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain health, memory and nutrition &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

@@ -10,10 +10,10 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Can degenerative disc disease be cured? A spine surgeon shares a real recovery roadmap: diagnosis, physiotherapy, posture fixes, weight control and when surgery is needed." />
+        <meta name="description" content="Can degenerative disc disease be cured? This guide shares a real recovery roadmap: diagnosis, physiotherapy, posture fixes, weight control and when surgery is needed." />
         <meta name="keywords" content="how I cured my degenerative disc disease, degenerative disc disease, degenerative disc disease treatment in India, disc degeneration exercises, physiotherapy for disc disease, core strengthening for back pain, chronic back pain relief, herniated disc, when is spine surgery needed, lumbar disc, spine health, neurosurgeon, Dr. Arun Saroha" />
 
-        <title>How I Cured My Degenerative Disc Disease | Dr. Arun Saroha</title>
+        <title>Degenerative Disc Disease Recovery Roadmap | Dr. Arun Saroha</title>
         <link rel="canonical" href="https://spineandbrainindia.com/blog/how-i-cured-my-degenerative-disc-disease-2/" />
 
 <!-- Unified SEO Schema and Tags -->
@@ -25,8 +25,8 @@
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/how-i-cured-my-degenerative-disc-disease-2/" />
-<meta property="og:title" content="How I Cured My Degenerative Disc Disease | Dr. Arun Saroha" />
-<meta property="og:description" content="Can degenerative disc disease be cured? A spine surgeon shares a real recovery roadmap: diagnosis, physiotherapy, posture fixes, weight control and when surgery is needed." />
+<meta property="og:title" content="Degenerative Disc Disease Recovery Roadmap | Dr. Arun Saroha" />
+<meta property="og:description" content="Can degenerative disc disease be cured? This guide shares a real recovery roadmap: diagnosis, physiotherapy, posture fixes, weight control and when surgery is needed." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Degenerative%20disc%20disease_11zon.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -46,7 +46,7 @@
     {
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/how-i-cured-my-degenerative-disc-disease-2/#article",
-      "headline": "How I Cured My Degenerative Disc Disease: A Recovery Roadmap",
+      "headline": "Degenerative Disc Disease: A Recovery Roadmap",
       "description": "A neuro and spine surgeon's honest, story-led roadmap to becoming pain-free with degenerative disc disease: accurate diagnosis, physiotherapy, posture and ergonomics, weight control, staying active, and when injections or surgery are truly needed.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/how-i-cured-my-degenerative-disc-disease-2/",
@@ -54,12 +54,7 @@
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Degenerative%20disc%20disease_11zon.webp",
       "about": { "@type": "MedicalCondition", "name": "Degenerative Disc Disease" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -166,7 +157,7 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">How I Cured My Degenerative Disc Disease: A Recovery Roadmap</h1>
+                                <h1 class="mb-0">Degenerative Disc Disease: A Recovery Roadmap</h1>
                                 <ol class="breadcrumb mb-0 justify-content-center">
                                     <li class="breadcrumb-item"><a href="/" title="Home">Home</a></li>
                                     <li class="breadcrumb-item"><a href="/blog/" title="Blog">Blog</a></li>
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Degenerative disc disease_11zon.webp" alt="A person walking pain-free after recovering from degenerative disc disease and lower back pain">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expertise: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Few phrases fill patients with as much quiet dread as <strong>&ldquo;degenerative disc disease&rdquo;</strong>. The word &ldquo;degenerative&rdquo; sounds like a one-way road to a wheelchair, and &ldquo;disease&rdquo; makes it feel like a life sentence. So let me start with the honest truth I share in my clinic every week: for the overwhelming majority of people, this is neither a disaster nor a dead end. It is a very common, very manageable condition &mdash; and yes, people genuinely go on to live full, active, pain-free lives.</p>
@@ -264,7 +256,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Ready to write your own recovery story?</h3>
-                                            <p>If back pain or a disc problem is holding you back &mdash; especially if it is spreading into your leg with tingling, numbness or weakness &mdash; you do not have to simply live with it. Consult Dr. Arun Saroha, one of India's leading neuro and spine surgeons, for an accurate diagnosis and a clear, honest roadmap to a pain-controlled life.</p>
+                                            <p>If back pain or a disc problem is holding you back &mdash; especially if it is spreading into your leg with tingling, numbness or weakness &mdash; you do not have to simply live with it. Consult Dr. Arun Saroha, neuro and spine surgeon, for an accurate diagnosis and a clear, honest roadmap to a pain-controlled life.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -407,7 +400,7 @@ document.addEventListener('click', function (e) {
                 <h2 style="font-size:24px; color:#16243e; margin-bottom:16px;">Related Articles</h2>
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/how-i-cured-my-degenerative-disc-disease-naturally/">How I Got My Life Back From Degenerative Disc Disease — Naturally</a></li>
-                            <li><a href="/blog/how-i-cured-my-degenerative-disc-disease/">How I Cured My Degenerative Disc Disease: What Actually Helped</a></li>
+                            <li><a href="/blog/how-i-cured-my-degenerative-disc-disease/">Can Degenerative Disc Disease Be Cured? What Actually Helps</a></li>
                             <li><a href="/blog/things-to-avoid-with-degenerative-disc-disease-in-neck/">Things to Avoid With Degenerative Disc Disease in the Neck</a></li>
                             <li><a href="/blog/artificial-disc-replacement-recovery-time/">Artificial Disc Replacement Recovery Time: A Week-by-Week Guide</a></li>
                 </ul>
@@ -423,7 +416,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on disc problems and disc replacement &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on disc problems and disc replacement &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

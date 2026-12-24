@@ -23,7 +23,7 @@
         <!-- Twitter Card -->
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Best Epilepsy Treatment in India | Dr. Arun Saroha" />
-        <meta name="twitter:description" content="Advanced epilepsy treatment — medication, surgery & latest techniques. 9000+ surgeries. Max Hospital Delhi & Gurgaon." />
+        <meta name="twitter:description" content="Advanced epilepsy treatment — medication, surgery & latest techniques. Max Hospital Delhi & Gurgaon." />
         <meta name="twitter:image" content="https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp" />
 
         <!-- Geo Tags -->
@@ -100,13 +100,7 @@
       {"@type": "PostalAddress", "streetAddress": "Plot No. 1, Sector 10, Dwarka", "addressLocality": "Delhi", "postalCode": "110075", "addressCountry": "IN"}
     ]
   },
-  "telephone": "+91-78600-00705",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "bestRating": "5",
-    "reviewCount": "1045"
-  }
+  "telephone": "+91-78600-00705"
 }
 </script>
 
@@ -202,7 +196,7 @@
       "name": "Who is the best epilepsy doctor in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is one of the best epilepsy specialists and neurosurgeons in India. With 26+ years of experience, 9000+ successful brain and spine surgeries, and advanced training from PGIMER Chandigarh, he specializes in both medical and surgical management of epilepsy. He practices at Max Hospital Gurugram and Max Hospital Dwarka, Delhi. He has been awarded the 'Best Spine Surgeon' by BIG RESEARCH AWARDS and is a member of the Neurological Society of India."
+        "text": "Dr. Arun Saroha is one of the best epilepsy specialists and neurosurgeons in India. With 26+ years of experience, 9000+ successful brain and spine surgeries, and advanced training from PGIMER Chandigarh, he specializes in both medical and surgical management of epilepsy. He practices at Max Hospital Gurugram and Max Hospital Dwarka, Delhi. He has been awarded the 'Spine Surgeon' by BIG RESEARCH AWARDS and is a member of the Neurological Society of India."
       }
     },
     {
@@ -1036,7 +1030,7 @@
                     </div>
                 </div>
                 <div class="hero-cta-row">
-                    <a href="contact" class="btn-cta-primary"><i class="fas fa-calendar-check"></i> Book Free Consultation</a>
+                    <a href="contact" class="btn-cta-primary"><i class="fas fa-calendar-check"></i> Book a Consultation</a>
                     <a href="tel:+917860000705" class="btn-cta-outline"><i class="fas fa-phone-alt"></i> +91 78600 00705</a>
                 </div>
             </div>
@@ -1613,7 +1607,7 @@
             </div>
             <div class="trust-item">
                 <i class="fas fa-handshake"></i>
-                <span>Free Consultations</span>
+                <span>Consultations by Appointment</span>
             </div>
         </div>
     </div>
@@ -1824,7 +1818,7 @@
         <div class="cta-flex">
             <div class="cta-text">
                 <h2>Take the First Step Toward a Seizure-Free Life</h2>
-                <p>Schedule a free consultation with Dr. Arun Saroha. Get expert evaluation of your epilepsy condition and a personalized treatment plan from one of India's leading neurosurgeons.</p>
+                <p>Schedule a free consultation with Dr. Arun Saroha. Get expert evaluation of your epilepsy condition and a personalized treatment plan from one of neuro and spine surgeons.</p>
                 <div style="margin-top:20px;">
                     <a href="tel:+917860000705" class="btn-cta-primary"><i class="fas fa-phone-alt"></i> Call +91 78600 00705</a>
                 </div>
@@ -1836,7 +1830,7 @@
                     <input type="email" name="email" placeholder="Email Address *" required>
                     <input type="tel" name="phone" placeholder="Phone Number *" required>
                     <input type="hidden" name="page" value="Epilepsy Treatment Page">
-                    <button type="submit">Book Free Consultation</button>
+                    <div class="sbi-form-consent"><label><input type="checkbox" name="consent" value="Agreed to Privacy Policy" required> I agree that Spine and Brain India may use the details I submit to contact me about my enquiry and appointment, as explained in the <a href="/privacy-policy" target="_blank">Privacy Policy</a>. I can withdraw this at any time.</label><small>Please do not include medical reports or detailed health history in this form.</small></div><button type="submit">Book a Consultation</button>
                 </form>
             </div>
         </div>
@@ -1878,7 +1872,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Watch: Epilepsy Videos by Dr. Arun Saroha</h2>
-      <p>Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, shares patient testimonials and expert insights on neurological conditions and brain care.</p>
+      <p>Dr. Arun Saroha, a neuro and spine surgeon, shares patient testimonials and expert insights on neurological conditions and brain care.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Minimally invasive spine surgery (MISS) means smaller cuts and faster recovery. A neurosurgeon explains the benefits, risks, candidacy and recovery time." />
+        <meta name="description" content="Minimally invasive spine surgery (MISS) means smaller cuts and faster recovery. This guide explains the benefits, risks, candidacy and recovery time." />
         <meta name="keywords" content="minimally invasive spine surgery, MISS, endoscopic spine surgery, MISS benefits, MISS risks, MISS recovery time, minimally invasive spine surgery candidate, keyhole spine surgery, spine surgery recovery, open vs minimally invasive spine surgery, Dr. Arun Saroha, spine surgeon India" />
 
         <title>Minimally Invasive Spine Surgery: Right for You? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/minimally-invasive-spine-surgery-is-it-right-for-you-benefits-risks-recovery-time/" />
 <meta property="og:title" content="Minimally Invasive Spine Surgery: Right for You? | Dr. Arun Saroha" />
-<meta property="og:description" content="A neurosurgeon explains minimally invasive spine surgery — the benefits, the risks, who is a candidate, who needs open surgery, and realistic recovery time." />
+<meta property="og:description" content="This guide explains minimally invasive spine surgery — the benefits, the risks, who is a candidate, who needs open surgery, and realistic recovery time." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/endoscopic%20surgery.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -54,12 +54,7 @@
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/endoscopic%20surgery.webp",
       "about": { "@type": "MedicalProcedure", "name": "Minimally Invasive Spine Surgery" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/endoscopic surgery.webp" alt="Surgeon performing minimally invasive spine surgery through a small incision using an endoscope">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Medically reviewed by Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>If you have been told you may need spine surgery, one phrase probably keeps coming up: <strong>minimally invasive spine surgery</strong>, often shortened to <strong>MISS</strong>. The promise sounds appealing — smaller cuts, less pain and a faster return to normal life. But like any operation, it is not the right answer for everyone, and the smart question is not simply "is it better?" but "is it right <em>for me</em>?"</p>
@@ -278,7 +270,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Wondering if Minimally Invasive Spine Surgery Is Right for You?</h3>
-                                            <p>Every spine is different, and the best approach can only be decided after a proper evaluation of your symptoms and scans. Consult Dr. Arun Saroha, a leading neuro &amp; spine surgeon in India, for a clear diagnosis and honest advice on whether minimally invasive or open surgery suits your case.</p>
+                                            <p>Every spine is different, and the best approach can only be decided after a proper evaluation of your symptoms and scans. Consult Dr. Arun Saroha, a neuro &amp; spine surgeon, for a clear diagnosis and honest advice on whether minimally invasive or open surgery suits your case.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -422,7 +415,7 @@ document.addEventListener('click', function (e) {
             <div class="related-articles" style="border-top:2px solid #e5e9f0; padding-top:26px;">
                 <h2 style="font-size:24px; color:#16243e; margin-bottom:16px;">Related Articles</h2>
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
-                            <li><a href="/blog/what-is-minimally-invasive-spine-surgery/">What Is Minimally Invasive Spine Surgery? A Neurosurgeon Explains</a></li>
+                            <li><a href="/blog/what-is-minimally-invasive-spine-surgery/">What Is Minimally Invasive Spine Surgery? A Patient Guide</a></li>
                             <li><a href="/blog/artificial-disc-replacement-recovery-time/">Artificial Disc Replacement Recovery Time: A Week-by-Week Guide</a></li>
                             <li><a href="/blog/do-i-really-need-brain-or-spine-surgery-7-warning-signs-you-should-never-ignore/">Do I Really Need Brain or Spine Surgery? 7 Warning Signs You Should Never Ignore</a></li>
                             <li><a href="/blog/how-is-cervical-spine-surgery-done/">How Is Cervical Spine Surgery Done? Procedure and Recovery</a></li>
@@ -439,7 +432,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on spine health and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on spine health and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

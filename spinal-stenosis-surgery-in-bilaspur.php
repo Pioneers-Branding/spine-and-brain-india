@@ -431,15 +431,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bilaspur",
@@ -456,11 +451,6 @@
         "addressLocality": "Bilaspur",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -471,7 +461,7 @@
       "@type": "MedicalProcedure",
       "name": "Spinal Stenosis Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -619,7 +609,7 @@
                     
                     <p>When it comes to Spinal Stenosis Surgery in Bilaspur, Dr. Arun Saroha is one of the most trusted and highly regarded spine surgeons. With extensive experience in treating complex spine conditions, Dr. Saroha has performed numerous successful spinal stenosis surgeries, helping patients regain their mobility and lead pain-free lives. His expertise in both traditional and minimally invasive surgical techniques ensures that patients receive the most appropriate and effective treatment tailored to their specific condition.
                     </p>
-                    <p>Dr. Saroha is known for his patient-centric approach, offering personalized care from the initial consultation through to recovery. He uses cutting-edge technology and advanced surgical methods to ensure the best possible outcomes with minimal risk and quicker recovery times. Whether it’s a laminectomy, laminotomy, or spinal fusion, Dr. Saroha’s extensive knowledge and skill make him a top choice for those seeking Spinal Stenosis Surgery in Bilaspur.</p>
+                    <p>Dr. Saroha is known for his patient-centric approach, offering personalized care from the initial consultation through to recovery. He uses cutting-edge technology and advanced surgical methods to ensure the best possible outcomes with minimal risk and quicker recovery times. Whether it’s a laminectomy, laminotomy, or spinal fusion, Dr. Saroha’s extensive knowledge and skill make him an option for those seeking Spinal Stenosis Surgery in Bilaspur.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -837,7 +827,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Spinal Stenosis Surgery in Bilaspur: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on spine health and surgery for patients in Bilaspur and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on spine health and surgery for patients in Bilaspur and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

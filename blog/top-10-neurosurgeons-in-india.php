@@ -65,12 +65,7 @@
             "datePublished": "2026-07-10",
             "dateModified": "2026-07-10",
             "image": "https://spineandbrainindia.com/assets/img/services/Brain%20Surgery11.webp",
-            "author": {
-                "@type": "Physician",
-                "name": "Dr. Arun Saroha",
-                "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-                "medicalSpecialty": "Neurosurgery"
-            },
+            "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
             "publisher": {
                 "@type": "MedicalClinic",
                 "name": "Spine and Brain India",
@@ -83,15 +78,10 @@
         {
             "@type": "Physician",
             "name": "Dr. Arun Saroha",
-            "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+            "url": "https://spineandbrainindia.com/about",
             "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-            "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+            "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
             "medicalSpecialty": "Neurosurgery",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "1045"
-            },
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "India",
@@ -184,6 +174,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; margin-top: 30px; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -219,15 +210,16 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain Surgery11.webp" alt="Experienced neurosurgeon in India reviewing a patient&#039;s brain and spine MRI scans in consultation">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expert insight: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>If you have searched for the <strong>top 10 neurosurgeons in India</strong>, you are almost certainly facing a worrying diagnosis — a brain tumour, a spinal problem, unexplained headaches, or a scan that mentions a word you had never heard before. In that moment, it is natural to want a simple ranked list of the ten best names to call. But the honest truth is that no single list can tell you who is <em>best for you</em>. India has many outstanding neurosurgeons working at world-class institutions, and the right surgeon depends on your specific condition, not on who ranks number one in a magazine.</p>
-                                            <p>This guide takes a more useful approach. Instead of an invented ranking, it explains what genuinely separates a <strong>top neurosurgeon</strong> from an ordinary one — the qualifications, experience, subspecialty focus, hospital and technology, outcomes, communication and ethics that matter. It then shows you, step by step, how to shortlist and choose the right neurosurgeon for your problem, and which warning signs should make you pause. Along the way we explain why so many patients across India choose <strong>Dr. Arun Saroha</strong>, a leading neuro and spine surgeon with over 26 years of experience, as a benchmark for the qualities you should be looking for.</p>
+                                            <p>This guide takes a more useful approach. Instead of an invented ranking, it explains what genuinely separates a <strong>top neurosurgeon</strong> from an ordinary one — the qualifications, experience, subspecialty focus, hospital and technology, outcomes, communication and ethics that matter. It then shows you, step by step, how to shortlist and choose the right neurosurgeon for your problem, and which warning signs should make you pause. Please note that this guide is published by the practice of <strong>Dr. Arun Saroha</strong>, a neuro and spine surgeon, so we do not rank any surgeon, including him.</p>
                                             <p>One important note before you begin: while most brain and spine surgeries are planned procedures that give you time to choose carefully, certain symptoms are true emergencies. If you or a loved one develops a sudden severe headache, sudden weakness or numbness on one side, difficulty speaking, facial drooping, a seizure, or loss of consciousness, do not spend time comparing surgeons — call emergency services or go to the nearest hospital immediately, as brain events such as a stroke or bleed are time-critical.</p>
                                         </div>
 
@@ -309,17 +301,8 @@
                                             <li>Referrals from your family doctor or past patients carry real weight.</li>
                                             <li>Good post-operative access and structured follow-up are part of quality care.</li>
                                         </ul>
-                                        <h2>Why Many Patients Choose Dr. Arun Saroha</h2>
-                                        <p>When you apply all of the criteria above, it becomes clear why <strong>Dr. Arun Saroha</strong> is a name many patients and families across India trust for brain and spine problems. He is a neuro and spine surgeon with more than 26 years of experience, practising at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, Delhi — accredited centres with modern neurosurgical technology and full emergency, ICU and rehabilitation support.</p>
-                                        <p>His practice combines two closely related areas of deep focus: complex brain conditions and the complete range of spine surgery, including minimally invasive and motion-preserving techniques. This combined expertise is especially reassuring for patients whose symptoms could arise from either the brain or the spine, because it means one experienced surgeon can evaluate the whole picture.</p>
-                                        <p>Just as importantly, Dr. Saroha reflects the ethical qualities that define a truly good neurosurgeon. He recommends surgery only when it is genuinely needed, favours conservative care where appropriate, supports second opinions, and discusses risks and expected outcomes openly. For many patients, that blend of high-volume surgical experience, advanced technique and honest, compassionate counsel is exactly what they are searching for when they look for the best neurosurgeon in India.</p>
-                                        <ul class="blog-list">
-                                            <li><strong>Experience:</strong> 26+ years as a neuro and spine surgeon.</li>
-                                            <li><strong>Leading centres:</strong> Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, Delhi.</li>
-                                            <li><strong>Combined focus:</strong> complex brain conditions plus the full range of spine surgery.</li>
-                                            <li><strong>Modern techniques:</strong> minimally invasive and motion-preserving spine surgery.</li>
-                                            <li><strong>Ethical care:</strong> conservative options first, second opinions welcomed, risks discussed openly.</li>
-                                        </ul>
+                                        <h2>About This Guide and Its Publisher</h2>
+                                        <p>This guide is published by Spine and Brain India, the practice of <strong>Dr. Arun Saroha</strong>, a neuro and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, Delhi. Because we have an interest in your choice, this guide does not rank any surgeon, including Dr. Saroha. Please apply the checklist below in the same way to every neurosurgeon you are considering, and feel free to seek a second opinion.</p>
                                         <h2>A Practical Checklist for Choosing Your Neurosurgeon</h2>
                                         <p>Bringing it all together, here is a simple way to move from a long list of names to the right choice. Start by identifying your broad condition (brain or spine, and which type), then shortlist surgeons whose subspecialty focus matches it. Verify qualifications and hospital, then use your consultation to assess experience, honesty and communication.</p>
                                         <p>Take someone with you to consultations, write your questions down in advance, and do not hesitate to seek a second opinion for any major surgery — good surgeons expect and respect this. Most brain and spine surgeries are planned rather than emergencies, so you usually have time to choose carefully. Use it.</p>
@@ -334,7 +317,8 @@
 
                                         <div class="blog-cta">
                                             <h3>Have a concern that needs expert advice?</h3>
-                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, one of India's leading neuro and spine surgeons, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, neuro and spine surgeon, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a consultation">Book a Consultation</a>
                                         </div>
 
@@ -490,21 +474,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain and spine neurosurgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain and spine neurosurgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="X2yWKJKHs2A" data-title="Scoliosis Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg')" aria-label="Play video: Scoliosis Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Scoliosis Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="YaqEacpw-kE" data-title="Understanding a Complex Neurological Condition" style="background-image:url('https://i.ytimg.com/vi/YaqEacpw-kE/hqdefault.jpg')" aria-label="Play video: Understanding a Complex Neurological Condition"><span class="sbi-vid-play"></span></button>
@@ -514,7 +486,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Brain Tumour Surgery Recovery \u2014 Patient Testimonial","description":"A patient shares their recovery journey after brain tumour surgery with neurosurgeon Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg","uploadDate":"2025-09-17","contentUrl":"https://www.youtube.com/watch?v=mOv1ZCC1UY8","embedUrl":"https://www.youtube-nocookie.com/embed/mOv1ZCC1UY8","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Scoliosis Treatment \u2014 Patient Testimonial","description":"A scoliosis patient shares their treatment journey with Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg","uploadDate":"2025-07-29","contentUrl":"https://www.youtube.com/watch?v=X2yWKJKHs2A","embedUrl":"https://www.youtube-nocookie.com/embed/X2yWKJKHs2A","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Understanding a Complex Neurological Condition","description":"Dr. Arun Saroha explains the intricacies of a complex neurological condition.","thumbnailUrl":"https://i.ytimg.com/vi/YaqEacpw-kE/hqdefault.jpg","uploadDate":"2024-02-19","contentUrl":"https://www.youtube.com/watch?v=YaqEacpw-kE","embedUrl":"https://www.youtube-nocookie.com/embed/YaqEacpw-kE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Understanding a Complex Neurological Condition","description":"Dr. Arun Saroha explains the intricacies of a complex neurological condition.","thumbnailUrl":"https://i.ytimg.com/vi/YaqEacpw-kE/hqdefault.jpg","uploadDate":"2024-02-19","contentUrl":"https://www.youtube.com/watch?v=YaqEacpw-kE","embedUrl":"https://www.youtube-nocookie.com/embed/YaqEacpw-kE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

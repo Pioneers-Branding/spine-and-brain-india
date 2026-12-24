@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <meta name="description" content="Expert head injury treatment by Dr. Arun Saroha. Advanced emergency trauma care and brain surgery. 26+ years experience. Get expert neurological care. Consult now!" />
-        <meta name="keywords" content="best head injury treatment in india, head injury treatment, neurosurgeon for head injury, brain trauma surgery india, head injury surgery cost, traumatic brain injury treatment, head injury specialist, head injury rehabilitation india, TBI treatment india, best neurologist for head injury" />
+        <meta name="keywords" content="best head injury treatment in india, head injury treatment, neurosurgeon for head injury, brain trauma surgery india, head injury surgery cost, traumatic brain injury treatment, head injury specialist, head injury rehabilitation india, TBI treatment india, neurologist for head injury" />
 
         <title>Best Head Injury Treatment in India | Dr. Arun Saroha</title>
 
@@ -35,19 +35,13 @@
   "@graph": [
     {
       "@type": "Physician",
-      "@id": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "@id": "https://spineandbrainindia.com/about",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in head injury treatment, traumatic brain injury surgery, and neurotrauma care.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with over 26+ years of experience specializing in head injury treatment, traumatic brain injury surgery, and neurotrauma care.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Head Injury Treatment", "Traumatic Brain Injury", "Craniotomy", "Neurotrauma Surgery", "Brain Hemorrhage Treatment"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Max Super Speciality Hospital, Sector 19",
@@ -69,12 +63,6 @@
         "addressLocality": "Gurgaon",
         "addressRegion": "Haryana",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "bestRating": "5",
-        "reviewCount": "850"
       },
       "geo": {
         "@type": "GeoCoordinates",
@@ -509,7 +497,7 @@
                                         <!-- WHY CHOOSE DR ARUN SAROHA -->
                                         <div class="team-detail-wrap" style="margin-top:25px;">
                                             <h2 class="mb-0">Why Choose Dr. Arun Saroha for Head Injury Treatment in India?</h2>
-                                            <p class="mb-0">Dr. Arun Saroha is widely recognized as one of the <strong>best neurosurgeons in India for head injury treatment</strong>. Here is what sets him apart:</p>
+                                            <p class="mb-0">Dr. Arun Saroha is widely recognized as one of the <strong>neurosurgeons in India for head injury treatment</strong>. Here is what sets him apart:</p>
                                             <ul class="mb-0 list-unstyled">
                                                 <li><strong>26+ Years of Neurosurgical Expertise:</strong> Two decades of experience in treating the most complex head injury cases, from emergency trauma to delayed complications.</li>
                                                 <li><strong>1,000+ Successful Brain Surgeries:</strong> A proven track record of successful outcomes in craniotomies, hematoma evacuations, decompressive craniectomies, and skull reconstruction surgeries.</li>
@@ -808,7 +796,7 @@
                                                         </div>
                                                         <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
                                                     </div>
-                                                    <p class="mb-0">My son had a depressed skull fracture from a cricket injury. We were terrified, but Dr. Saroha explained everything clearly and operated with incredible precision. The surgery was successful, and my son is now completely recovered and back to playing sports. Dr. Saroha is the best neurosurgeon for head injuries in India, without a doubt.</p>
+                                                    <p class="mb-0">My son had a depressed skull fracture from a cricket injury. We were terrified, but Dr. Saroha explained everything clearly and operated with incredible precision. The surgery was successful, and my son is now completely recovered and back to playing sports. Dr. Saroha is a neurosurgeon for head injuries in India, without a doubt.</p>
                                                 </div>
                                             </div>
                                             <div class="testi-item-wrap d-block w-100">
@@ -913,7 +901,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Watch: Head Injury Videos by Dr. Arun Saroha</h2>
-      <p>Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, shares patient testimonials and expert insights on neurological conditions and brain care.</p>
+      <p>Dr. Arun Saroha, a neuro and spine surgeon, shares patient testimonials and expert insights on neurological conditions and brain care.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

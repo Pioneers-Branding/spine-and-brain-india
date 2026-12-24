@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Need herniated disc surgery in India? Dr. Arun Saroha offers advanced minimally invasive spine surgery. 9000+ successful surgeries. Get lasting relief. Consult today!" />
+        <meta name="description" content="Need herniated disc surgery in India? Dr. Arun Saroha offers advanced minimally invasive spine surgery. Get lasting relief. Consult today!" />
         <meta name="keywords" content="" />
        
         <title>Herniated Disc Surgery in India | Dr. Arun Saroha</title>
@@ -19,7 +19,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/herniated-disc-surgery-in-India" />
-<meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in India" />
+<meta property="og:title" content="Dr. Arun Saroha: Neurosurgeon &amp; Spine Surgeon for Patients in India" />
 <meta property="og:description" content="" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -30,15 +30,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -55,11 +50,6 @@
         "addressLocality": "India",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -70,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Herniated Disc Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -167,11 +157,11 @@ Dr. Saroha has over 26 years of experience in neurosurgery and has performed ove
 </p>
                                        
                                        
-                                       <h3>Best Doctor for Herniated Disc Surgery in India</h3>
+                                       <h3>Doctor for Herniated Disc Surgery in India</h3>
                                        
                                        
                                        
-                                       <p>If you are looking for the best doctor for herniated disc surgery in India, Dr. Arun Saroha is an excellent choice. He is a highly qualified and experienced neurosurgeon who has received numerous prestigious awards in the field of neurosurgery. Dr. Saroha is a member of many prestigious organizations in the field of neurology and spine surgery across India and the USA. He is also associated with many social organizations for providing free treatment to poor patients.</p>
+                                       <p>If you are looking for a doctor for herniated disc surgery in India, Dr. Arun Saroha is an excellent choice. He is a highly qualified and experienced neurosurgeon who has received numerous prestigious awards in the field of neurosurgery. Dr. Saroha is a member of many prestigious organizations in the field of neurology and spine surgery across India and the USA. He is also associated with many social organizations for providing free treatment to poor patients.</p>
                                       
                                       
                                       
@@ -244,7 +234,7 @@ Dr. Saroha has over 26 years of experience in neurosurgery and has performed ove
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Herniated Disc Surgery in India: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on disc problems and disc replacement for patients in India and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on disc problems and disc replacement for patients in India and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

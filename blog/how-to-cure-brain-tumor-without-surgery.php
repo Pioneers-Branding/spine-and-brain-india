@@ -10,10 +10,10 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Can a brain tumor be cured without surgery? A neurosurgeon explains non-surgical options like Gamma Knife, CyberKnife, radiotherapy, chemo and when they work." />
+        <meta name="description" content="Can a brain tumor be cured without surgery? This guide explains non-surgical options like Gamma Knife, CyberKnife, radiotherapy, chemo and when they work." />
         <meta name="keywords" content="brain tumor treatment without surgery, cure brain tumor without surgery, gamma knife, cyberknife, stereotactic radiosurgery, radiotherapy for brain tumor, chemotherapy brain tumor, targeted therapy, immunotherapy brain tumor, non surgical brain tumor treatment, benign brain tumor, watch and wait brain tumor, brain tumor treatment in India, Dr. Arun Saroha, neurosurgeon India" />
 
-        <title>How to Cure a Brain Tumor Without Surgery | Dr. Arun Saroha</title>
+        <title>Can a Brain Tumor Be Cured Without Surgery? | Dr. Arun Saroha</title>
         <link rel="canonical" href="https://spineandbrainindia.com/blog/how-to-cure-brain-tumor-without-surgery/" />
 
 <!-- Unified SEO Schema and Tags -->
@@ -25,8 +25,8 @@
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/how-to-cure-brain-tumor-without-surgery/" />
-<meta property="og:title" content="How to Cure a Brain Tumor Without Surgery | Dr. Arun Saroha" />
-<meta property="og:description" content="Can a brain tumor be cured without surgery? A neurosurgeon explains non-surgical options like Gamma Knife, CyberKnife, radiotherapy, chemo and when they work." />
+<meta property="og:title" content="Can a Brain Tumor Be Cured Without Surgery? | Dr. Arun Saroha" />
+<meta property="og:description" content="Can a brain tumor be cured without surgery? This guide explains non-surgical options like Gamma Knife, CyberKnife, radiotherapy, chemo and when they work." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/brain%20cancer.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -46,20 +46,15 @@
     {
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/how-to-cure-brain-tumor-without-surgery/#article",
-      "headline": "How to Cure a Brain Tumor Without Surgery: Non-Surgical Options Explained",
-      "description": "An honest, neurosurgeon-reviewed guide to non-surgical brain tumor treatment in India: stereotactic radiosurgery, radiotherapy, chemotherapy, targeted therapy and when surgery is still needed.",
+      "headline": "Can a Brain Tumor Be Cured Without Surgery? Non-Surgical Options Explained",
+      "description": "An honest guide to non-surgical brain tumor treatment in India: stereotactic radiosurgery, radiotherapy, chemotherapy, targeted therapy and when surgery is still needed.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/how-to-cure-brain-tumor-without-surgery/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/brain%20cancer.webp",
       "about": { "@type": "MedicalCondition", "name": "Brain Tumor" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -103,7 +93,7 @@
         {
           "@type": "Question",
           "name": "Is radiosurgery painful or does it involve any cutting?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Despite the name, radiosurgery involves no cutting, no blood and no general anaesthesia in most cases. The radiation is delivered from outside the body while you lie still, and the session itself is painless. Some people feel mild tiredness or a headache afterwards, and effects on the tumor develop gradually over weeks to months rather than instantly." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Despite the name, radiosurgery involves no cutting, no blood and no general anaesthesia in most cases. The radiation is delivered from outside the body while you lie still, and the session itself is usually painless, although a head frame or mask is used and side effects can appear later. Some people feel mild tiredness or a headache afterwards, and effects on the tumor develop gradually over weeks to months rather than instantly." }
         },
         {
           "@type": "Question",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -166,7 +157,7 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">How to Cure a Brain Tumor Without Surgery: Non-Surgical Options Explained</h1>
+                                <h1 class="mb-0">Can a Brain Tumor Be Cured Without Surgery? Non-Surgical Options Explained</h1>
                                 <ol class="breadcrumb mb-0 justify-content-center">
                                     <li class="breadcrumb-item"><a href="/" title="Home">Home</a></li>
                                     <li class="breadcrumb-item"><a href="/blog/" title="Blog">Blog</a></li>
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/brain cancer.webp" alt="Non-surgical brain tumor treatment concept showing a brain scan and focused radiation therapy planning">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Reviewed by: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Few words frighten a family as much as &ldquo;brain tumor.&rdquo; And one of the first questions I hear in my clinic is a very human one: <strong>&ldquo;Doctor, can it be cured without surgery?&rdquo;</strong> It is a fair question, and it deserves an honest answer rather than a comforting slogan. The truth is that some brain tumors genuinely can be treated without an operation, some can be controlled for many years, and some still need surgery as the safest and most effective first step.</p>
@@ -221,7 +213,7 @@
                                             <li><strong>Gamma Knife:</strong> Uses many cobalt radiation sources focused on a single point, usually with a lightweight head frame for pinpoint accuracy. It is especially well suited to smaller brain and skull-base tumors and is often completed in a single session.</li>
                                             <li><strong>CyberKnife:</strong> Uses a robotic arm that moves around you to deliver beams from many angles, tracking your position without a rigid frame. It can spread the dose over a few sessions, which suits slightly larger tumors or those close to delicate structures.</li>
                                         </ul>
-                                        <p>Radiosurgery is often used for tumors such as certain acoustic neuromas, meningiomas, pituitary tumors and brain metastases (tumors that have spread from elsewhere). It is painless, needs little or no hospital stay, and lets people return to normal life quickly. Its main limitation is that it works best on smaller tumors, and its effect is gradual &mdash; the tumor typically stops growing or shrinks over weeks and months, not overnight. It also does not provide a tissue diagnosis, so a biopsy may still be needed first.</p>
+                                        <p>Radiosurgery is often used for tumors such as certain acoustic neuromas, meningiomas, pituitary tumors and brain metastases (tumors that have spread from elsewhere). It needs no incision and little or no hospital stay, although side effects such as swelling, headaches, seizures or, rarely, radiation damage to nearby brain tissue can occur. Its main limitation is that it works best on smaller tumors, and its effect is gradual &mdash; the tumor typically stops growing or shrinks over weeks and months, not overnight. It also does not provide a tissue diagnosis, so a biopsy may still be needed first.</p>
 
                                         <h2>Fractionated radiotherapy</h2>
                                         <p>While radiosurgery delivers a large dose in one or a few sittings, <strong>fractionated radiotherapy</strong> spreads a lower dose across many daily sessions, usually over several weeks. Dividing the treatment this way gives healthy brain tissue time to recover between sessions while still steadily damaging the tumor. This makes it a good choice for larger tumors, tumors with unclear edges, or tumors spread over a wider area where a single focused dose would not be safe.</p>
@@ -269,7 +261,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Worried about a brain tumor diagnosis?</h3>
-                                            <p>If you or someone you love has been told about a brain tumor, get a clear, honest second opinion before deciding on treatment. Consult Dr. Arun Saroha, one of India&rsquo;s leading neuro &amp; spine surgeons, to understand whether non-surgical options are right for your case.</p>
+                                            <p>If you or someone you love has been told about a brain tumor, get a clear, honest second opinion before deciding on treatment. Consult Dr. Arun Saroha, neuro &amp; spine surgeon, to understand whether non-surgical options are right for your case.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -335,7 +328,7 @@
                                     <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                                 </button>
                                 <div class="accordion__content">
-                                    <p>Despite the name, radiosurgery involves no cutting, no blood and no general anaesthesia in most cases. The radiation is delivered from outside the body while you lie still, and the session itself is painless. Some people feel mild tiredness or a headache afterwards, and effects on the tumor develop gradually over weeks to months rather than instantly.</p>
+                                    <p>Despite the name, radiosurgery involves no cutting, no blood and no general anaesthesia in most cases. The radiation is delivered from outside the body while you lie still, and the session itself is usually painless, although a head frame or mask is used and side effects can appear later. Some people feel mild tiredness or a headache afterwards, and effects on the tumor develop gradually over weeks to months rather than instantly.</p>
                                 </div>
                             </div>
 
@@ -428,15 +421,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain tumour diagnosis and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain tumour diagnosis and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>
@@ -452,7 +439,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Brain Tumour Surgery Recovery \u2014 Patient Testimonial","description":"A patient shares their recovery journey after brain tumour surgery with neurosurgeon Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg","uploadDate":"2025-09-17","contentUrl":"https://www.youtube.com/watch?v=mOv1ZCC1UY8","embedUrl":"https://www.youtube-nocookie.com/embed/mOv1ZCC1UY8","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

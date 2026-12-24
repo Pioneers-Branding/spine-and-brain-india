@@ -4,11 +4,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <title>Dr. Arun Saroha – Best Neurosurgeon in Delhi | 9000+ Surgeries | Max Hospital</title>
+  <title>Dr. Arun Saroha – Neurosurgeon in Delhi | 9000+ Surgeries | Max Hospital</title>
   <meta name="description"
-    content="Looking for the best neurosurgeon in Delhi? Dr. Arun Saroha at Max Hospital has 26+ years experience & 9000+ successful brain and spine surgeries. Book your appointment now!" />
+    content="Looking for a neurosurgeon in Delhi? Dr. Arun Saroha at Max Hospital has 26+ years experience. Book your appointment now!" />
   <meta name="keywords"
-    content="best neurosurgeon in delhi, top neurosurgeon delhi, brain surgeon delhi, spine surgeon delhi, dr arun saroha, neurosurgery delhi gurgaon" />
+    content="neurosurgeon in delhi, top neurosurgeon delhi, brain surgeon delhi, spine surgeon delhi, dr arun saroha, neurosurgery delhi gurgaon" />
   <meta name="robots" content="index, follow" />
 
 
@@ -32,7 +32,7 @@
   <!--OG Graph Tags-->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php" />
-  <meta property="og:title" content="Dr. Arun Saroha – Best Neurosurgeon in Delhi | 9000+ Surgeries | Max Hospital" />
+  <meta property="og:title" content="Dr. Arun Saroha – Neurosurgeon in Delhi | 9000+ Surgeries | Max Hospital" />
   <meta property="og:description" content="Meet Dr. Arun Saroha — Delhi's leading neurosurgeon at Max Hospital with 26+ years & 9,000+ successful brain & spine surgeries. Book free consultation today." />
   <meta property="og:image" content="https://spineandbrainindia.com/assets/img/drimg.webp" />
   <meta property="og:image:width" content="1200" />
@@ -42,8 +42,8 @@
 
   <!--Twitter Tags-->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Dr. Arun Saroha – Best Neurosurgeon in Delhi" />
-  <meta name="twitter:description" content="26+ years, 9000+ surgeries. Delhi's top neurosurgeon at Max Hospital. Book a consultation today." />
+  <meta name="twitter:title" content="Dr. Arun Saroha – Neurosurgeon in Delhi" />
+  <meta name="twitter:description" content="26+ years, Delhi's top neurosurgeon at Max Hospital. Book a consultation today." />
   <meta name="twitter:image" content="https://spineandbrainindia.com/assets/img/drimg.webp" />
 
   <script type="application/ld+json">
@@ -53,7 +53,7 @@
   "name": "Dr. Arun Saroha",
   "image": "https://spineandbrainindia.com/assets/img/drimg.webp",
   "jobTitle": "Senior Consultant Neurosurgeon & Spine Surgeon",
-  "description": "Dr. Arun Saroha is one of the best neurosurgeons in Delhi with 26+ years of experience and 9,000+ successful brain and spine surgeries at Max Super Speciality Hospital, Gurgaon and Delhi.",
+  "description": "Dr. Arun Saroha is a neurosurgeon in Delhi with 26+ years of experience and 9,000+ successful brain and spine surgeries at Max Super Speciality Hospital, Gurgaon and Delhi.",
   "medicalSpecialty": "Neurosurgery",
   "url": "https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php",
   "telephone": "+917860000705",
@@ -91,7 +91,7 @@
 {
   "@context": "https://schema.org",
   "@type": "MedicalClinic",
-  "name": "Spine and Brain India -  Dr. Arun Saroha, Best Neurosurgeon in Delhi",
+  "name": "Spine and Brain India -  Dr. Arun Saroha, Neurosurgeon in Delhi",
   "url": "https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php",
   "logo": "https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp",
   "telephone": "+917860000705",
@@ -107,12 +107,6 @@
     "postalCode": "122001",
     "addressCountry": "IN"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "bestRating": "5",
-    "reviewCount": "500"
-  },
   "hasMap": "https://maps.google.com/?q=Max+Hospital+Gurugram+Sushant+Lok"
 }
 </script>
@@ -124,10 +118,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Who is the No 1 Neurosurgeon in Delhi?",
+      "name": "How do I consult a neurosurgeon from Delhi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is considered one of the top neurosurgeons in Delhi, with over 26 years of experience and more than 9,000 successful brain and spine surgeries. He is the Director and Unit Head of Spine & Neurosurgery at Max Super Speciality Hospital, Gurgaon and Dwarka, Delhi."
+        "text": "Dr. Arun Saroha is considered a neurosurgeon in Delhi, with over 26 years of experience and more than 9,000 successful brain and spine surgeries. He is the Director and Unit Head of Spine & Neurosurgery at Max Super Speciality Hospital, Gurgaon and Dwarka, Delhi."
       }
     },
     {
@@ -196,7 +190,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Best Neurosurgeon in Delhi",
+      "name": "Neurosurgeon in Delhi",
       "item": "https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php"
     }
   ]
@@ -208,8 +202,8 @@
         {
           "@context": "https://schema.org",
           "@type": "MedicalBusiness",
-          "name": "Spine and Brain India – Best Neurosurgeon in Delhi",
-          "description": "Best Neurosurgeon in Delhi - Leading neurosurgery services in Delhi by Dr. Arun Saroha. Specializing in spine and brain surgery with over 26 years of experience.",
+          "name": "Spine and Brain India – Neurosurgeon in Delhi",
+          "description": "Neurosurgeon for Patients in Delhi - Neurosurgery services in Delhi by – Dr. Arun Saroha. Specializing in spine and brain surgery with over 26 years of experience.",
           "url": "https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php",
           "address": {
             "@type": "PostalAddress",
@@ -464,7 +458,7 @@
     }
   </style>
 
-  <!--<title>Dr. Arun Saroha: Best Neurosurgeon & Spine Surgeon in India</title>-->
+  <!--<title>Dr. Arun Saroha: Neurosurgeon & Spine Surgeon for Patients in India</title>-->
 
   <?php include 'header.php'; ?>
 
@@ -494,7 +488,7 @@
   <!--      <div class="feat-cap3-wrap z1 position-absolute w-100">-->
   <!--        <div class="feat-cap3 d-inline-block w-100">-->
   <!--          <h1 class="main-heading">-->
-  <!--            Dr. Arun Saroha: Leading Neurosurgeon in Delhi—Merging Innovation with Expertise-->
+  <!--            Dr. Arun Saroha: Neurosurgeon in Delhi—Merging Innovation with Expertise-->
   <!--          </h1>-->
 
   <!--        </div>-->
@@ -523,11 +517,11 @@
     <div class="container">
       <div class="hero-content">
         <span class="hero-badge">Senior Director – Neurosurgery, Max Hospital Delhi &amp; Gurugram</span>
-        <h1>Best Neurosurgeon in Delhi – <span>Dr. Arun Saroha</span></h1>
+        <h1>Neurosurgeon in Delhi – <span>Dr. Arun Saroha</span></h1>
         <p class="hero-subtitle">26+ years of neurosurgical excellence with 9,000+ successful brain &amp; spine surgeries. Fellowship-trained, internationally recognized, trusted by patients from 50+ countries.</p>
         <div class="hero-cta-group">
           <a href="contact.php" class="hero-cta hero-cta-primary">
-            <i class="fas fa-calendar-check"></i> Book Free Consultation
+            <i class="fas fa-calendar-check"></i> Book a Consultation
           </a>
           <a href="about.php" class="hero-cta hero-cta-secondary">
             <i class="fas fa-user-md"></i> Meet Dr. Saroha
@@ -650,7 +644,7 @@
           <div class="row mrg30">
             <div class="col-md-12 col-sm-12 col-lg-6 order-lg-1">
               <div class="about-img position-relative w-100">
-                <img class="img-fluid w-100" src="assets/img/drimg.webp" loading="lazy" width="600" height="700" alt="Dr. Arun Saroha - Best Neurosurgeon in Delhi at Max Hospital" title="Dr. Arun Saroha - Leading Brain and Spine Surgeon Delhi" />
+                <img class="img-fluid w-100" src="assets/img/drimg.webp" loading="lazy" width="600" height="700" alt="Dr. Arun Saroha - Neurosurgeon in Delhi at Max Hospital" title="Dr. Arun Saroha - Leading Brain and Spine Surgeon Delhi" />
                 <div class="about-info z1 scndry-bg position-absolute">
                   <i class="flaticon-coach position-absolute"></i>
                   <h3 class="d-block">
@@ -666,10 +660,10 @@
               <div class="about-desc v2 w-100">
                 <span class="thm-clr font-weight-extrabold d-inline-block border-0">About Doctor</span>
                 <h2 class="mb-0">
-                  Why Dr. Arun Saroha is the Best Neurosurgeon in Delhi
+                  Why Dr. Arun Saroha is the Neurosurgeon in Delhi
                 </h2>
 
-                <p class="mb-0" style="text-align: justify;">Dr. Arun Saroha is the best neurosurgeon in Delhi, specializing in complex brain and spine disorders with a focus on delivering effective and long-term treatment outcomes. With over <strong>26 years of neurosurgical excellence</strong> and more than <strong>9,000 successful surgeries</strong>, he is among the most experienced fellowship-trained neurosurgeons in the country.
+                <p class="mb-0" style="text-align: justify;">Dr. Arun Saroha is a neurosurgeon in Delhi, specializing in complex brain and spine disorders with a focus on delivering effective and long-term treatment outcomes. With over <strong>26 years of neurosurgical excellence</strong> and more than <strong>9,000 successful surgeries</strong>, he is among the most experienced fellowship-trained neurosurgeons in the country.
                 </p>
                 <p class="mb-0" style="text-align: justify;">
                   Dr. Saroha’s patient-centered approach sets him apart from others in the field. He carefully evaluates each case and recommends surgery only when it offers the best long-term benefits. His expertise in <a href="https://spineandbrainindia.com/back-pain-treatment-in-India">minimally invasive spine surgery</a> ensures that patients experience faster recovery times and minimal post-surgical discomfort.
@@ -681,7 +675,7 @@
                   <li>MS (General Surgery) – PGIMER Chandigarh</li>
                   <li>MCh (Neurosurgery) – PGIMER Chandigarh</li>
                   <li>Senior Director &amp; Unit Head – Neurosurgery, Max Hospital</li>
-                  <li>Recipient of "Best Spine Surgeon" Award</li>
+                  <li>Recipient of "Spine Surgeon" Award</li>
                   <li>Member – Neurological Society of India</li>
                 </ul>
 
@@ -691,9 +685,9 @@
           </div>
           <p style="text-align: justify;">With over two decades of experience, Dr. Arun Saroha serves as Senior Director &amp; Unit Head of Spine and Neurosurgery at <strong>Max Super Speciality Hospital</strong> in Gurugram and Dwarka, where he leads a team of skilled neurosurgeons and spine specialists. His consistent success in handling high-risk neurological surgeries — including <a href="https://spineandbrainindia.com/brain-tumor-surgery-in-India">brain tumor removal</a>, <a href="https://spineandbrainindia.com/disc-replacement-surgery-in-india">disc replacement</a>, and complex spinal fixations — has made him a sought-after expert for both routine and complex procedures.</p>
 
-          <p style="text-align: justify;">In addition to his surgical expertise, Dr. Arun Saroha, widely recognized as the <a href="https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php">best neurosurgeon in Delhi</a>, is actively involved in academic training, research, and international conferences. His commitment to advancing neurosurgical techniques — including navigation-guided surgery, intraoperative neuromonitoring, and endoscopic procedures — keeps him at the forefront of innovation in brain and spine care.</p>
+          <p style="text-align: justify;">In addition to his surgical expertise, Dr. Arun Saroha, who sees <a href="https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php">neurosurgery patients from Delhi</a>, is actively involved in academic training, research, and international conferences. His commitment to advancing neurosurgical techniques — including navigation-guided surgery, intraoperative neuromonitoring, and endoscopic procedures — keeps him at the forefront of innovation in brain and spine care.</p>
 
-          <p style="text-align: justify;">Patients from across Delhi and around the world seek treatment under the <a href="https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php">best neurosurgeon in Delhi</a>, drawn by his reputation for clinical excellence, compassionate care, and high success rates. Whether you're dealing with chronic <a href="https://spineandbrainindia.com/back-pain-treatment-in-India">back pain</a>, <a href="https://spineandbrainindia.com/scoliosis-treatment-in-India">spine deformities</a>, <a href="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India">brain aneurysms</a>, or neurological trauma, Dr. Arun Saroha offers comprehensive solutions tailored to each individual case.</p>
+          <p style="text-align: justify;">Patients from across Delhi and around the world consult Dr. Arun Saroha for <a href="https://spineandbrainindia.com/best-neurosurgeon-in-delhi.php">neurosurgical care</a> at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, Delhi. Whether you're dealing with chronic <a href="https://spineandbrainindia.com/back-pain-treatment-in-India">back pain</a>, <a href="https://spineandbrainindia.com/scoliosis-treatment-in-India">spine deformities</a>, <a href="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India">brain aneurysms</a>, or neurological trauma, Dr. Arun Saroha offers comprehensive solutions tailored to each individual case.</p>
 
           <div class="mt-3 mb-3 p-3" style="background: #f0f7ff; border-left: 4px solid #2f94e1; border-radius: 5px;">
             <p class="mb-0" style="font-size: 14px;"><strong>Medically Reviewed By:</strong> Dr. Arun Saroha, MCh Neurosurgery (PGIMER Chandigarh) | Senior Director – Neurosurgery, Max Hospital | Last Reviewed: March 2026</p>
@@ -772,7 +766,7 @@
 
         <div class="col-lg-4 col-md-6 mb-4">
           <div class="service-front text-center">
-            <img loading="lazy" src="assets/img/headache treatment-01.svg" alt="Headache Treatment Delhi by Dr. Arun Saroha Best Neurosurgeon" width="100" height="100" style="width:100px; height:100px">
+            <img loading="lazy" src="assets/img/headache treatment-01.svg" alt="Headache Treatment Delhi by Dr. Arun Saroha Neurosurgeon" width="100" height="100" style="width:100px; height:100px">
             <h3>Headache Treatment</h3>
             <p>Headaches, often considered a routine discomfort, can in fact significantly disrupt daily life.</p>
             <a href="https://spineandbrainindia.com/headache-treatment-in-India"><b>Read More</b> <i
@@ -798,7 +792,7 @@
                   <div class="quote-box-inner thm-bg w-100">
                     <i class="flaticon-quotation scndry-bg brd-rd5 position-absolute"></i>
                     <p class="mb-0" style="text-align: justify;">
-                      Dr. Arun Saroha- best neurosurgeon in Delhi provides the best treatment and care
+                      Dr. Arun Saroha- neurosurgeon in Delhi provides the best treatment and care
                       for any brain and spine concerns.
                     </p>
                   </div>
@@ -817,14 +811,6 @@
             <div class="col-md-4 col-sm-12 col-lg-4">
               <div class="facts-wrap position-relative w-100 blue-layer-text-div">
                 <div class="fact-box position-relative d-flex flex-wrap w-100 blue-layer-text-small-div">
-                  <i style="font-size: 0px"><img class="icon-img1" loading="lazy" src="assets/img/icons/icon_6.webp"
-                      alt="A Happy Smiley Face potraying a happy face." /></i>
-                  <div class="fact-box-inner">
-                    <span style="color: white" class="scndry-clr d-block"><i class="counter">100</i>%</span>
-                    <h3 class="mb-0">Patient Satisfaction Rate</h3>
-                  </div>
-                </div>
-                <div class="fact-box position-relative d-flex flex-wrap w-100 blue-layer-text-small-div">
                   <i style="font-size: 0px"><img class="icon-img1" loading="lazy" src="assets/img/icons/icon_7.webp"
                       alt="A start Badge Icon Displaying Years of Experience." /></i>
                   <div class="fact-box-inner">
@@ -832,17 +818,7 @@
                     <h3 class="mb-0">Years of Experience</h3>
                   </div>
                 </div>
-                <div class="fact-box position-relative d-flex flex-wrap w-100 blue-layer-text-small-div">
-                  <i style="font-size: 0px" <img class="icon-img1" loading="lazy" src="assets/img/icons/icon_5.webp"
-                    alt="A Brain Image Illustrating Successful Surgeries." /></i>
-                  <div class="fact-box-inner">
-                    <span style="color: white" class="scndry-clr d-block"><i class="counter">9000</i>+</span>
-                    <h3 class="mb-0">
-                      Brain & Spine Surgeries
-                    </h3>
-                  </div>
                 </div>
-              </div>
             </div>
           </div>
         </div>
@@ -857,7 +833,7 @@
       <div class="container">
         <div class="sec-title2 text-center w-100">
           <div class="sec-title2-inner d-inline-block">
-            <h2 class="mt-4 mb-0">Why Choose Us as the Best Neurosurgeon in Delhi ?</h2>
+            <h2 class="mt-4 mb-0">Why Choose Us as the Neurosurgeon in Delhi ?</h2>
           </div>
         </div>
         <div class="serv-wrap position-relative w-100">
@@ -906,7 +882,7 @@
         <!-- Expanded Why Choose Us Content -->
         <div class="row mt-4">
           <div class="col-lg-12">
-            <p style="text-align: justify;">When it comes to neurosurgery, choosing the right surgeon can mean the difference between a successful recovery and prolonged suffering. Dr. Arun Saroha's track record of <strong>9,000+ successful surgeries</strong> with a near-perfect success rate demonstrates why he is consistently rated as the best neurosurgeon in Delhi. His expertise spans the full spectrum of neurosurgical conditions — from routine disc herniations to the most complex brain tumors and spinal deformity corrections.</p>
+            <p style="text-align: justify;">When it comes to neurosurgery, choosing the right surgeon can mean the difference between a successful recovery and prolonged suffering. Dr. Arun Saroha's track record of <strong>9,000+ successful surgeries</strong> with a near-perfect success rate demonstrates why he is consistently rated as a neurosurgeon in Delhi. His expertise spans the full spectrum of neurosurgical conditions — from routine disc herniations to the most complex brain tumors and spinal deformity corrections.</p>
             <p style="text-align: justify;">What truly distinguishes Dr. Saroha is his conservative-first approach: he exhausts all non-surgical options before recommending an operation. When surgery is necessary, he prioritizes minimally invasive techniques that result in smaller incisions, less blood loss, shorter hospital stays, and faster return to normal life. This philosophy, combined with cutting-edge technology like intraoperative neuromonitoring and navigation-guided surgery, ensures the highest standards of patient safety.</p>
           </div>
         </div>
@@ -915,11 +891,11 @@
     </div>
   </section>
 
-  <!-- Why Dr. Saroha — Best Neurosurgeon in Delhi -->
+  <!-- Why Dr. Saroha — Neurosurgeon in Delhi -->
   <section>
     <div class="w-100 pt-50 pb-50 position-relative" style="background-color: #f8f9fa;">
       <div class="container">
-        <h2 class="text-center mb-4">Why Dr. Arun Saroha is the Best Neurosurgeon in Delhi</h2>
+        <h2 class="text-center mb-4">Why Dr. Arun Saroha is the Neurosurgeon in Delhi</h2>
         <div class="row">
           <div class="col-lg-6 col-md-6 mb-3">
             <div class="p-3" style="background: #fff; border-radius: 8px; border-left: 4px solid #2f94e1;">
@@ -995,7 +971,7 @@
             <h3 style="font-size: 20px;">Professional Memberships</h3>
             <p style="text-align: justify;">Dr. Saroha is an active member of the Neurological Society of India and the American Association of Neurological Surgeons (AANS) — one of the most prestigious international neurosurgery bodies in the world.</p>
             <h3 style="font-size: 20px;">Awards &amp; International Conferences</h3>
-            <p style="text-align: justify;">Recipient of the "Best Spine Surgeon" award and invited keynote speaker at national and international neurosurgery conferences across the USA, Europe, and Asia. His research interests include minimally invasive spinal deformity correction and neuronavigation-guided tumour resection.</p>
+            <p style="text-align: justify;">Recipient of the "Spine Surgeon" award and invited keynote speaker at national and international neurosurgery conferences across the USA, Europe, and Asia. His research interests include minimally invasive spinal deformity correction and neuronavigation-guided tumour resection.</p>
           </div>
         </div>
       </div>
@@ -1008,7 +984,7 @@
       <div class="container">
         <div class="sec-title2 text-center w-100">
           <div class="sec-title2-inner d-inline-block">
-            <h2 class="mt-4 mb-3">Conditions Treated by Dr. Arun Saroha – Delhi's Best Neurosurgeon</h2>
+            <h2 class="mt-4 mb-3">Conditions Treated by Dr. Arun Saroha – Delhi's Neurosurgeon</h2>
           </div>
         </div>
         <p class="text-center mb-4" style="max-width: 800px; margin: 0 auto;">Dr. Arun Saroha manages the full breadth of neurological and spinal conditions — from common disc problems to rare, high-risk brain tumours and complex spinal deformities.</p>
@@ -1203,11 +1179,11 @@
     </div>
   </section>
 
-  <!-- How to Choose the Best Neurosurgeon in Delhi -->
+  <!-- How to Choose the Neurosurgeon in Delhi -->
   <section>
     <div class="w-100 pt-50 pb-50 position-relative">
       <div class="container">
-        <h2 class="text-center mb-4">How to Choose the Best Neurosurgeon in Delhi</h2>
+        <h2 class="text-center mb-4">How to Choose the Neurosurgeon in Delhi</h2>
         <p class="text-center mb-4" style="max-width: 800px; margin: 0 auto;">Selecting the right neurosurgeon is one of the most important healthcare decisions you will make. Here are the key factors to evaluate:</p>
         <div class="row">
           <div class="col-lg-6 col-md-6 mb-3">
@@ -1277,9 +1253,9 @@
           </div>
         </div>
         <div class="text-center mt-4 p-5" style="background: linear-gradient(135deg, #0d2137, #1a3a5c); border-radius: 12px;">
-          <h3 class="mb-2" style="color: #fff; font-size: 26px; font-weight: 800;">Ready to Consult Delhi's Best Neurosurgeon?</h3>
+          <h3 class="mb-2" style="color: #fff; font-size: 26px; font-weight: 800;">Ready to Consult Delhi's Neurosurgeon?</h3>
           <p class="mb-4" style="color: rgba(255,255,255,0.8);">Dr. Arun Saroha — Director of Neurosurgery, Max Hospital | 26+ Years | 9,000+ Surgeries | In-Person &amp; Teleconsultation Available</p>
-          <a href="tel:+917860000705" class="thm-btn thm-bg d-inline-block position-relative overflow-hidden" title="Book Consultation">Book Free Consultation — Call +91 78600 00705</a>
+          <a href="tel:+917860000705" class="thm-btn thm-bg d-inline-block position-relative overflow-hidden" title="Book Consultation">Book a Consultation — Call +91 78600 00705</a>
         </div>
       </div>
     </div>
@@ -1314,7 +1290,7 @@
                 class="request-consult-wrap2 z1 brd-rd10 position-relative overflow-hidden scndry-layer opc98 text-center w-100"
                 style="background-image: url(assets/images/pattern-bg1_11zon.webp)">
                 <div class="request-consult-title2 w-100">
-                  <h3 class="mb-0">Request a Free Consultation</h3>
+                  <h3 class="mb-0">Request a Consultation</h3>
                   <p class="mb-0">Fill out the form below and we'll get back shortly.</p>
                 </div>
                 <form class="w-100 d-inline-block" accept-charset='UTF-8'
@@ -1323,7 +1299,7 @@
                   <div class="field-box"><input class="brd-rd5" type="text" name="name" placeholder="Complete Name *" required autocomplete="name"></div>
                   <div class="field-box"><input class="brd-rd5" type="email" name="email" placeholder="Email Address *" required autocomplete="email"></div>
                   <div class="field-box"><input class="brd-rd5" type="tel" name="phone" placeholder="Phone No *" required autocomplete="tel"></div>
-                  <div class="btn-box"><button class="thm-btn thm-bg d-inline-block position-relative overflow-hidden"
+                  <div class="sbi-form-consent"><label><input type="checkbox" name="consent" value="Agreed to Privacy Policy" required> I agree that Spine and Brain India may use the details I submit to contact me about my enquiry and appointment, as explained in the <a href="/privacy-policy" target="_blank">Privacy Policy</a>. I can withdraw this at any time.</label><small>Please do not include medical reports or detailed health history in this form.</small></div><div class="btn-box"><button class="thm-btn thm-bg d-inline-block position-relative overflow-hidden"
                       type="submit">Submit</button></div>
                 </form>
               </div>
@@ -1338,15 +1314,11 @@
 
                   <div class="accordion__item">
                     <button class="accordion__btn">
-                      <span class="accordion__caption"><i class="far fa-lightbulb"></i>Who is the No 1 Neurosurgeon in
-                        Delhi?</span>
+                      <span class="accordion__caption"><i class="far fa-lightbulb"></i>How do I consult a neurosurgeon from Delhi?</span>
                       <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                     </button>
                     <div class="accordion__content">
-                      <p>Dr. Arun Saroha is one of the top neurosurgeons in Delhi, with over 26 years of experience and
-                        more than 9,000 successful surgeries to his credit. Renowned for his expertise in neurosurgery
-                        and spine surgery, he specializes in treating complex brain and spine conditions using advanced
-                        surgical techniques.</p>
+                      <p>Dr. Arun Saroha, a neurosurgeon with over 26 years of experience, sees patients from Delhi at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka. He treats complex brain and spine conditions.</p>
                     </div>
                   </div>
 
@@ -1481,39 +1453,39 @@
         <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 15px 20px;">
             <a href="best-neurosurgeon-in-new-delhi.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in New Delhi
+                Neurosurgeon in New Delhi
             </a>
             <a href="best-neurosurgeon-in-south-delhi.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in South Delhi
+                Neurosurgeon in South Delhi
             </a>
             <a href="best-neurosurgeon-in-north-delhi.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in North Delhi
+                Neurosurgeon in North Delhi
             </a>
             <a href="best-neurosurgeon-in-east-delhi.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in East Delhi
+                Neurosurgeon in East Delhi
             </a>
             <a href="best-neurosurgeon-in-west-delhi.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in West Delhi
+                Neurosurgeon in West Delhi
             </a>
             <a href="best-neurosurgeon-in-dwarka.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Dwarka
+                Neurosurgeon in Dwarka
             </a>
             <a href="best-neurosurgeon-in-rohini.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Rohini
+                Neurosurgeon in Rohini
             </a>
             <a href="best-neurosurgeon-in-vasant-kunj.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Vasant Kunj
+                Neurosurgeon in Vasant Kunj
             </a>
             <a href="best-neurosurgeon-in-janakpuri.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Janakpuri
+                Neurosurgeon in Janakpuri
             </a>
         </div>
     </div>
@@ -1535,127 +1507,127 @@
         <div id="locationsGridState" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 15px 20px;">
             <a href="best-neurosurgeon-in-andhra-pradesh.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Andhra Pradesh
+                Neurosurgeon in Andhra Pradesh
             </a>
             <a href="best-neurosurgeon-in-arunachal-pradesh.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Arunachal Pradesh
+                Neurosurgeon in Arunachal Pradesh
             </a>
             <a href="best-neurosurgeon-in-assam.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Assam
+                Neurosurgeon in Assam
             </a>
             <a href="best-neurosurgeon-in-bihar.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Bihar
+                Neurosurgeon in Bihar
             </a>
             <a href="best-neurosurgeon-in-chhattisgarh.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Chhattisgarh
+                Neurosurgeon in Chhattisgarh
             </a>
             <a href="best-neurosurgeon-in-goa.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Goa
+                Neurosurgeon in Goa
             </a>
             <a href="best-neurosurgeon-in-gujarat.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Gujarat
+                Neurosurgeon in Gujarat
             </a>
             <a href="best-neurosurgeon-in-haryana.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Haryana
+                Neurosurgeon in Haryana
             </a>
             <a href="best-neurosurgeon-in-himachal-pradesh.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Himachal Pradesh
+                Neurosurgeon in Himachal Pradesh
             </a>
             <a href="best-neurosurgeon-in-jharkhand.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Jharkhand
+                Neurosurgeon in Jharkhand
             </a>
             <a href="best-neurosurgeon-in-karnataka.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Karnataka
+                Neurosurgeon in Karnataka
             </a>
             <a href="best-neurosurgeon-in-kerala.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Kerala
+                Neurosurgeon in Kerala
             </a>
             <a href="best-neurosurgeon-in-madhya-pradesh.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Madhya Pradesh
+                Neurosurgeon in Madhya Pradesh
             </a>
             <a href="best-neurosurgeon-in-maharashtra.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Maharashtra
+                Neurosurgeon in Maharashtra
             </a>
             <a href="best-neurosurgeon-in-manipur.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Manipur
+                Neurosurgeon in Manipur
             </a>
             <a href="best-neurosurgeon-in-meghalaya.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Meghalaya
+                Neurosurgeon in Meghalaya
             </a>
             <a href="best-neurosurgeon-in-mizoram.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Mizoram
+                Neurosurgeon in Mizoram
             </a>
             <a href="best-neurosurgeon-in-nagaland.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Nagaland
+                Neurosurgeon in Nagaland
             </a>
             <a href="best-neurosurgeon-in-odisha.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Odisha
+                Neurosurgeon in Odisha
             </a>
             <a href="best-neurosurgeon-in-punjab.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Punjab
+                Neurosurgeon in Punjab
             </a>
             <a href="best-neurosurgeon-in-rajasthan.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Rajasthan
+                Neurosurgeon in Rajasthan
             </a>
             <a href="best-neurosurgeon-in-sikkim.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Sikkim
+                Neurosurgeon in Sikkim
             </a>
             <a href="best-neurosurgeon-in-tamil-nadu.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Tamil Nadu
+                Neurosurgeon in Tamil Nadu
             </a>
             <a href="best-neurosurgeon-in-telangana.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Telangana
+                Neurosurgeon in Telangana
             </a>
             <a href="best-neurosurgeon-in-tripura.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Tripura
+                Neurosurgeon in Tripura
             </a>
             <a href="best-neurosurgeon-in-uttarakhand.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Uttarakhand
+                Neurosurgeon in Uttarakhand
             </a>
             <a href="best-neurosurgeon-in-west-bengal.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in West Bengal
+                Neurosurgeon in West Bengal
             </a>
             <a href="best-neurosurgeon-in-delhi.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Delhi
+                Neurosurgeon in Delhi
             </a>
             <a href="best-neurosurgeon-in-jammu-and-kashmir.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Jammu and Kashmir
+                Neurosurgeon in Jammu and Kashmir
             </a>
             <a href="best-neurosurgeon-in-chandigarh.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Chandigarh
+                Neurosurgeon in Chandigarh
             </a>
             <a href="best-neurosurgeon-in-uttar-pradesh.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Best Neurosurgeon in Uttar Pradesh
+                Neurosurgeon in Uttar Pradesh
             </a>
         </div>
     </div>
@@ -1678,35 +1650,6 @@ document.getElementById("toggleLocationsState").addEventListener("click", functi
 </script>
 
 <!-- SBI YouTube Videos Section -->
-<section class="sbi-vid" aria-label="Videos by Dr. Arun Saroha">
-  <div class="sbi-vid-wrap">
-    <div class="sbi-vid-head">
-      <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
-      <h2>Best Neurosurgeon in Delhi: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on brain and spine neurosurgery for patients in Delhi and across India.</p>
-    </div>
-    <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="KBrY8kbD0p4" data-title="Back Pain Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg')" aria-label="Play video: Back Pain Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Back Pain Treatment — Patient Testimonial</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="X2yWKJKHs2A" data-title="Scoliosis Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg')" aria-label="Play video: Scoliosis Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Scoliosis Treatment — Patient Testimonial</p>
-        </div>
-    </div>
-  </div>
-</section>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include 'footer.php'; ?>

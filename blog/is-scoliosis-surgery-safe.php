@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Is scoliosis surgery safe? Learn how modern spinal fusion with neuromonitoring corrects the curve, its real risks, high success rates and full recovery." />
+        <meta name="description" content="Is scoliosis surgery safe? Learn how modern spinal fusion with neuromonitoring corrects the curve, its real risks, success rates and what recovery involves." />
         <meta name="keywords" content="is scoliosis surgery safe, scoliosis surgery, spinal fusion surgery, scoliosis correction, scoliosis treatment in India, spinal instrumentation, intraoperative neuromonitoring, scoliosis surgery risks, scoliosis surgery success rate, scoliosis surgery recovery, adolescent scoliosis, adult scoliosis, spine surgeon India, Dr. Arun Saroha" />
 
         <title>Is Scoliosis Surgery Safe? Risks &amp; Recovery | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/is-scoliosis-surgery-safe/" />
 <meta property="og:title" content="Is Scoliosis Surgery Safe? Risks &amp; Recovery | Dr. Arun Saroha" />
-<meta property="og:description" content="Is scoliosis surgery safe? Learn how modern spinal fusion with neuromonitoring corrects the curve, its real risks, high success rates and full recovery." />
+<meta property="og:description" content="Is scoliosis surgery safe? Learn how modern spinal fusion with neuromonitoring corrects the curve, its real risks, success rates and what recovery involves." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Scoliosis%20Treatment.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/is-scoliosis-surgery-safe/#article",
       "headline": "Is Scoliosis Surgery Safe? Risks, Success Rates and Recovery",
-      "description": "A neurosurgeon explains how safe modern scoliosis surgery really is, when it is advised, how neuromonitoring protects the spinal cord, the real risks, success rates and the recovery journey.",
+      "description": "This guide explains how safe modern scoliosis surgery really is, when it is advised, how neuromonitoring protects the spinal cord, the real risks, success rates and the recovery journey.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/is-scoliosis-surgery-safe/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Scoliosis%20Treatment.webp",
       "about": { "@type": "MedicalCondition", "name": "Scoliosis" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Scoliosis Treatment.webp" alt="Scoliosis surgery correcting an abnormal sideways spinal curve with spinal fusion and instrumentation">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expertise: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>When a family first hears that scoliosis surgery may be needed, one question rises above all others: <strong>&ldquo;Is it safe?&rdquo;</strong> It is a completely natural worry. Scoliosis is an abnormal sideways curving of the spine, and the idea of operating so close to the spinal cord understandably makes patients and parents anxious. The good news, and the honest answer, is that in experienced hands modern scoliosis surgery has become one of the safest and most rewarding operations in spine care.</p>
@@ -279,7 +271,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Worried about scoliosis surgery? Get an expert opinion.</h3>
-                                            <p>If you or your child has a large or progressing scoliosis curve, the right advice can bring clarity and peace of mind. Consult Dr. Arun Saroha, a leading neuro and spine surgeon in India, to understand your options and take a confident first step toward a straighter, healthier spine.</p>
+                                            <p>If you or your child has a large or progressing scoliosis curve, the right advice can bring clarity and peace of mind. Consult Dr. Arun Saroha, a neuro and spine surgeon, to understand your options and take a confident first step toward a straighter, healthier spine.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a consultation">Book a Consultation</a>
                                         </div>
 
@@ -439,15 +432,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on scoliosis correction and spine care &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on scoliosis correction and spine care &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="X2yWKJKHs2A" data-title="Scoliosis Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg')" aria-label="Play video: Scoliosis Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Scoliosis Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="wJTbhjE8ol0" data-title="Top Spine Pain Relief Tips" style="background-image:url('https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg')" aria-label="Play video: Top Spine Pain Relief Tips"><span class="sbi-vid-play"></span></button>
@@ -463,7 +450,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Scoliosis Treatment \u2014 Patient Testimonial","description":"A scoliosis patient shares their treatment journey with Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg","uploadDate":"2025-07-29","contentUrl":"https://www.youtube.com/watch?v=X2yWKJKHs2A","embedUrl":"https://www.youtube-nocookie.com/embed/X2yWKJKHs2A","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Spine Pain Relief Tips","description":"Dr. Arun Saroha shares expert tips for relieving spine and back pain.","thumbnailUrl":"https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg","uploadDate":"2024-08-09","contentUrl":"https://www.youtube.com/watch?v=wJTbhjE8ol0","embedUrl":"https://www.youtube-nocookie.com/embed/wJTbhjE8ol0","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Tips for a Smooth Spine Surgery Recovery","description":"Dr. Arun Saroha's top tips for a smooth recovery after spine surgery.","thumbnailUrl":"https://i.ytimg.com/vi/TSbPYLI1ZKk/hqdefault.jpg","uploadDate":"2024-08-05","contentUrl":"https://www.youtube.com/watch?v=TSbPYLI1ZKk","embedUrl":"https://www.youtube-nocookie.com/embed/TSbPYLI1ZKk","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Top Spine Pain Relief Tips","description":"Dr. Arun Saroha shares expert tips for relieving spine and back pain.","thumbnailUrl":"https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg","uploadDate":"2024-08-09","contentUrl":"https://www.youtube.com/watch?v=wJTbhjE8ol0","embedUrl":"https://www.youtube-nocookie.com/embed/wJTbhjE8ol0","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Tips for a Smooth Spine Surgery Recovery","description":"Dr. Arun Saroha's top tips for a smooth recovery after spine surgery.","thumbnailUrl":"https://i.ytimg.com/vi/TSbPYLI1ZKk/hqdefault.jpg","uploadDate":"2024-08-05","contentUrl":"https://www.youtube.com/watch?v=TSbPYLI1ZKk","embedUrl":"https://www.youtube-nocookie.com/embed/TSbPYLI1ZKk","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

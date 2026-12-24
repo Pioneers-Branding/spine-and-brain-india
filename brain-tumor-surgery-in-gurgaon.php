@@ -268,7 +268,7 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
@@ -286,12 +286,6 @@
         "addressRegion": "Haryana",
         "postalCode": "122001",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
       },
       "geo": {
         "@type": "GeoCoordinates",
@@ -329,10 +323,10 @@
         },
         {
           "@type": "Question",
-          "name": "Who is the best neurosurgeon in Gurgaon?",
+          "name": "Who is a neurosurgeon in Gurgaon?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dr. Arun Saroha is widely recognized as the best neurosurgeon in Gurgaon. With over 26 years of neurosurgical experience and 1000+ successful brain surgeries, he serves as Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok. He specializes in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology."
+            "text": "Dr. Arun Saroha is widely recognized as a neurosurgeon in Gurgaon. With over 26 years of neurosurgical experience and 1000+ successful brain surgeries, he serves as Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok. He specializes in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology."
           }
         },
         {
@@ -460,7 +454,7 @@
                                                         </div>
                                                     </div>
                                                     <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
-                                                        <p>Dr. Arun Saroha is the <strong>best neurosurgeon in Gurgaon</strong> and one of the most experienced brain tumor surgeons in India. As Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok, he brings unmatched expertise in diagnosing and surgically treating even the most complex brain tumors. His primary practice is at Max Hospital Sushant Lok, Gurgaon, where he is available for consultations, surgeries, and emergency cases.</p>
+                                                        <p>Dr. Arun Saroha is the <strong>neurosurgeon in Gurgaon</strong> and one of the most experienced brain tumor surgeons in India. As Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok, he brings unmatched expertise in diagnosing and surgically treating even the most complex brain tumors. His primary practice is at Max Hospital Sushant Lok, Gurgaon, where he is available for consultations, surgeries, and emergency cases.</p>
 
                                                         <ul class="mb-0">
                                                             <li><strong>26+ Years of Neurosurgical Experience</strong> specializing in brain tumor surgery, with expertise across all tumor types including glioblastoma, meningioma, pituitary adenoma, and acoustic neuroma</li>
@@ -577,7 +571,7 @@
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive overview of brain tumor treatment options across India</li>
                                             <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; complete neurosurgical services for all brain conditions</li>
-                                            <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients across Delhi NCR trust Dr. Arun Saroha</li>
+                                            <li><a href="best-neurosurgeon-in-delhi" title="Neurosurgeon in Delhi">Neurosurgeon in Delhi</a> &mdash; why patients across Delhi NCR trust Dr. Arun Saroha</li>
                                             <li><a href="brain-aneurysm-treatment-in-India" title="Brain Aneurysm Treatment in India">Brain Aneurysm Treatment</a> &mdash; microsurgical clipping and endovascular coiling</li>
                                             <li><a href="hydrocephalus-treatment-in-india" title="Hydrocephalus Treatment in India">Hydrocephalus Treatment</a> &mdash; VP shunt placement and endoscopic third ventriculostomy</li>
                                         </ul>
@@ -628,12 +622,12 @@
 
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>Who is the best neurosurgeon in Gurgaon?</span>
+                <span>Who is a neurosurgeon in Gurgaon?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    <span class="keyword-highlight">Dr. Arun Saroha</span> is widely recognized as the best neurosurgeon in Gurgaon. With over 26 years of neurosurgical experience and more than 1,000 successful brain surgeries, he serves as Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok. Dr. Saroha specializes in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology. He holds an MBBS, MS in General Surgery, and MCh in Neurosurgery from premier medical institutions, along with specialized fellowships in advanced neurosurgery. He is proficient in all modern surgical techniques including microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, and awake craniotomy. His patient-first approach, combined with consistently high success rates and low complication rates, has earned him the trust of patients from across India and abroad. Book a consultation at <strong>+91-7860000705</strong>.
+                    <span class="keyword-highlight">Dr. Arun Saroha</span> is widely recognized as a neurosurgeon in Gurgaon. With over 26 years of neurosurgical experience and more than 1,000 successful brain surgeries, he serves as Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok. Dr. Saroha specializes in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology. He holds an MBBS, MS in General Surgery, and MCh in Neurosurgery from premier medical institutions, along with specialized fellowships in advanced neurosurgery. He is proficient in all modern surgical techniques including microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, and awake craniotomy. His patient-first approach, combined with consistently high success rates and low complication rates, has earned him the trust of patients from across India and abroad. Book a consultation at <strong>+91-7860000705</strong>.
                 </div>
             </div>
         </div>
@@ -788,21 +782,9 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Brain Tumor Surgery in Gurgaon: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on brain tumour diagnosis and surgery for patients in Gurgaon and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on brain tumour diagnosis and surgery for patients in Gurgaon and across India.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="X2yWKJKHs2A" data-title="Scoliosis Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg')" aria-label="Play video: Scoliosis Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Scoliosis Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>

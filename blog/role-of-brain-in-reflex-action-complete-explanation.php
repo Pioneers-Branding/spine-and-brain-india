@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="A neurosurgeon explains how reflex actions work, the reflex arc step by step, why the spinal cord leads the fast response, and where the brain really fits in." />
+        <meta name="description" content="This guide explains how reflex actions work, the reflex arc step by step, why the spinal cord leads the fast response, and where the brain really fits in." />
         <meta name="keywords" content="role of brain in reflex action, reflex action, reflex arc, spinal reflex, cranial reflex, conditioned reflex, knee jerk reflex, pupillary light reflex, spinal cord, upper motor neuron, lower motor neuron, nervous system, Dr. Arun Saroha, neurosurgeon in India" />
 
         <title>Role of the Brain in Reflex Action Explained | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/role-of-brain-in-reflex-action-complete-explanation/" />
 <meta property="og:title" content="Role of the Brain in Reflex Action Explained | Dr. Arun Saroha" />
-<meta property="og:description" content="A neurosurgeon explains how reflex actions work, the reflex arc step by step, why the spinal cord leads the fast response, and where the brain really fits in." />
+<meta property="og:description" content="This guide explains how reflex actions work, the reflex arc step by step, why the spinal cord leads the fast response, and where the brain really fits in." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/brainsurgery.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/role-of-brain-in-reflex-action-complete-explanation/#article",
       "headline": "Role of the Brain in Reflex Action: A Complete Explanation",
-      "description": "A clear, neurosurgeon-reviewed guide to reflex actions: the reflex arc, why the spinal cord handles most fast reflexes, the brain's real roles, and what reflex testing reveals.",
+      "description": "A clear guide to reflex actions: the reflex arc, why the spinal cord handles most fast reflexes, the brain's real roles, and what reflex testing reveals.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/role-of-brain-in-reflex-action-complete-explanation/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/brainsurgery.webp",
       "about": { "@type": "Thing", "name": "Reflex action and the nervous system" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/brainsurgery.webp" alt="Diagram concept of the human nervous system and reflex arc">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Medically reviewed by Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Touch a hot pan and your hand snaps away before you even realise what happened. A doctor taps just below your knee and your leg kicks out on its own. These lightning-quick, automatic responses are called <strong>reflex actions</strong>, and most of us assume the brain is in charge of them. It is one of the most common misunderstandings in all of biology.</p>
@@ -278,11 +270,12 @@
                                         <h2>When to see a neuro or spine specialist like Dr. Arun Saroha</h2>
                                         <p>Not every twitch or oddly strong knee-jerk means something is wrong &mdash; reflexes naturally vary a little from person to person. But a reflex that has clearly <em>changed</em>, especially when it comes with weakness, numbness, tingling, clumsy hands, an unsteady walk, or pain shooting down an arm or leg, deserves a proper assessment. These are the situations where an expert opinion genuinely changes the outcome.</p>
                                         <p>A neuro and spine specialist can examine your reflexes alongside your strength and sensation, work out whether the issue sits in a nerve, the spinal cord or the brain, and arrange the right tests. Catching a compressed nerve or spinal cord problem early often means it can be treated with simpler, non-surgical measures &mdash; and when surgery is needed, doing it before permanent damage sets in leads to far better recovery.</p>
-                                        <p>For complex problems of the brain and spine, the guidance of an experienced surgeon is invaluable. <strong>Dr. Arun Saroha</strong>, a leading neuro &amp; spine surgeon in India with more than 26 years of experience at Max Hospital, Gurugram &amp; Dwarka, can assess your symptoms accurately and help you understand whether you need reassurance, conservative treatment, or a further step.</p>
+                                        <p>For complex problems of the brain and spine, the guidance of an experienced surgeon is invaluable. <strong>Dr. Arun Saroha</strong>, a neuro &amp; spine surgeon with more than 26 years of experience at Max Hospital, Gurugram &amp; Dwarka, can assess your symptoms accurately and help you understand whether you need reassurance, conservative treatment, or a further step.</p>
 
                                         <div class="blog-cta mt-4">
                                             <h3>Worried about weakness, numbness or changing reflexes?</h3>
-                                            <p>If you are noticing new weakness, numbness, tingling or a change in how your body responds, do not ignore it. Consult Dr. Arun Saroha, one of India's leading neuro &amp; spine surgeons, for an accurate diagnosis and clear guidance on the right next step.</p>
+                                            <p>If you are noticing new weakness, numbness, tingling or a change in how your body responds, do not ignore it. Consult Dr. Arun Saroha, neuro &amp; spine surgeon, for an accurate diagnosis and clear guidance on the right next step.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -428,7 +421,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/what-is-the-role-of-the-brain-in-reflex-action-an-easy-guide/">What Is the Role of the Brain in Reflex Action? An Easy Guide</a></li>
                             <li><a href="/blog/which-part-of-the-brain-controls-voluntary-action-the-science-of-movement/">Which Part of the Brain Controls Voluntary Action? The Science of Movement</a></li>
                             <li><a href="/blog/are-all-brain-tumors-cancerous/">Are All Brain Tumors Cancerous? Benign vs. Malignant Explained</a></li>
-                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon</a></li>
+                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon</a></li>
                 </ul>
             </div>
         </div>
@@ -442,7 +435,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain health, memory and nutrition &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain health, memory and nutrition &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

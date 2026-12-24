@@ -364,15 +364,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Anand",
@@ -389,11 +384,6 @@
         "addressLocality": "Anand",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -404,7 +394,7 @@
       "@type": "MedicalProcedure",
       "name": "Brachial Plexus Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -491,7 +481,7 @@
                                         
                                         
                                         <!--<h3 class="mb-0 mt-3">Why Choose Dr. Arun Saroha for Brachial Plexus Treatment in Anand?</h3>-->
-                                        <!--<p class="mb-0">Dr. Arun Saroha is a renowned neurosurgeon with over two decades of experience in treating complex neurological conditions, including brachial plexus injuries. Known for his expertise in performing advanced, minimally invasive surgeries, Dr. Saroha provides comprehensive Brachial Plexus Treatment in Anand to patients from across the globe. His approach combines cutting-edge technology, personalized care, and meticulous attention to detail, ensuring the best possible outcomes for his patients.</p>-->
+                                        <!--<p class="mb-0">Dr. Arun Saroha is a neurosurgeon with over two decades of experience in treating complex neurological conditions, including brachial plexus injuries. Known for his expertise in performing advanced, minimally invasive surgeries, Dr. Saroha provides comprehensive Brachial Plexus Treatment in Anand to patients from across the globe. His approach combines cutting-edge technology, personalized care, and meticulous attention to detail, ensuring the best possible outcomes for his patients.</p>-->
                                         <!--<p>Dr. Saroha's extensive experience in both spine and nerve surgeries makes him a leader in addressing brachial plexus injuries, which often involve intricate nerve repair. He and his specialized team provide end-to-end care, from accurate diagnosis and personalized treatment plans to post-operative rehabilitation.</p>-->
                                         
                                         <div class="container mt-5">
@@ -510,7 +500,7 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>Dr. Arun Saroha is a renowned neurosurgeon with over two decades of experience in treating complex neurological conditions, including brachial plexus injuries. Known for his expertise in performing advanced, minimally invasive surgeries, Dr. Saroha provides comprehensive Brachial Plexus Treatment in Anand to patients from across the globe. His approach combines cutting-edge technology, personalized care, and meticulous attention to detail, ensuring the best possible outcomes for his patients.
+                    <p>Dr. Arun Saroha is a neurosurgeon with over two decades of experience in treating complex neurological conditions, including brachial plexus injuries. Known for his expertise in performing advanced, minimally invasive surgeries, Dr. Saroha provides comprehensive Brachial Plexus Treatment in Anand to patients from across the globe. His approach combines cutting-edge technology, personalized care, and meticulous attention to detail, ensuring the best possible outcomes for his patients.
                     </p>
                     <p>Dr. Saroha's extensive experience in both spine and nerve surgeries makes him a leader in addressing brachial plexus injuries, which often involve intricate nerve repair. He and his specialized team provide end-to-end care, from accurate diagnosis and personalized treatment plans to post-operative rehabilitation.</p>
                     
@@ -605,7 +595,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    Dr. Arun Saroha is a trusted neurosurgeon with vast experience in complex nerve surgeries. His precision in microsurgical techniques and patient-focused care make him a top choice for brachial plexus treatment in Anand.
+                    Dr. Arun Saroha is a trusted neurosurgeon with experience in complex nerve surgeries. His precision in microsurgical techniques and patient-focused care make him an option for brachial plexus treatment in Anand.
                 </div>
             </div>
         </div>
@@ -740,7 +730,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Brachial Plexus Treatment in Anand: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on nerve conditions and spine care for patients in Anand and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on nerve conditions and spine care for patients in Anand and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

@@ -168,6 +168,8 @@ svg.wa{fill:currentColor;stroke:none}
 .file b{background:#c5352b;color:#fff;border-radius:6px;font-size:13px;padding:9px 7px;line-height:1}
 .chat>p{text-align:center;font-size:14px;color:var(--muted);margin:12px auto 0}
 @media(max-width:860px){.report .btn{width:100%}.bar{gap:8px}.bar .btn{padding:14px 4px;gap:7px;font-size:15.5px}}
+.chat-now{max-width:560px;margin:34px auto 0;background:#e9f6ee;border-radius:18px;padding:30px 26px}
+.chat-now h2{font-size:26px}.chat-now p{margin-bottom:20px}
 /* ---- footer ---- */
 .foot{padding:64px 0 0;font-size:16px;background:#0f2038}
 .foot .cols{display:grid;grid-template-columns:1.25fr 1.1fr 1.5fr .85fr;gap:44px;padding-bottom:44px}

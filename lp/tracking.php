@@ -1,9 +1,10 @@
 <?php
-// Google Tag Manager for the ads landing pages (container GTM-P5KRF5CN; the main site uses its own container).
+// Google Ads tag (gtag.js) and conversions for the ads landing pages. Use gtag OR Tag Manager here, never both:
+// Ads tags in both would count every conversion twice.
 // Include as the first thing inside <head>. Not a page on its own.
 if (realpath($_SERVER['SCRIPT_FILENAME']) === realpath(__FILE__)) { http_response_code(404); exit; }
 ?>
-<!-- Consent defaults must run BEFORE Tag Manager loads. Same stored choice as the main site (header.php). -->
+<!-- Consent defaults must run BEFORE the Google tag loads. Same stored choice as the main site (header.php). -->
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -23,9 +24,20 @@ function sbiConsentState(c) {
 gtag('consent', 'default', Object.assign(sbiConsentState(null), { functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 }));
 if (window.sbiConsent) { gtag('consent', 'update', sbiConsentState(window.sbiConsent)); }
 gtag('js', new Date());
-// "gtm.js" is the event that GTM's "All Pages" trigger listens for.
-dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+gtag('config', 'AW-18634421617');
+
+var LP_CONVERSIONS = {
+    lead: 'AW-18634421617/YddECNansNkdEPHqyrVF',
+    call: 'AW-18634421617/cGi0CNmnsNkdEPHqyrVF',
+    whatsapp: 'AW-18634421617/SYWHCNynsNkdEPHqyrVF'
+};
+function lpConversion(type) { gtag('event', 'conversion', { send_to: LP_CONVERSIONS[type] }); }
+
+// Only links marked data-call / data-wa count, so taps on the emergency numbers (112, 108) are not conversions.
+document.addEventListener('click', function (e) {
+    if (e.target.closest('[data-call]')) { lpConversion('call'); }
+    if (e.target.closest('[data-wa]')) { lpConversion('whatsapp'); }
+});
 </script>
-<!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P5KRF5CN"></script>
-<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18634421617"></script>

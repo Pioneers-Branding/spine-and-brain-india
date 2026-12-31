@@ -1,7 +1,6 @@
 <?php
-// WhatsApp number that receives patient reports: country code + number, digits only. Change it here only.
-$wa_number = '917860000705';
-$wa_link = 'https://wa.me/' . $wa_number . '?text=' . rawurlencode('Hello, I would like to share my report and book a consultation with Dr. Arun Saroha.');
+require __DIR__ . '/config.php';
+$wa_link = lp_wa_link('Hello, I would like to share my report and book a consultation with Dr. Arun Saroha.');
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -19,8 +18,6 @@ $wa_link = 'https://wa.me/' . $wa_number . '?text=' . rawurlencode('Hello, I wou
 <link rel="stylesheet" href="/lp/style.css?v=<?= filemtime(__DIR__ . '/style.css') ?>">
 </head>
 <body>
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P5KRF5CN" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-
 <header class="top"><div class="wrap">
     <img src="/assets/img/logo/logoSSB%207777777_11zon.webp" alt="Spine and Brain India by Dr. Arun Saroha">
     <a class="btn line" href="tel:+917860000705" data-call="header"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="wide">+91 78600 00705</span><span class="slim">Call now</span></a>
@@ -215,14 +212,6 @@ $wa_link = 'https://wa.me/' . $wa_number . '?text=' . rawurlencode('Hello, I wou
     var form = document.getElementById('lead'), err = document.getElementById('err'), btn = form.querySelector('button');
     var q = new URLSearchParams(location.search);
     ['utm_source', 'utm_campaign', 'utm_term'].forEach(function (k) { form.elements[k].value = (q.get(k) || '').slice(0, 120); });
-
-    // Only event names go to the dataLayer: never put a name, phone, email or health detail here.
-    document.addEventListener('click', function (e) {
-        var a = e.target.closest('[data-call]');
-        if (a) { dataLayer.push({ event: 'lp_call_click', click_place: a.getAttribute('data-call') }); }
-        var w = e.target.closest('[data-wa]');
-        if (w) { dataLayer.push({ event: 'lp_whatsapp_click', click_place: w.getAttribute('data-wa') }); }
-    });
 
     form.addEventListener('submit', function (e) {
         e.preventDefault();

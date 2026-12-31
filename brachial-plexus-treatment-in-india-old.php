@@ -412,7 +412,7 @@
                                 <h1 class="mb-0">Endoscopic Spine Tumor Surgery in India: Dr. Arun Saroha</h1>
                                 <ol class="breadcrumb mb-0 justify-content-center">
                                     <li class="breadcrumb-item"><a href="index.php" title="spineandbrainindia.com">Home</a></li>
-                                    <li class="breadcrumb-item"><a href="endoscopic-removal-of-spinal-tumors-treatment-in-india" title="A Doctor operating on patient's spine.">Endoscopic Removal of Spinal Tumors</a></li>
+                                    <li class="breadcrumb-item"><a href="endoscopic-spine-tumor-surgery-in-india" title="A Doctor operating on patient's spine.">Endoscopic Removal of Spinal Tumors</a></li>
                                     
                                 </ol>
                             </div>
@@ -495,7 +495,7 @@
                                         
                                         <!--<h3 class="mb-0 mt-3">Why Choose Dr. Arun Saroha for Spine Tumor Surgery in India?</h3>-->
                                         <!--<p class="mb-0">Dr. Arun Saroha is a highly regarded neurosurgeon with over two decades of experience specializing in complex spinal surgeries, including spine tumor surgery in India. He is renowned for his expertise in treating both benign and malignant spinal tumors using advanced techniques like endoscopic and minimally invasive spine surgeries, which ensure quicker recovery, reduced pain, and minimal scarring. Dr. Saroha leads a multidisciplinary team that works together to provide comprehensive care tailored to each patient’s needs.</p>-->
-                                        <!--<p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to ensure precision during surgery, making him one of the most trusted specialists in the field. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>-->
+                                        <!--<p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to help plan and guide the operation. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>-->
                                         
                                         <div class="container mt-4">
         <div class="service-header">
@@ -549,7 +549,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -557,7 +557,7 @@
                     
                     <p>Dr. Arun Saroha is a highly regarded neurosurgeon with over two decades of experience specializing in complex spinal surgeries, including spine tumor surgery in India. He is renowned for his expertise in treating both benign and malignant spinal tumors using advanced techniques like endoscopic and minimally invasive spine surgeries, which ensure quicker recovery, reduced pain, and minimal scarring. Dr. Saroha leads a multidisciplinary team that works together to provide comprehensive care tailored to each patient’s needs.
                     </p>
-                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to ensure precision during surgery, making him one of the most trusted specialists in the field. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
+                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to help plan and guide the operation. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -601,9 +601,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Cervical Spine Surgery in India</span> shows 85-95% success rates. ACDF achieves 90-95% success for arm pain relief and 85-90% for neck pain. <span class="keyword-highlight">Cervical discectomy in india</span> procedures demonstrate excellent outcomes through advanced techniques, experienced <span class="keyword-highlight">cervical surgeons</span>, and international-standard facilities with minimally invasive approaches.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
         

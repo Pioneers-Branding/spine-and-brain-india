@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Expert Parkinson's disease treatment by Dr. Arun Saroha. Advanced neurological care and management. 26+ years experience in brain disorders." />
+        <meta name="description" content="Expert Parkinson&#39;s disease treatment by Dr. Arun Saroha. Advanced neurological care and management. 26+ years experience in brain disorders." />
         <meta name="keywords" content="" />
        
         <title>Parkinson's Treatment | Dr. Arun Saroha</title>
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/parkinson&#039;s" />
 <meta property="og:title" content="Parkinson's Treatment | Dr. Arun Saroha" />
-<meta property="og:description" content="Expert Parkinson's disease treatment by Dr. Arun Saroha. Advanced neurological care and management. 26+ years experience in brain disorders." />
+<meta property="og:description" content="Expert Parkinson&#39;s disease treatment by Dr. Arun Saroha. Advanced neurological care and management. 26+ years experience in brain disorders." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -210,131 +210,6 @@
                 </div>
             </section>
             
-                   <section>
-                <div class="w-100 scndry-layer opc98 position-relative">
-                    <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1.jpg);"></div>
-                    <div class="testi-storie-wrap w-100">
-                        <div class="row mrg">
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                                    <div class="testi-nav-caro">
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 1"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 2"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 3"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 4"></div>
-                                    </div>
-                                    <div class="testi-inner d-inline-block w-100">
-                                        <div class="testi-list-caro">
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 1">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Karen G.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is an exceptional doctor. He helped me manage my Parkinson's disease and I am so grateful for his care. He is knowledgeable, compassionate, and truly dedicated to his patients. I highly recommend him to others.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 2">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Mike D.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I have been a patient of Dr. Saroha for several years and have been extremely impressed with his expertise and professionalism. He has helped me manage my Parkinson's disease and I am so grateful for his care. I highly recommend him.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Lucy T.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha has been a lifesaver for me. He was able to provide the necessary treatment for my Parkinson's disease and I am now able to manage my symptoms much more effectively. I am so grateful for his help and would highly recommend him to others.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">John F.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is an amazing doctor. He was able to diagnose and treat my Parkinson's disease quickly and effectively. I am so grateful for his expertise and would definitely recommend him to others. He is a true professional.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Sarah J.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I had a great experience with Dr. Saroha. He was very thorough and explained everything in a way that I could understand. He took great care of me and I am so grateful for his help with my Parkinson's disease.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">David K.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is a fantastic doctor. He treated my Parkinson's disease with the utmost care and professionalism. I am so grateful for his help and would highly recommend him to others. He truly is a skilled and compassionate doctor.</p>
-                                                </div>
-                                            </div>
-                                            
-                                           
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                                    <div class="storie-inner d-inline-block w-100">
-                                        <i class="flaticon-neurology d-inline-block"></i>
-                                        <h2 class="mb-0">What our patient say</h2>
-                                        <p class="mb-0">Praising pain was born give you a complete.</p>
-                                        <!--<a class="simple-link scndry-clr d-inline-block" href="stories.html" title="">MORE STORIES</a>-->
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div><!-- Testimonials & Stories Wrap -->
-                </div>
-            </section>
             <?php include 'single-line-form.php';?>
 
 

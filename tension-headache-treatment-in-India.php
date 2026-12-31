@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Best Tension Headache Treatment in India | Dr. Arun Saroha | 26+ Years</title>
+<title>Best Tension Headache Treatment in India | Dr. Arun Saroha</title>
 
 <meta name="description" content="Expert tension headache treatment in India by Dr. Arun Saroha. Advanced diagnosis and relief for chronic tension headaches. 26+ years experience. Consult now!" />
 
@@ -405,7 +405,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/tension-headache-treatment-in-India" />
-<meta property="og:title" content="Best Tension Headache Treatment in India | Dr. Arun Saroha | 26+ Years" />
+<meta property="og:title" content="Best Tension Headache Treatment in India | Dr. Arun Saroha" />
 <meta property="og:description" content="Expert tension headache treatment in India by Dr. Arun Saroha. Chronic tension headache relief with medication, nerve blocks, therapy. Book consultation now." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -977,7 +977,7 @@
 
                                         <!-- Section 9: Why Choose Dr. Arun Saroha -->
                                         <h2 class="mt-5 mb-3">Why Choose Dr. Arun Saroha for Tension Headache Treatment in India</h2>
-                                        <p>Choosing the right specialist for your tension headache treatment is a critical decision that directly impacts your recovery and quality of life. <a href="about" title="About Dr. Arun Saroha">Dr. Arun Saroha</a> stands out as one of India's most experienced and trusted neurosurgeons for headache management, and here is why patients from across India and around the world choose him:</p>
+                                        <p>Choosing the right specialist for your tension headache treatment is a critical decision that directly impacts your recovery and quality of life. <a href="about" title="About Dr. Arun Saroha">Dr. Arun Saroha</a> stands out as an experienced neurosurgeon for headache management, and here is why patients from across India and around the world choose him:</p>
 
                                         <ul class="mb-3">
                                             <li><strong>26+ Years of Specialized Experience:</strong> With more than two and a half decades of clinical practice in neurosurgery and headache medicine, Dr. Saroha has the depth of experience needed to accurately diagnose and effectively treat even the most complex headache conditions.</li>
@@ -990,17 +990,13 @@
                                         </ul>
 
                                         <!-- Section 10: Success Rate Statistics -->
-                                        <h2 class="mt-5 mb-3">Treatment Success Rates and Patient Outcomes</h2>
-                                        <p>Dr. Arun Saroha's comprehensive approach to tension headache treatment at Spine and Brain India delivers consistently strong outcomes for patients.</p>
+                                        <h2 class="mt-5 mb-3">Treatment and What to Expect</h2>
+                                        <p>Dr. Arun Saroha's comprehensive approach to tension headache treatment at Spine and Brain India is planned around each patient.</p>
 
                                         <div class="success-stat-grid">
                                             <div class="success-stat-card">
                                                 <span class="stat-number">25+</span>
                                                 <span class="stat-label">Years of Clinical Experience</span>
-                                            </div>
-                                            <div class="success-stat-card">
-                                                <span class="stat-number">85%+</span>
-                                                <span class="stat-label">Patients Report Significant Improvement</span>
                                             </div>
                                             <div class="success-stat-card">
                                                 <span class="stat-number">4.9/5</span>

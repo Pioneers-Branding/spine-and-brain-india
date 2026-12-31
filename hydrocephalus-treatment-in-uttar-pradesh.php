@@ -7,7 +7,7 @@
         <meta name="description" content="Hydrocephalus care for patients from Uttar Pradesh: symptoms by age, scans, VP shunt and endoscopic surgery, with Dr. Arun Saroha, neurosurgeon." />
         <meta name="keywords" content="" />
        
-        <title>Dr. Arun Saroha: Best Neurosurgeon & Spine Surgeon in Uttar Pradesh</title>
+        <title>Hydrocephalus Treatment in Uttar Pradesh | Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/hydrocephalus-treatment-in-uttar-pradesh" />
         
         <style>
@@ -210,7 +210,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/hydrocephalus-treatment-in-uttar-pradesh" />
-<meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in Uttar Pradesh" />
+<meta property="og:title" content="Hydrocephalus Treatment in Uttar Pradesh | Dr. Arun Saroha" />
 <meta property="og:description" content="Hydrocephalus care for patients from Uttar Pradesh: symptoms by age, scans, VP shunt and endoscopic surgery, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -307,7 +307,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -24px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -24px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -442,130 +442,6 @@
         });
     </script>
            
-                   <section>
-                <div class="w-100 scndry-layer opc98 position-relative">
-                    <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1.jpg);"></div>
-                    <div class="testi-storie-wrap w-100">
-                        <div class="row mrg">
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                                    <div class="testi-nav-caro">
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 1"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 2"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 3"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 4"></div>
-                                    </div>
-                                    <div class="testi-inner d-inline-block w-100">
-                                        <div class="testi-list-caro">
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 1">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Priya Sharma</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Arun Saroha is a true expert in the treatment of hydrocephalus. He was able to successfully insert a shunt to drain the excess fluid from my brain, and I am now feeling much better thanks to his incredible skills. I am so grateful to have had him as my doctor.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 2">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Rajesh Patel</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha's knowledge and expertise in treating hydrocephalus are unmatched. He was able to provide me with the care I needed to manage my condition, and I am now feeling better than ever. I am so thankful to have had him as my doctor.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Meera Bhaskar</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is a compassionate and caring doctor who truly cares about his patients. He helped me through a difficult time with my hydrocephalus, and I am now able to lead a normal life thanks to his expert care. I highly recommend him to anyone in need of a neurosurgeon.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Ravi Gupta</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I was scared and unsure of what to do when I was diagnosed with hydrocephalus, but Dr. Saroha was there to guide me every step of the way. He is an incredibly skilled doctor, and I am so grateful to him for giving me my life back.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Shivani Mehta</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is simply the best neurosurgeon I have ever met. His knowledge and expertise in treating hydrocephalus are unmatched, and he truly cares about his patients. I cannot thank him enough for everything he has done for me.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Vikram Singh</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I am so grateful to Dr. Saroha for his exceptional care and skill in treating my hydrocephalus. He was always professional and compassionate, and I felt completely confident.</p>
-                                                </div>
-                                            </div>
-                                           
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                                    <div class="storie-inner d-inline-block w-100">
-                                        <i class="flaticon-neurology d-inline-block"></i>
-                                        <h2 class="mb-0">What our patient say</h2>
-                                        <p class="mb-0">Praising pain was born give you a complete.</p>
-                                        <!--<a class="simple-link scndry-clr d-inline-block" href="stories.html" title="">MORE STORIES</a>-->
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div><!-- Testimonials & Stories Wrap -->
-                </div>
-            </section>
             <section class="locations-area pt-50 pb-50" style="background-color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
     <div class="container">
         <div class="d-flex justify-content-between align-items-center mb-4" style="border-bottom: 1px solid #1e293b; padding-bottom: 15px; flex-wrap: wrap; gap: 15px;">

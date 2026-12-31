@@ -5,8 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-<title>Microvascular Decompression Surgery in Nagpur | Cost of MVD Surgery
-</title>
+<title>Microvascular Decompression Surgery in Nagpur | Dr. Arun Saroha</title>
 
 <meta name="description" content="Microvascular decompression for trigeminal neuralgia: who it suits, how it is done and recovery, for patients from Nagpur, with Dr. Arun Saroha, neurosurgeon." />
         
@@ -50,7 +49,7 @@
       "name": "Is MVD surgery safe and effective in Nagpur?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Dr. Arun Saroha performs MVD using advanced techniques with excellent success rates in top Indian hospitals."
+        "text": "Yes. Dr. Arun Saroha performs MVD using microsurgical techniques. Like all surgery it has risks, which he will explain."
       }
     },
     {
@@ -289,7 +288,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/microvascular-decompression-surgery-in-nagpur" />
-<meta property="og:title" content="Microvascular Decompression Surgery in Nagpur | Cost of MVD Surgery" />
+<meta property="og:title" content="Microvascular Decompression Surgery in Nagpur | Dr. Arun Saroha" />
 <meta property="og:description" content="Microvascular decompression for trigeminal neuralgia: who it suits, how it is done and recovery, for patients from Nagpur, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -401,7 +400,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -409,7 +408,7 @@
                     
                     <p>Dr. Arun Saroha is a highly regarded neurosurgeon with over two decades of experience specializing in Microvascular Decompression Surgery, including spine tumor surgery in Nagpur. He is renowned for his expertise in treating both benign and malignant spinal tumors using advanced techniques like endoscopic and minimally invasive spine surgeries, which ensure quicker recovery, reduced pain, and minimal scarring. Dr. Saroha leads a multidisciplinary team that works together to provide comprehensive care tailored to each patient’s needs.
                     </p>
-                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to ensure precision during surgery, making him one of the most trusted specialists in the field. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
+                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to help plan and guide the operation. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -502,7 +501,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                     Dr. Arun Saroha is a highly skilled neurosurgeon with expertise in cranial nerve decompression. His success rate, precision, and patient-first care make him a top choice for MVD in Nagpur.
+                     Dr. Arun Saroha is a highly skilled neurosurgeon with expertise in cranial nerve decompression. He will explain your options, the likely results and the risks.
                 </div>
             </div>
         </div>

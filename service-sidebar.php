@@ -16,14 +16,14 @@
                                         <div class="widget-box v3 brd-rd10 bg-color6 services_widget overflow-hidden w-100">
                                             <h4 class="position-relative tit-shp thm-shp widget-title3">Related Services</h4>
                                             <ul class="mb-0 list-unstyled w-100">
-                                                <li><a href="brain-surgery-in-India1.php" title="">Brain Surgery</a></li>
-                                                <li><a href="brain-tumor-surgery-in-india1.php" title="">Brain Tumor</a></li>
-                                                <li><a href="brain-aneurysm-treatment-in-India1.php" title="">Brain Aneurysm</a></li>
-                                                <li><a href="blood-clot-brain-treatment-in-India-1.php" title="">Blood Clot</a></li>
+                                                <li><a href="brain-tumor-surgery-in-India" title="">Brain Surgery</a></li>
+                                                <li><a href="brain-tumor-surgery-in-India" title="">Brain Tumor</a></li>
+                                                <li><a href="brain-aneurysm-treatment-in-India" title="">Brain Aneurysm</a></li>
+                                                <li><a href="blood-clot-brain-treatment-in-India" title="">Blood Clot</a></li>
                                                 <li><a href="cervical-spine-surgery-in-India.php" title="">Cervical Spine</a></li>
                                                 <li><a href="cervical-spine-surgery-in-India.php" title="">Cervical spine surgery</a></li>
-                                                <li><a href="scoliosis-treatment-in-India1.php" title="">Scoliosis</a></li>
-                                                <li><a href="best-headache-treatment-in-India1.php" title="">Headache Treatment</a></li>
+                                                <li><a href="scoliosis-treatment-in-India" title="">Scoliosis</a></li>
+                                                <li><a href="headache-treatment-in-India" title="">Headache Treatment</a></li>
                                                 
                                             </ul>
                                         </div>

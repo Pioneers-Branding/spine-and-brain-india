@@ -10,10 +10,10 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Learn how to prevent a brain aneurysm rupture: control blood pressure, quit smoking, know the key risk factors, warning signs and when screening is advised." />
+        <meta name="description" content="You cannot prevent every brain aneurysm, but blood pressure control and stopping smoking lower the risk. Know the warning signs and who needs a scan." />
         <meta name="keywords" content="brain aneurysm prevention, cerebral aneurysm risk factors, how to prevent brain aneurysm, brain aneurysm symptoms, thunderclap headache, high blood pressure aneurysm, ruptured aneurysm warning signs, brain aneurysm screening, subarachnoid hemorrhage, aneurysm lifestyle changes, quit smoking brain aneurysm, neurosurgeon India, Dr. Arun Saroha" />
 
-        <title>How to Prevent Brain Aneurysm: Risk Factors | Dr. Arun Saroha</title>
+        <title>How to Prevent a Brain Aneurysm: Risks You Can Change</title>
         <link rel="canonical" href="https://spineandbrainindia.com/blog/how-to-prevent-a-brain-aneurysm-risk-factors-and-lifestyle-changes/" />
 
 <!-- Unified SEO Schema and Tags -->
@@ -25,8 +25,8 @@
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/how-to-prevent-a-brain-aneurysm-risk-factors-and-lifestyle-changes/" />
-<meta property="og:title" content="How to Prevent Brain Aneurysm: Risk Factors | Dr. Arun Saroha" />
-<meta property="og:description" content="Learn how to prevent a brain aneurysm rupture: control blood pressure, quit smoking, know the key risk factors, warning signs and when screening is advised." />
+<meta property="og:title" content="How to Prevent a Brain Aneurysm: Risks You Can Change" />
+<meta property="og:description" content="You cannot prevent every brain aneurysm, but blood pressure control and stopping smoking lower the risk. Know the warning signs and who needs a scan." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20Aneurysm.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />

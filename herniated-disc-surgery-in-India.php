@@ -78,7 +78,7 @@
                                 <h1 class="mb-0">herniated-disc-surgery-in-India</h1>
                                 <ol class="breadcrumb mb-0 justify-content-center">
                                     <li class="breadcrumb-item"><a href="index.php" title="">Home</a></li>
-                                    <li class="breadcrumb-item"><a href="back-pain-treatment.php" title="">herniated-disc-surgery-in-India</a></li>
+                                    <li class="breadcrumb-item"><a href="back-pain-treatment-in-India" title="">herniated-disc-surgery-in-India</a></li>
                                     <!--<li class="breadcrumb-item active">Child Psychotherapy</li>-->
                                 </ol>
                             </div>

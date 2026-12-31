@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-        <title>International Patients: Seek Expert Neurosurgery Care by Dr. Arun Saroha</title>
+        <title>International Patients | Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/international" />
         
         <meta name="description" content="International patients seeking world-class neurosurgery in India? Dr. Arun Saroha offers expert brain and spine surgery at Max Hospital." />
@@ -380,7 +380,7 @@
                         <div class="fact-box v2 d-flex flex-wrap w-100 animation-div">
                             <i>
                                 
-                            <img class="animation-div-img" src="assets/img/Scheduling Appointments_11zon.webp" alt=""/>
+                            <img class="animation-div-img" src="assets/img/Scheduling Appointments_11zon.webp" alt="Scheduling appointments"/>
                             </i>
                         </div>
                     </div>
@@ -393,7 +393,7 @@
                     <div class="img-handler-bot">
                         <div class="fact-box v2 d-flex flex-wrap w-100 animation-div">
                             <i>
-                                <img class="animation-div-img" src="assets/img/Visa & Travel Arrangement (1)_11zon.webp" alt=""/>
+                                <img class="animation-div-img" src="assets/img/Visa & Travel Arrangement (1)_11zon.webp" alt="Visa &amp; travel arrangement (1)"/>
                             </i>
                         </div>
                     </div>
@@ -406,7 +406,7 @@
                     <div class="img-handler-top">
                         <div class="fact-box v2 d-flex flex-wrap w-100 animation-div">
                             <i>
-                                <img class="animation-div-img" src="assets/img/Single Point of Contact_11zon.webp" alt=""/>
+                                <img class="animation-div-img" src="assets/img/Single Point of Contact_11zon.webp" alt="Single point of contact"/>
                             </i>
                         </div>
                     </div>
@@ -419,7 +419,7 @@
                     <div class="img-handler-bot">
                         <div class="fact-box v2 d-flex flex-wrap w-100 animation-div">
                             <i>
-                                <img class="animation-div-img" src="assets/img/Interpreter Facility_11zon.webp" alt=""/>
+                                <img class="animation-div-img" src="assets/img/Interpreter Facility_11zon.webp" alt="Interpreter facility"/>
                             </i>
                         </div>
                     </div>
@@ -432,7 +432,7 @@
                     <div class="img-handler-top">
                         <div class="fact-box v2 d-flex flex-wrap w-100 animation-div">
                             <i>
-                                <img class="animation-div-img" src="assets/img/Stay & Food Arrangement_11zon.webp" alt=""/>
+                                <img class="animation-div-img" src="assets/img/Stay & Food Arrangement_11zon.webp" alt="Stay &amp; food arrangement"/>
                             </i>
                         </div>
                     </div>
@@ -445,7 +445,7 @@
                     <div class="img-handler-bot">
                          <div class="fact-box v2 d-flex flex-wrap w-100 animation-div">
                             <i>
-                                <img class="animation-div-img" src="assets/img/Assured follow up_11zon.webp" alt=""/>
+                                <img class="animation-div-img" src="assets/img/Assured follow up_11zon.webp" alt="Assured follow up"/>
                             </i>
                         </div>
                     </div>

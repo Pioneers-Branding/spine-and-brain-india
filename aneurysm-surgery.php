@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Expert aneurysm surgery by Dr. Arun Saroha. Advanced brain aneurysm clipping and coiling with high success rate. 26+ years experience. Get expert care. Consult today!" />
+        <meta name="description" content="Expert aneurysm surgery by Dr. Arun Saroha. Advanced brain aneurysm clipping and coiling. 26+ years experience. Get expert care. Consult today!" />
         <meta name="keywords" content="" />
 
         <title>Aneurysm Surgery | Dr. Arun Saroha</title>
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/aneurysm-surgery" />
 <meta property="og:title" content="Aneurysm Surgery | Dr. Arun Saroha" />
-<meta property="og:description" content="Expert aneurysm surgery by Dr. Arun Saroha. Advanced brain aneurysm clipping and coiling with high success rate. 26+ years experience. Get expert care. Consult today!" />
+<meta property="og:description" content="Expert aneurysm surgery by Dr. Arun Saroha. Advanced brain aneurysm clipping and coiling. 26+ years experience. Get expert care. Consult today!" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -116,7 +116,7 @@
                                             <p class="mb-0"><strong style="color:#222222; font-size:800;">Expertise: </strong> Dr. Saroha is a neurosurgeon with extensive experience in treating aneurysms. He has performed many successful aneurysm surgeries and has a deep understanding of the latest surgical techniques and technologies.</p>
                                             <p class="mb-0"><strong style="color:#222222; font-size:800;">Personalized care: </strong> Dr. Saroha takes a personalized approach to treatment and will work with you to develop a plan that is tailored to your specific needs. He will take the time to answer all of your questions and concerns, and will make sure you are fully informed about all of your options.</p>
                                             <p class="mb-0"><strong style="color:#222222; font-size:800;">Compassion: </strong> Dr. Saroha is known for his compassionate and caring bedside manner. He understands that undergoing surgery can be a stressful and anxious experience, and will do everything he can to make you feel comfortable and at ease.</p>
-                                            <p class="mb-0"><strong style="color:#222222; font-size:800;">Success rates: </strong> Dr. Saroha has a high success rate for aneurysm surgery. He uses the latest surgical techniques and technologies to maximize the chances of a successful outcome. </p>
+                                            <p class="mb-0"><strong style="color:#222222; font-size:800;">Results: </strong> It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans. </p>
                                             <p class="mb-0">Overall, choosing Dr. Arun Saroha for aneurysm surgery means choosing a highly skilled and experienced neurosurgeon who will provide personalized care and support throughout your treatment. To learn more about Dr. Saroha and to schedule a consultation, please visit his website.</p>
                                         </div>
 
@@ -229,100 +229,6 @@
                 </div>
             </section>
 
-            <!--Testimonials-->
-            <section>
-                <div class="w-100 scndry-layer opc98 position-relative">
-                    <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1_11zon.webp);"></div>
-                    <div class="testi-storie-wrap w-100">
-                        <div class="row mrg">
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                                    <div class="testi-nav-caro">
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Nav Image 1"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Nav Image 2"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Nav Image 3"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Nav Image 4"></div>
-                                    </div>
-                                    <div class="testi-inner d-inline-block w-100">
-                                        <div class="testi-list-caro">
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Image 1">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Maria Rose</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I was terrified when I found out I had an aneurysm, but Dr. Saroha put me at ease right away. He took the time to explain everything to me and answered all of my questions. His expertise and compassionate bedside manner made all the difference. I am so grateful to him for his excellent care.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Image 2">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">John Doe</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I can't say enough good things about Dr. Saroha. He performed my aneurysm surgery and the outcome was better than I could have hoped for. He is truly a skilled and dedicated neurosurgeon. I would recommend him to anyone in need of aneurysm surgery.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Jennifer Aniston</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I was hesitant to have surgery for my aneurysm, but Dr. Saroha convinced me that it was the best option. He was right! The surgery went smoothly and my recovery has been faster than I expected. I am so glad I chose Dr. Saroha for my care.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Image 4">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Rebecca Rose</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha and his team were amazing throughout my entire experience. From the moment I met him, I knew I was in good hands. He is a true professional and I am so grateful for his expertise and care. Thank you, Dr. Saroha!</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                                    <div class="storie-inner d-inline-block w-100">
-                                        <i class="flaticon-neurology d-inline-block"></i>
-                                        <h2 class="mb-0">What our patient say</h2>
-                                        <p class="mb-0">Praising pain was born give you a complete.</p>
-                                        <!--<a class="simple-link scndry-clr d-inline-block" href="stories.html" title="">MORE STORIES</a>-->
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div><!-- Testimonials & Stories Wrap -->
-                </div>
-            </section>
             <?php include 'single-line-form.php';?>
 
 

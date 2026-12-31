@@ -549,7 +549,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>

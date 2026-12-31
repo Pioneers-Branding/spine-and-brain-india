@@ -250,7 +250,7 @@
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Meningioma Surgery in India | Dr. Arun Saroha" />
-<meta name="twitter:description" content="Expert meningioma removal by Dr. Arun Saroha. 90-95% success rate. Benign brain tumor surgery at Max Hospital. Affordable cost from &#8377;2.4L." />
+<meta name="twitter:description" content="Expert meningioma removal by Dr. Arun Saroha. Benign brain tumor surgery at Max Hospital. Affordable cost from &#8377;2.4L." />
 
 <script type="application/ld+json">
 {
@@ -332,7 +332,7 @@
           "name": "What is the success rate of meningioma surgery?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Meningioma surgery has excellent success rates. Grade I meningiomas have a 90-95% surgical success rate with complete removal, and a 5-year survival rate exceeding 90%. Grade II atypical meningiomas have 80-85% success rates, while Grade III anaplastic meningiomas have 60-70% success rates. Dr. Arun Saroha maintains above-average outcomes across all meningioma grades."
+            "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
           }
         },
         {
@@ -642,7 +642,7 @@
 
                                         <!-- WHY CHOOSE DR. SAROHA -->
                                         <h2 class="mb-0" style="margin-top:30px;">Why Choose Dr. Arun Saroha for Meningioma Surgery?</h2>
-                                        <p class="mb-0">When it comes to meningioma surgery, choosing the right surgeon is one of the most important decisions you will make. Dr. Arun Saroha is one of India's most experienced neurosurgeons for meningioma removal, with a proven track record of excellent outcomes across all meningioma types and grades:</p>
+                                        <p class="mb-0">When it comes to meningioma surgery, choosing the right surgeon is one of the most important decisions you will make. Dr. Arun Saroha is an experienced neurosurgeon for meningioma removal, with a proven track record of excellent outcomes across all meningioma types and grades:</p>
                                         <ul class="mb-0">
                                             <li><strong>26+ Years of Neurosurgical Experience:</strong> Dr. Saroha has performed hundreds of meningioma surgeries, including complex skull base meningiomas, parasagittal meningiomas involving the sagittal sinus, and recurrent meningiomas. His extensive experience translates into superior surgical judgment and outcomes.</li>
                                             <li><strong>Advanced Surgical Technology:</strong> All meningioma surgeries are performed at <strong>Max Super Speciality Hospital, Gurgaon</strong>, equipped with the latest neuronavigation systems, high-powered surgical microscopes, intraoperative neurophysiological monitoring, and intraoperative MRI capabilities. This technology enables maximum safe tumor removal with minimal risk.</li>
@@ -655,7 +655,7 @@
                                         <p class="mb-0" style="margin-top:15px;"><strong>Related pages you may find helpful:</strong></p>
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive guide to all brain tumor types and treatments</li>
-                                            <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; overview of neurosurgical procedures by Dr. Arun Saroha</li>
+                                            <li><a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; overview of neurosurgical procedures by Dr. Arun Saroha</li>
                                             <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients trust Dr. Arun Saroha</li>
                                         </ul>
 
@@ -699,9 +699,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Meningioma surgery success rates</span> are among the highest for any brain tumor. Grade I benign meningiomas have a 90-95% surgical success rate with complete removal, and a 5-year survival rate exceeding 90%. Grade II atypical meningiomas achieve 80-85% success rates with combined surgery and radiation. Grade III anaplastic meningiomas have a 60-70% success rate. Success is strongly influenced by the extent of resection &mdash; Simpson Grade I removal (complete tumor plus involved dura and bone) yields the lowest recurrence rates. Dr. Arun Saroha's outcomes consistently meet or exceed international benchmarks, thanks to his expertise in microsurgery, neuronavigation, and intraoperative monitoring.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
 
@@ -843,82 +841,6 @@
 </section>
 
     <!-- TESTIMONIALS SECTION -->
-    <section>
-        <div class="w-100 scndry-layer opc98 position-relative">
-            <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1.jpg);"></div>
-            <div class="testi-storie-wrap w-100">
-                <div class="row mrg">
-                    <div class="col-md-12 col-sm-12 col-lg-6">
-                        <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                            <div class="testi-nav-caro">
-                                <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Meningioma Surgery Patient Testimonial"></div>
-                                <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Meningioma Removal Patient Review"></div>
-                                <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Skull Base Meningioma Patient Testimonial"></div>
-                            </div>
-                            <div class="testi-inner d-inline-block w-100">
-                                <div class="testi-list-caro">
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Anita Verma - Meningioma Surgery Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Anita Verma</h4>
-                                                    <span class="d-block thm-clr">Convexity Meningioma - Complete Removal</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">I was diagnosed with a large convexity meningioma causing severe headaches and vision problems. Dr. Arun Saroha performed the surgery at Max Hospital and completely removed the tumor. Within 2 months, my headaches were gone and my vision improved significantly. The entire team was supportive and professional. I am deeply grateful for the excellent meningioma surgery care I received.</p>
-                                        </div>
-                                    </div>
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Fatima Al-Zahrani - Skull Base Meningioma Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Fatima Al-Zahrani</h4>
-                                                    <span class="d-block thm-clr">Skull Base Meningioma - Microsurgery</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">I traveled from Saudi Arabia for a complex skull base meningioma surgery with Dr. Saroha. The international patient team at Max Hospital was exceptional &mdash; they arranged everything from visa to accommodation. Dr. Saroha successfully removed my tumor using advanced neuronavigation technology. The quality of care was world-class at a fraction of the cost in my home country. I recommend Dr. Saroha to anyone seeking meningioma surgery in India.</p>
-                                        </div>
-                                    </div>
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Ramesh Gupta - Parasagittal Meningioma Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Ramesh Gupta</h4>
-                                                    <span class="d-block thm-clr">Parasagittal Meningioma - Successful Surgery</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">My parasagittal meningioma was causing progressive leg weakness and seizures. Other doctors said it was too risky to operate because of its location near the sagittal sinus. Dr. Saroha carefully evaluated my case and performed a successful surgery with complete tumor removal. My leg strength has fully recovered and I have been seizure-free since surgery. Dr. Saroha is truly one of the best meningioma surgeons in India.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-12 col-sm-12 col-lg-6">
-                        <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                            <div class="storie-inner d-inline-block w-100">
-                                <i class="flaticon-neurology d-inline-block"></i>
-                                <h2 class="mb-0">What Our Meningioma Surgery Patients Say</h2>
-                                <p class="mb-0">Real stories of recovery from patients treated by Dr. Arun Saroha</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
             <!--Call To Action-->
             <section>

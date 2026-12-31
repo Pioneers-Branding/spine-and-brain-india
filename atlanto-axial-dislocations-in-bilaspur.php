@@ -621,8 +621,6 @@
                                 <ul class="mb-0 list-unstyled">
                                     <li>Minimally Invasive: The surgery involves only small incisions, leading to
                                         minimal scarring.</li>
-                                    <li>High Success Rate: Success rates for Atlantoaxial dislocation treatment in
-                                        Bilaspur surpass those seen in many other countries.</li>
                                     <li>Quick Recovery: Patients typically experience a faster recovery period.</li>
                                     <li>Reduced Blood Loss: The procedure is characterized by minimal blood loss.</li>
                                     <li>Cost-Effectiveness: The cost of Atlantoaxial dislocation treatment in Bilaspur
@@ -694,15 +692,15 @@
                                             <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                                                 <div class="card-body p-3 p-md-4 ">
                                                     <div>
-                                                        <img src="assets/images/resources2/drarundef_11zon.webp" alt=""
-                                                            class=" service-img" style="    margin-top: -100px;">
+                                                        <img src="assets/images/resources2/drarundef_11zon.webp"
+                                                            class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                                                     </div>
                                                 </div>
                                             </div>
                                             <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
 
                                                 <p>When considering Atlantoaxial dislocation Treatment in Bilaspur, Dr.
-                                                    Arun Saroha is one of the most trusted and renowned spine surgeons.
+                                                    Arun Saroha is a neurosurgeon and spine surgeon.
                                                     With over two decades of experience in treating complex spinal
                                                     conditions, Dr. Saroha has successfully performed numerous scoliosis
                                                     surgeries, helping patients regain their quality of life. He is
@@ -817,8 +815,7 @@
                                         <div class="faq-answer">
                                             <div class="faq-answer-content">
                                                 Yes, pediatric cases are treated with care. Dr. Arun Saroha has
-                                                experience handling congenital AAD in children, offering age-appropriate
-                                                surgical plans with a high success rate and reduced complications.
+                                                experience handling congenital AAD in children, and plans surgery to suit the child's age.
                                             </div>
                                         </div>
                                     </div>

@@ -50,7 +50,7 @@
       "name": "Is MVD surgery safe and effective in Agra?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Dr. Arun Saroha performs MVD using advanced techniques with excellent success rates in top Indian hospitals."
+        "text": "Yes. Dr. Arun Saroha performs MVD using microsurgical techniques. Like all surgery it has risks, which he will explain."
       }
     },
     {
@@ -401,7 +401,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -409,7 +409,7 @@
                     
                     <p>Dr. Arun Saroha is a highly regarded neurosurgeon with over two decades of experience specializing in Microvascular Decompression Surgery, including spine tumor surgery in Agra. He is renowned for his expertise in treating both benign and malignant spinal tumors using advanced techniques like endoscopic and minimally invasive spine surgeries, which ensure quicker recovery, reduced pain, and minimal scarring. Dr. Saroha leads a multidisciplinary team that works together to provide comprehensive care tailored to each patient’s needs.
                     </p>
-                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to ensure precision during surgery, making him one of the most trusted specialists in the field. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
+                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to help plan and guide the operation. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -502,7 +502,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                     Dr. Arun Saroha is a highly skilled neurosurgeon with expertise in cranial nerve decompression. His success rate, precision, and patient-first care make him a top choice for MVD in Agra.
+                     Dr. Arun Saroha is a highly skilled neurosurgeon with expertise in cranial nerve decompression. He will explain your options, the likely results and the risks.
                 </div>
             </div>
         </div>

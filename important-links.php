@@ -106,7 +106,7 @@
                                     <div class="course-box position-relative w-100">
                                         <div class="course-info bg-color6 position-relative w-100">
                                       
-                                            <h1 class="mb-0"  style="color:#666666;  font-size: 49px;"><a href="course-detail.html" title="" data-abc="true">India</a></h1>
+                                            <h2 class="mb-0"  style="color:#666666;  font-size: 49px;"><a href="course-detail.html" title="" data-abc="true">India</a></h2>
                                             <div class="post-detail w-100">
                                                  
                                                  <ul class=" list-unstyled list-tp">
@@ -117,11 +117,11 @@
                                                     <li><a href="disc-replacement-surgery.php">Disc replacement surgery</a></li>
                                                     <li><a href="scoliosis-treatment-in-India.php">Scoliosis treatment</a></li>
                                                     <li><a href="spinal-stenosis-surgery-in-India.php">Spinal-stenosis-surgery</a></li>
-                                                    <li><a href="blood-clot-brain-treatment-in-India-1.php" title="">Blood Clot Brain Treatment</a></li>
-                                                     <li><a href="brain-aneurysm-treatment-in-India1.php" title="">Brain Aneurysm Treatment</a></li>
-                                                     <li><a href="brain-surgery-in-India1.php" title="">Brain Tumor Surgery</a></li>
+                                                    <li><a href="blood-clot-brain-treatment-in-India" title="">Blood Clot Brain Treatment</a></li>
+                                                     <li><a href="brain-aneurysm-treatment-in-India" title="">Brain Aneurysm Treatment</a></li>
+                                                     <li><a href="brain-tumor-surgery-in-India" title="">Brain Tumor Surgery</a></li>
                                                    
-                                                 <li><a href="best-headache-treatment-in-India1.php" title="">Best Headache Treatment</a></li>
+                                                 <li><a href="headache-treatment-in-India" title="">Best Headache Treatment</a></li>
 
 
                                                 </ul>

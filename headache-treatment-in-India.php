@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Best Headache Treatment in India | Dr. Arun Saroha | 26+ Years Experience</title>
+<title>Best Headache Treatment in India | Dr. Arun Saroha</title>
 
 <meta name="description" content="Get expert headache treatment in India from Dr. Arun Saroha. Migraine, tension, cluster headaches treated with advanced techniques at Spine and Brain India." />
 
@@ -405,7 +405,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/headache-treatment-in-India" />
-<meta property="og:title" content="Best Headache Treatment in India | Dr. Arun Saroha | 26+ Years Experience" />
+<meta property="og:title" content="Best Headache Treatment in India | Dr. Arun Saroha" />
 <meta property="og:description" content="Get expert headache treatment in India from Dr. Arun Saroha. Migraine, tension, cluster headaches treated with advanced techniques at Spine and Brain India." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -617,7 +617,7 @@
       "name": "What is the success rate of migraine treatment in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Migraine treatment in India shows excellent success rates. Preventive medications reduce migraine frequency by 50% or more in 40-60% of patients. Botox injections show 70-80% improvement in chronic migraine patients. CGRP inhibitors demonstrate 50-75% reduction in monthly migraine days. Neuromodulation therapy has a 60-70% response rate. Dr. Arun Saroha's personalized treatment approach at Spine and Brain India achieves high patient satisfaction with significant improvement in quality of life."
+        "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
       }
     },
     {
@@ -992,8 +992,8 @@
                                         </div>
 
                                         <!-- Section 8: Success Stories & Statistics -->
-                                        <h2 class="mt-5 mb-3">Patient Success Stories & Treatment Statistics</h2>
-                                        <p>At Spine and Brain India, we measure our success by the real improvements our patients experience. Here are our treatment outcomes:</p>
+                                        <h2 class="mt-5 mb-3">Headache Treatment at Spine and Brain India</h2>
+                                        <p>A short look at our experience with headache treatment:</p>
 
                                         <div class="success-stat-grid">
                                             <div class="success-stat-card">
@@ -1003,10 +1003,6 @@
                                             <div class="success-stat-card">
                                                 <span class="stat-number">1,000+</span>
                                                 <span class="stat-label">Patients Treated</span>
-                                            </div>
-                                            <div class="success-stat-card">
-                                                <span class="stat-number">85%</span>
-                                                <span class="stat-label">Significant Improvement</span>
                                             </div>
                                             <div class="success-stat-card">
                                                 <span class="stat-number">4.9/5</span>
@@ -1186,9 +1182,7 @@
                                                     <div class="plus-icon"></div>
                                                 </div>
                                                 <div class="faq-answer">
-                                                    <div class="faq-answer-content">
-                                                        <span class="keyword-highlight">Migraine treatment in India</span> shows excellent success rates: preventive medications reduce migraine frequency by 50% or more in 40-60% of patients. Botox injections show 70-80% improvement in chronic migraine patients. CGRP inhibitors demonstrate 50-75% reduction in monthly migraine days. Neuromodulation therapy has a 60-70% response rate. At Spine and Brain India, Dr. Arun Saroha's personalized treatment approach achieves high patient satisfaction with significant improvement in quality of life for the majority of patients.
-                                                    </div>
+                                                    <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
                                                 </div>
                                             </div>
 

@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Best Migraine Treatment in India | Dr. Arun Saroha | Expert Neurologist</title>
+<title>Best Migraine Treatment in India | Dr. Arun Saroha</title>
 
 <meta name="description" content="Migraine treatment in India by Dr. Arun Saroha. Advanced diagnosis and treatment for chronic migraines and headaches. 26+ years experience. Get relief." />
 
@@ -405,7 +405,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/migraine-treatment-in-India" />
-<meta property="og:title" content="Best Migraine Treatment in India | Dr. Arun Saroha | Expert Neurologist" />
+<meta property="og:title" content="Best Migraine Treatment in India | Dr. Arun Saroha" />
 <meta property="og:description" content="Migraine treatment in India by Dr. Arun Saroha. Advanced diagnosis and treatment for chronic migraines and headaches. 26+ years experience. Get relief." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -1020,10 +1020,6 @@
                                             <div class="success-stat-card">
                                                 <span class="stat-number">1000+</span>
                                                 <span class="stat-label">Migraine Patients Treated</span>
-                                            </div>
-                                            <div class="success-stat-card">
-                                                <span class="stat-number">85%</span>
-                                                <span class="stat-label">Improvement Rate</span>
                                             </div>
                                             <div class="success-stat-card">
                                                 <span class="stat-number">4.9/5</span>

@@ -7,7 +7,7 @@
         
 <title>Brain Aneurysm Treatment in India | Dr. Arun Saroha</title>
         
-<meta name="description" content="Need expert brain aneurysm treatment in India? Dr. Arun Saroha offers advanced aneurysm clipping and coiling with high success rate. 26+ years experience." />
+<meta name="description" content="Need expert brain aneurysm treatment in India? Dr. Arun Saroha offers advanced aneurysm clipping and coiling. 26+ years experience." />
         
         <meta name="keywords" content="Brain Aneurysm Treatment in India, Brain Aneurysm Specialist" />
         <link rel="canonical" href="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India" />
@@ -19,7 +19,6 @@
         
         
         
-        <link rel="canonical" href="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India" />
         
         
         
@@ -229,7 +228,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India" />
 <meta property="og:title" content="Brain Aneurysm Treatment in India | Dr. Arun Saroha" />
-<meta property="og:description" content="Need expert brain aneurysm treatment in India? Dr. Arun Saroha offers advanced aneurysm clipping and coiling with high success rate. 26+ years experience." />
+<meta property="og:description" content="Need expert brain aneurysm treatment in India? Dr. Arun Saroha offers advanced aneurysm clipping and coiling. 26+ years experience." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -373,7 +372,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -24px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -24px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -425,9 +424,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Cervical Spine Surgery in India</span> shows 85-95% success rates. ACDF achieves 90-95% success for arm pain relief and 85-90% for neck pain. <span class="keyword-highlight">Cervical discectomy in india</span> procedures demonstrate excellent outcomes through advanced techniques, experienced <span class="keyword-highlight">cervical surgeons</span>, and international-standard facilities with minimally invasive approaches.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
         

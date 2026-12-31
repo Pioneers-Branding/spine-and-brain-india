@@ -1,4 +1,5 @@
-<?php
+<?php if (PHP_SAPI !== 'cli') { http_response_code(404); exit('Not found'); } // builder: run from the command line only
+
 
 $content = file_get_contents('nerve-graft-surgery-in-delhi.php');
 

@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Sinus Headache Treatment in India | Dr. Arun Saroha | Expert Relief</title>
+<title>Sinus Headache Treatment in India | Dr. Arun Saroha</title>
 
 <meta name="description" content="Expert sinus headache treatment in India by Dr. Arun Saroha. Advanced diagnosis and relief for chronic headaches. 26+ years experience. Book consultation today!" />
 
@@ -405,7 +405,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/sinus-headache-treatment-in-India" />
-<meta property="og:title" content="Sinus Headache Treatment in India | Dr. Arun Saroha | Expert Relief" />
+<meta property="og:title" content="Sinus Headache Treatment in India | Dr. Arun Saroha" />
 <meta property="og:description" content="Expert sinus headache treatment in India by Dr. Arun Saroha. Accurate diagnosis, advanced treatment for sinus headaches and facial pain. Book consultation now." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 

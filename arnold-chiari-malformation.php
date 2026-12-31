@@ -7,7 +7,7 @@
         <meta name="description" content="Expert Arnold Chiari malformation treatment by Dr. Arun Saroha. Advanced decompression surgery for brain herniation. 26+ years experience." />
         <meta name="keywords" content="" />
 
-        <title>Arnold Chiari Malformation</title>
+        <title>Arnold Chiari Malformation | Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/arnold-chiari-malformation" />
 
 
@@ -19,7 +19,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/arnold-chiari-malformation" />
-<meta property="og:title" content="Arnold Chiari Malformation" />
+<meta property="og:title" content="Arnold Chiari Malformation | Dr. Arun Saroha" />
 <meta property="og:description" content="Expert Arnold Chiari malformation treatment by Dr. Arun Saroha. Advanced decompression surgery for brain herniation. 26+ years experience." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -199,85 +199,6 @@
                 </div>
             </section>
 
-            <section>
-                <div class="w-100 scndry-layer opc98 position-relative">
-                    <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1_11zon.webp);"></div>
-                    <div class="testi-storie-wrap w-100">
-                        <div class="row mrg">
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                                    <div class="testi-nav-caro">
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Nav Image 1"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Nav Image 2"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Nav Image 3"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Nav Image 4"></div>
-                                    </div>
-                                    <div class="testi-inner d-inline-block w-100">
-                                        <div class="testi-list-caro">
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Image 1">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Maria Rose</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I am writing to express my deepest gratitude to Dr. Arun Saroha for successfully treating my Arnold-Chiari malformation (ACM). Before meeting Dr. Saroha, I was suffering from debilitating headaches and weakness in my legs. I was unable to work or enjoy my hobbies and was unsure if I would ever be able to lead a normal life again.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Image 2">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">John Doe</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">However, thanks to Dr. Saroha's expertise and skill as a neurosurgeon, he was able to successfully perform surgery to reposition the displaced brain tissue and alleviate my symptoms. I am now able to return to work and enjoy my life again, and I am so thankful to Dr. Saroha for giving me back my quality of life.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Jennifer Aniston</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I highly recommend Dr. Saroha to anyone in need of a neurosurgeon. He is not only incredibly knowledgeable and skilled, but he is also kind and compassionate. He truly cares about his patients and goes above and beyond to ensure their well-being. Thank you again, Dr. Saroha!</p>
-                                                </div>
-                                            </div>
-
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                                    <div class="storie-inner d-inline-block w-100">
-                                        <i class="flaticon-neurology d-inline-block"></i>
-                                        <h2 class="mb-0">What our patient say</h2>
-                                        <p class="mb-0">Praising pain was born give you a complete.</p>
-                                        <!--<a class="simple-link scndry-clr d-inline-block" href="stories.html" title="">MORE STORIES</a>-->
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div><!-- Testimonials & Stories Wrap -->
-                </div>
-            </section>
             <?php include 'single-line-form.php';?>
 
 

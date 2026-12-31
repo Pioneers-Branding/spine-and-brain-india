@@ -80,7 +80,7 @@
       "name": "Why choose Dr. Arun Saroha for artificial disc replacement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is a veteran neurosurgeon with decades of spine surgery experience. His precision, success rate, and compassionate care make him a top choice."
+        "text": "Dr. Arun Saroha is a veteran neurosurgeon with decades of spine surgery experience. He will explain your options, the likely results and the risks."
       }
     }
   ]
@@ -396,7 +396,7 @@
                                         
                                         
                                         <!--<h2 class="mb-0 mt-5">Why Choose Dr. Arun Saroha for Disc Replacement Surgery in Agra?</h2><br><br>-->
-                                        <!--<p>When it comes to Disc Replacement Surgery in Agra, Dr. Arun Saroha stands out as one of the most trusted and experienced spine surgeons. With over two decades of expertise in spine and brain surgeries, Dr. Saroha has performed numerous successful disc replacement procedures, helping patients regain their mobility and live pain-free lives. As the Director of Spine and Brain Agra, Dr. Saroha is renowned for his minimally invasive surgical techniques, ensuring quicker recovery times and fewer complications for his patients.</p>-->
+                                        <!--<p>When it comes to Disc Replacement Surgery in Agra, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With over two decades of expertise in spine and brain surgeries, Dr. Saroha has performed numerous successful disc replacement procedures, helping patients regain their mobility and live pain-free lives. As the Director of Spine and Brain Agra, Dr. Saroha is renowned for his minimally invasive surgical techniques, ensuring quicker recovery times and fewer complications for his patients.</p>-->
                                         <!--<p>Dr. Saroha uses the latest advancements in spinal surgery and state-of-the-art equipment to provide personalized care for each patient. His approach includes a thorough diagnosis, treatment plan, and follow-up to ensure long-lasting results. His proficiency in disc replacement surgery, combined with a patient-centric focus, makes him a top choice for patients seeking the best care for their spine health.</p>-->
                                         
                         <div class="service-header mt-4">
@@ -408,7 +408,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top:-20px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top:-20px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -485,7 +485,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    Yes, it is safe and performed at world-class hospitals. Dr. Arun Saroha uses FDA-approved implants and minimally invasive techniques, ensuring high safety standards and excellent success rates.
+                    Yes, it is safe and performed at world-class hospitals. Dr. Arun Saroha uses FDA-approved implants and minimally invasive techniques.
 
                 </div>
             </div>

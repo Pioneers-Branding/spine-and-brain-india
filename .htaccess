@@ -4,7 +4,7 @@ RewriteCond %{HTTPS} !on
 RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
 # BP 14 Dec 2026: template demos, a site copy and one-off scripts are not pages
 RewriteRule ^(code|copy|analytics)(/|$) - [R=404,L]
-RewriteRule ^(add_[a-z_]+|old\ sitemap)\.(php|xml)$ - [R=404,L]
+RewriteRule ^((add|generate)_[a-z_]+|old\ sitemap)\.(php|xml)$ - [R=404,L]
 
 ﻿Options -MultiViews
 RewriteEngine On

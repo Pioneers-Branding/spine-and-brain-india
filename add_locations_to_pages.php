@@ -1,4 +1,5 @@
-<?php
+<?php if (PHP_SAPI !== 'cli') { http_response_code(404); exit('Not found'); } // builder: run from the command line only
+
 $locations_html = file_get_contents('locations_section.html');
 
 // Add new line characters if necessary

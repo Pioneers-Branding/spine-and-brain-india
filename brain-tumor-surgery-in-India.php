@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Brain Tumor Surgery in India | Expert Neurosurgeon Dr. Arun Saroha</title>
+<title>Brain Tumor Surgery in India | Dr. Arun Saroha</title>
 
 <meta name="description" content="Brain tumor surgery for patients from India: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
@@ -239,14 +239,14 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-India" />
-<meta property="og:title" content="Brain Tumor Surgery in India | Expert Neurosurgeon Dr. Arun Saroha" />
+<meta property="og:title" content="Brain Tumor Surgery in India | Dr. Arun Saroha" />
 <meta property="og:description" content="Brain tumor surgery for patients from India: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Brain Tumor Surgery in India | Dr. Arun Saroha" />
-<meta name="twitter:description" content="Expert brain tumor surgery by Dr. Arun Saroha. 1000+ surgeries. 85-95% success rate. Affordable treatment at Max Hospital, Delhi NCR." />
+<meta name="twitter:description" content="Expert brain tumor surgery by Dr. Arun Saroha. 1000+ surgeries. Affordable treatment at Max Hospital, Delhi NCR." />
 
 <script type="application/ld+json">
 {
@@ -352,7 +352,7 @@
           "name": "What is the success rate of brain tumor surgery in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Brain tumor surgery success rates in India range from 85-95% depending on tumor type, size, and location. Meningioma removal has 90-95% success rate, pituitary adenoma surgery exceeds 90%, and acoustic neuroma surgery achieves 95%+ success. Dr. Arun Saroha maintains above-average outcomes across all tumor types."
+            "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
           }
         },
         {
@@ -491,7 +491,7 @@
                                         <h2 class="mb-0" style="margin-top:30px;">Brain Tumor Treatment Options in India</h2>
                                         <p class="mb-0">The treatment approach for a brain tumor depends on its type, size, location, grade, and the patient's overall health. Dr. Arun Saroha recommends an individualized, multimodal treatment plan for each patient. Here are the primary treatment options available:</p>
                                         <ul class="mb-0">
-                                            <li><strong>Surgery (Tumor Resection):</strong> <a href="brain-surgery-in-India" title="Brain Surgery in India">Brain surgery</a> is the primary treatment for most accessible brain tumors. The goal is maximum safe resection &mdash; removing as much tumor as possible while preserving healthy brain tissue and neurological function. Surgery alone can be curative for many benign tumors like meningiomas (90-95% success) and acoustic neuromas. For malignant tumors, surgery is typically followed by adjuvant therapy. Recovery from surgical resection takes 4-8 weeks for initial healing.</li>
+                                            <li><strong>Surgery (Tumor Resection):</strong> <a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain surgery</a> is the primary treatment for most accessible brain tumors. The goal is maximum safe resection &mdash; removing as much tumor as possible while preserving healthy brain tissue and neurological function. Surgery alone can be curative for many benign tumors like meningiomas (90-95% success) and acoustic neuromas. For malignant tumors, surgery is typically followed by adjuvant therapy. Recovery from surgical resection takes 4-8 weeks for initial healing.</li>
                                             <li><strong>Radiation Therapy:</strong> Uses high-energy beams to target and destroy tumor cells. Options include conventional external beam radiation, intensity-modulated radiation therapy (IMRT), and proton beam therapy. Often used after surgery to eliminate residual cancer cells, or as primary treatment for inoperable tumors. Success rates vary from 50-80% depending on tumor type. Side effects may include fatigue, hair loss, and skin changes. Treatment typically spans 5-6 weeks.</li>
                                             <li><strong>Chemotherapy:</strong> Powerful anti-cancer drugs administered orally or intravenously to kill or inhibit tumor cell growth. Temozolomide (Temodar) is the most commonly used chemotherapy for brain tumors, particularly glioblastoma. Often used alongside radiation therapy for a <strong>combination therapy</strong> approach. Side effects include nausea, fatigue, and lowered immunity. Treatment cycles typically last 6-12 months.</li>
                                             <li><strong>Targeted Therapy:</strong> A newer approach using drugs that specifically target molecular abnormalities in tumor cells. Bevacizumab (Avastin) targets blood vessel formation in tumors, while everolimus targets the mTOR pathway. Targeted therapy is particularly effective for tumors with specific genetic mutations and offers fewer side effects than conventional chemotherapy. Cost ranges from &#8377;50,000-&#8377;2,00,000 per cycle.</li>
@@ -575,7 +575,7 @@
                                                         </div>
                                                     </div>
                                                     <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
-                                                        <p>When considering <strong>brain tumor surgery in India</strong>, Dr. Arun Saroha stands out as one of the most experienced and trusted neurosurgeons in the country. As Chief Neurosurgeon at Max Super Speciality Hospital, he brings unmatched expertise in diagnosing and surgically treating the most complex brain tumors.</p>
+                                                        <p>When considering <strong>brain tumor surgery in India</strong>, Dr. Arun Saroha stands out as an experienced neurosurgeon in the country. As Chief Neurosurgeon at Max Super Speciality Hospital, he brings unmatched expertise in diagnosing and surgically treating the most complex brain tumors.</p>
 
                                                         <ul class="mb-0">
                                                             <li><strong>26+ Years of Neurosurgical Experience</strong> specializing in brain tumor surgery, with expertise across all tumor types including glioblastoma, meningioma, pituitary adenoma, and acoustic neuroma</li>
@@ -594,7 +594,7 @@
 
                                         <!-- NEW SECTION: SUCCESS RATES & OUTCOMES -->
                                         <h2 class="mb-0" style="margin-top:30px;">Brain Tumor Surgery Success Rates &amp; Outcomes</h2>
-                                        <p class="mb-0">Understanding <strong>brain tumor surgery success rates</strong> helps patients make informed treatment decisions. Outcomes depend on tumor type, grade, size, location, and the surgeon's experience. Dr. Arun Saroha maintains consistently high success rates across all tumor categories:</p>
+                                        <p class="mb-0">Understanding <strong>brain tumor surgery success rates</strong> helps patients make informed treatment decisions. Outcomes depend on tumor type, grade, size, location, and the surgeon's experience. The figures below are general ranges, not a promise for any one patient:</p>
 
                                         <div class="table-responsive" style="margin-top:15px;margin-bottom:15px;">
                                             <table class="table table-bordered table-striped">
@@ -769,9 +769,9 @@
                                         <h3 class="mb-0" style="margin-top:20px;">Related Neurosurgical Services</h3>
                                         <p class="mb-0">Dr. Arun Saroha also provides expert treatment for related neurological conditions:</p>
                                         <ul class="mb-0">
-                                            <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; comprehensive neurosurgical services for all brain conditions</li>
+                                            <li><a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; comprehensive neurosurgical services for all brain conditions</li>
                                             <li><a href="brain-aneurysm-treatment-in-India" title="Brain Aneurysm Treatment in India">Brain Aneurysm Treatment</a> &mdash; microsurgical clipping and endovascular coiling</li>
-                                            <li><a href="hydrocephalus-treatment-in-india" title="Hydrocephalus Treatment in India">Hydrocephalus Treatment</a> &mdash; VP shunt placement and endoscopic third ventriculostomy</li>
+                                            <li><a href="hydrocephalus" title="Hydrocephalus Treatment in India">Hydrocephalus Treatment</a> &mdash; VP shunt placement and endoscopic third ventriculostomy</li>
                                             <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients trust Dr. Arun Saroha</li>
                                         </ul>
 
@@ -1034,7 +1034,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    <span class="keyword-highlight">Dr. Arun Saroha</span> has performed over 1,000 successful brain surgeries, including complex brain tumor cases involving glioblastoma, meningioma, pituitary adenoma, acoustic neuroma, and brain metastases. With more than 26 years of neurosurgical experience, he is one of the most experienced brain tumor surgeons in India. His expertise spans all surgical techniques including open craniotomy, microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, and awake craniotomy. He maintains consistently high success rates and low complication rates across all tumor types, making him a trusted choice for patients from across India and abroad.
+                    <span class="keyword-highlight">Dr. Arun Saroha</span> has performed over 1,000 successful brain surgeries, including complex brain tumor cases involving glioblastoma, meningioma, pituitary adenoma, acoustic neuroma, and brain metastases. With more than 26 years of neurosurgical experience, he is an experienced brain tumor surgeon in India. His expertise spans all surgical techniques including open craniotomy, microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, and awake craniotomy.
                 </div>
             </div>
         </div>
@@ -1199,128 +1199,6 @@
     </script>
 
     <!-- TESTIMONIALS SECTION -->
-    <section>
-        <div class="w-100 scndry-layer opc98 position-relative">
-            <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1.jpg);"></div>
-            <div class="testi-storie-wrap w-100">
-                <div class="row mrg">
-                    <div class="col-md-12 col-sm-12 col-lg-6">
-                        <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                            <div class="testi-nav-caro">
-                                <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Brain Tumor Surgery Patient Testimonial"></div>
-                                <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Meningioma Surgery Patient Review"></div>
-                                <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Glioma Surgery Patient Testimonial"></div>
-                                <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Pituitary Tumor Surgery Patient Review"></div>
-                            </div>
-                            <div class="testi-inner d-inline-block w-100">
-                                <div class="testi-list-caro">
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Anita Verma - Meningioma Surgery Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Anita Verma</h4>
-                                                    <span class="d-block thm-clr">Meningioma - Complete Removal</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">I was diagnosed with a large meningioma causing severe headaches and vision problems. Dr. Arun Saroha performed the surgery at Max Hospital and completely removed the tumor. Within 2 months, my headaches were gone and my vision improved significantly. The entire team was supportive and professional. I am deeply grateful for the excellent brain tumor surgery care I received. Highly recommended for anyone seeking brain tumor treatment in India.</p>
-                                        </div>
-                                    </div>
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Mohammad Rashid - Pituitary Adenoma Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Mohammad Rashid</h4>
-                                                    <span class="d-block thm-clr">Pituitary Adenoma - Endoscopic Surgery</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">I traveled from Oman for pituitary tumor surgery with Dr. Saroha. The international patient team arranged everything perfectly. Dr. Saroha removed my pituitary adenoma through minimally invasive endoscopic surgery with no visible scar. I was discharged in 3 days and my hormonal levels normalized within weeks. The treatment cost was a fraction of what I was quoted back home. The best decision I made was choosing Dr. Saroha for brain tumor surgery in India.</p>
-                                        </div>
-                                    </div>
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Suneel Kumar - Glioblastoma Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Suneel Kumar</h4>
-                                                    <span class="d-block thm-clr">Glioblastoma - Multimodal Treatment</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">My father was diagnosed with glioblastoma and we were devastated. Dr. Saroha performed the surgery with incredible precision, removing maximum tumor while preserving brain function. He coordinated the entire treatment plan including radiation and chemotherapy. His honest communication and dedication gave our family strength during a difficult time. My father is now 18 months post-surgery and doing well. Dr. Saroha is truly one of the best brain tumor surgeons in India.</p>
-                                        </div>
-                                    </div>
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Priya Nair - Acoustic Neuroma Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Priya Nair</h4>
-                                                    <span class="d-block thm-clr">Acoustic Neuroma - Microsurgery</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">I had an acoustic neuroma causing hearing loss and balance problems. Dr. Saroha used microsurgical techniques to completely remove the tumor while preserving my facial nerve function. My balance recovered within 3 months of rehabilitation. The surgical team at Max Hospital was outstanding. I came from Kerala and the entire experience exceeded my expectations. If you need brain tumor surgery in India, Dr. Saroha is the best choice.</p>
-                                        </div>
-                                    </div>
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Rajiv Sharma - Brain Metastasis Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Rajiv Sharma</h4>
-                                                    <span class="d-block thm-clr">Brain Metastasis - Craniotomy</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">I had a brain metastasis from lung cancer and was told by other doctors that surgery was too risky. Dr. Saroha carefully evaluated my case and performed a successful craniotomy to remove the tumor. His expertise and confidence made all the difference. After surgery and follow-up radiation, my brain scan is now clear. Dr. Saroha gave me hope when I had none. The cost was also very reasonable with excellent insurance support at Max Hospital.</p>
-                                        </div>
-                                    </div>
-                                    <div class="testi-item-wrap d-block w-100">
-                                        <div class="testi-item-box position-relative brd-rd10 w-100">
-                                            <div class="testi-img rounded-circle position-absolute">
-                                                <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Fatima Al-Zahrani - International Brain Tumor Patient">
-                                                <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                            <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                <div class="testi-item-info">
-                                                    <h4 class="mb-0">Fatima Al-Zahrani</h4>
-                                                    <span class="d-block thm-clr">International Patient - Skull Base Meningioma</span>
-                                                </div>
-                                                <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                            </div>
-                                            <p class="mb-0">I traveled from Saudi Arabia for a complex skull base meningioma surgery with Dr. Saroha. The international patient team at Max Hospital was exceptional &mdash; they arranged everything from visa to accommodation. Dr. Saroha successfully removed my tumor using advanced neuronavigation technology. The quality of care was world-class at a fraction of the cost in my home country. I recommend Dr. Saroha to anyone seeking the best brain tumor surgery in India.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-12 col-sm-12 col-lg-6">
-                        <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                            <div class="storie-inner d-inline-block w-100">
-                                <i class="flaticon-neurology d-inline-block"></i>
-                                <h2 class="mb-0">What Our Brain Tumor Surgery Patients Say</h2>
-                                <p class="mb-0">Real stories of recovery from patients treated by Dr. Arun Saroha</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
             <!--Call To Action-->
             <section>

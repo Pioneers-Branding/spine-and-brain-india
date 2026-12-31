@@ -39,7 +39,7 @@
        </script>
 
        
-        <title>Contact Spine and Brain India - Dr. Arun Saroha's Neurosurgery Clinic</title>
+        <title>Contact Spine and Brain India | Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/contact" />
 
 

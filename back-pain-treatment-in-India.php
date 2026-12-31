@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-<title>Back Pain Treatment in India | Best Spine Specialist Dr. Arun Saroha</title>
+<title>Back Pain Treatment in India | Dr. Arun Saroha</title>
         
 <meta name="description" content="Suffering from chronic back pain? Dr. Arun Saroha offers advanced non-surgical and minimally invasive spine surgery in India. Book your consultation today." />
         
@@ -501,14 +501,14 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/back-pain-treatment-in-India" />
-<meta property="og:title" content="Back Pain Treatment in India | Best Spine Specialist Dr. Arun Saroha" />
+<meta property="og:title" content="Back Pain Treatment in India | Dr. Arun Saroha" />
 <meta property="og:description" content="Suffering from chronic back pain? Dr. Arun Saroha offers advanced non-surgical and minimally invasive spine surgery in India. Book your consultation today." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 <meta property="og:locale" content="en_IN" />
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Back Pain Treatment in India | Best Spine Specialist Dr. Arun Saroha" />
+<meta name="twitter:title" content="Back Pain Treatment in India | Dr. Arun Saroha" />
 <meta name="twitter:description" content="Suffering from chronic back pain? Dr. Arun Saroha offers advanced non-surgical and minimally invasive spine surgery in India. Book your consultation today." />
 <meta name="twitter:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -595,7 +595,7 @@
           "name": "What is the success rate of back pain surgery in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Minimally invasive spine surgery performed by Dr. Arun Saroha achieves a 90% to 95% success rate for long-term relief from back and leg pain. Using modern microsurgical techniques and intraoperative neuromonitoring, procedures result in minimal muscle damage, faster recovery, and high patient satisfaction."
+            "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
           }
         },
         {
@@ -847,9 +847,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Back pain surgery in India</span> performed by experienced spine specialists like Dr. Arun Saroha boasts a <span class="keyword-highlight">90% to 95% success rate</span>. Minimally invasive techniques ensure minimal muscle trauma, near-zero infection rates, faster ambulation (often walking within 24 hours), and lasting relief from chronic back and leg pain.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
         

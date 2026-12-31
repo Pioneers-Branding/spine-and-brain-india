@@ -1,4 +1,5 @@
-<?php
+<?php if (PHP_SAPI !== 'cli') { http_response_code(404); exit('Not found'); } // builder: run from the command line only
+
 $state_districts = [
     "Andhra Pradesh" => ["Visakhapatnam", "Vijayawada", "Guntur", "Nellore", "Kurnool", "Rajahmundry", "Tirupati", "Kadapa", "Kakinada", "Anantapur"],
     "Arunachal Pradesh" => ["Itanagar", "Tawang", "Pasighat", "Ziro", "Bomdila", "Tezu", "Roing"],

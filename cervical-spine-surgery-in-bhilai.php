@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-<title>Expert Cervical Spine Surgery in Bhilai - Dr. Arun Saroha, Leading Spine Specialist</title>
+<title>Expert Cervical Spine Surgery in Bhilai | Dr. Arun Saroha</title>
 
 <meta name="description" content="Neck pain, slipped disc or numb hands? Cervical spine care for patients from Bhilai: scans, options and surgery, with Dr. Arun Saroha, neurosurgeon." />
         
@@ -55,7 +55,7 @@
           "name": "What is the success rate of cervical spine surgery in Bhilai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Cervical Spine Surgery in Bhilai shows 85-95% success rates. ACDF achieves 90-95% success for arm pain relief and 85-90% for neck pain. Cervical discectomy in bhilai procedures demonstrate excellent outcomes through advanced techniques, experienced cervical surgeons, and international-standard facilities with minimally invasive approaches."
+            "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
           }
         },
         {
@@ -402,7 +402,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/cervical-spine-surgery-in-bhilai" />
-<meta property="og:title" content="Expert Cervical Spine Surgery in Bhilai - Dr. Arun Saroha, Leading Spine Specialist" />
+<meta property="og:title" content="Expert Cervical Spine Surgery in Bhilai | Dr. Arun Saroha" />
 <meta property="og:description" content="Neck pain, slipped disc or numb hands? Cervical spine care for patients from Bhilai: scans, options and surgery, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -594,7 +594,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -644,9 +644,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Cervical Spine Surgery in Bhilai</span> shows 85-95% success rates. ACDF achieves 90-95% success for arm pain relief and 85-90% for neck pain. <span class="keyword-highlight">Cervical discectomy in bhilai</span> procedures demonstrate excellent outcomes through advanced techniques, experienced <span class="keyword-highlight">cervical surgeons</span>, and international-standard facilities with minimally invasive approaches.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
         

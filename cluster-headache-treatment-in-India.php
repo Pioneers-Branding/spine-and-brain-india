@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Cluster Headache Treatment in India | Dr. Arun Saroha | Expert Care</title>
+<title>Cluster Headache Treatment in India | Dr. Arun Saroha</title>
 
 <meta name="description" content="Expert cluster headache treatment in India by Dr. Arun Saroha. Advanced treatment for severe cluster headaches. 26+ years experience. Get relief. Book now!" />
 
@@ -405,7 +405,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/cluster-headache-treatment-in-India" />
-<meta property="og:title" content="Cluster Headache Treatment in India | Dr. Arun Saroha | Expert Care" />
+<meta property="og:title" content="Cluster Headache Treatment in India | Dr. Arun Saroha" />
 <meta property="og:description" content="Expert cluster headache treatment in India by Dr. Arun Saroha. Advanced diagnosis and treatment for severe cluster headaches. 26+ years experience. Book now." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 

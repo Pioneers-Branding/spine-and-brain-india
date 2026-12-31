@@ -6,7 +6,7 @@
         <title>Patients Reviews - Dr.Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/patients-reviews" />
         
-        <meta name="description" content="Read patient reviews and testimonials for Dr. Arun Saroha - India's neurosurgeon. See their stories!" />
+        <meta name="description" content="Read patient reviews and testimonials for Dr. Arun Saroha - India&#39;s neurosurgeon. See their stories!" />
         <meta name="keywords" content="" />
        
         
@@ -21,7 +21,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/patients-reviews" />
 <meta property="og:title" content="Patients Reviews - Dr.Arun Saroha" />
-<meta property="og:description" content="Read patient reviews and testimonials for Dr. Arun Saroha - India's neurosurgeon. See their stories!" />
+<meta property="og:description" content="Read patient reviews and testimonials for Dr. Arun Saroha - India&#39;s neurosurgeon. See their stories!" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">

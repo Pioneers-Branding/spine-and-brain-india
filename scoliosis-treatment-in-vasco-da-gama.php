@@ -539,7 +539,7 @@
                                     <!--       </ol> -->
                                            
                                     <!--       <h3>Why Choose Dr. Arun Saroha for Scoliosis Treatment in Vasco da Gama?</h3>-->
-                                    <!--       <p>When considering Scoliosis Treatment in Vasco da Gama, Dr. Arun Saroha is one of the most trusted and renowned spine surgeons. With over two decades of experience in treating complex spinal conditions, Dr. Saroha has successfully performed numerous scoliosis surgeries, helping patients regain their quality of life. He is known for his patient-centric approach, taking the time to understand each case individually and developing personalized treatment plans that prioritize safety, comfort, and long-term outcomes.</p>-->
+                                    <!--       <p>When considering Scoliosis Treatment in Vasco da Gama, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With over two decades of experience in treating complex spinal conditions, Dr. Saroha has successfully performed numerous scoliosis surgeries, helping patients regain their quality of life. He is known for his patient-centric approach, taking the time to understand each case individually and developing personalized treatment plans that prioritize safety, comfort, and long-term outcomes.</p>-->
                                     <!--       <p>Dr. Saroha's expertise in minimally invasive spine surgeries ensures that patients experience less pain, quicker recovery times, and reduced risks of complications. His advanced surgical techniques, coupled with cutting-edge technology, make him a top choice for patients seeking the best possible care for scoliosis. Whether you're in need of bracing, physical therapy, or spinal fusion surgery, Dr. Saroha provides comprehensive care throughout every stage of the treatment process.</p>-->
                                     
                                     <!--</div>-->
@@ -604,13 +604,13 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>When considering Scoliosis Treatment in Vasco da Gama, Dr. Arun Saroha is one of the most trusted and renowned spine surgeons. With over two decades of experience in treating complex spinal conditions, Dr. Saroha has successfully performed numerous scoliosis surgeries, helping patients regain their quality of life. He is known for his patient-centric approach, taking the time to understand each case individually and developing personalized treatment plans that prioritize safety, comfort, and long-term outcomes.
+                    <p>When considering Scoliosis Treatment in Vasco da Gama, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With over two decades of experience in treating complex spinal conditions, Dr. Saroha has successfully performed numerous scoliosis surgeries, helping patients regain their quality of life. He is known for his patient-centric approach, taking the time to understand each case individually and developing personalized treatment plans that prioritize safety, comfort, and long-term outcomes.
                     </p>
                     <p>Dr. Saroha's expertise in minimally invasive spine surgeries ensures that patients experience less pain, quicker recovery times, and reduced risks of complications. His advanced surgical techniques, coupled with cutting-edge technology, make him a top choice for patients seeking the best possible care for scoliosis. Whether you're in need of bracing, physical therapy, or spinal fusion surgery, Dr. Saroha provides comprehensive care throughout every stage of the treatment process.</p>
                     

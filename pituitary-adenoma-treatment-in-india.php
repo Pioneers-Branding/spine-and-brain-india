@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Pituitary Adenoma Treatment in India | Endoscopic Surgery by Dr. Arun Saroha</title>
+<title>Pituitary Adenoma Treatment in India | Dr. Arun Saroha</title>
 
 <meta name="description" content="Pituitary adenoma treatment in India by Dr. Arun Saroha. Advanced endoscopic skull base surgery." />
 
@@ -243,14 +243,14 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/pituitary-adenoma-treatment-in-india" />
-<meta property="og:title" content="Pituitary Adenoma Treatment in India | Endoscopic Surgery by Dr. Arun Saroha" />
+<meta property="og:title" content="Pituitary Adenoma Treatment in India | Dr. Arun Saroha" />
 <meta property="og:description" content="Pituitary adenoma treatment in India by Dr. Arun Saroha. Advanced endoscopic skull base surgery." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Pituitary Adenoma Treatment in India | Dr. Arun Saroha" />
-<meta name="twitter:description" content="Expert pituitary adenoma treatment by Dr. Arun Saroha. Endoscopic transsphenoidal surgery with 90%+ success rate. No visible scar. Affordable treatment at Max Hospital, Delhi NCR." />
+<meta name="twitter:description" content="Expert pituitary adenoma treatment by Dr. Arun Saroha. Endoscopic transsphenoidal surgery. No visible scar. Affordable treatment at Max Hospital, Delhi NCR." />
 
 <script type="application/ld+json">
 {
@@ -379,7 +379,7 @@
           "name": "What is the success rate of pituitary adenoma surgery in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pituitary adenoma surgery in India achieves excellent success rates. For microadenomas (under 10mm), surgical success rates are 90-95% with hormone normalization in 80-90% of functioning tumors. Macroadenomas have 80-85% success rates. These outcomes are comparable to the best international centers. Dr. Arun Saroha at Max Hospital maintains above-average success rates through advanced endoscopic techniques."
+            "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
           }
         },
         {
@@ -628,12 +628,12 @@
 
                                         <!-- WHY CHOOSE DR SAROHA -->
                                         <h2 class="mb-0" style="margin-top:30px;">Why Choose Dr. Arun Saroha for Pituitary Surgery?</h2>
-                                        <p class="mb-0">Choosing the right neurosurgeon is the single most important factor in determining the outcome of pituitary adenoma surgery. <strong>Dr. Arun Saroha</strong> is one of India&rsquo;s most experienced neurosurgeons in endoscopic pituitary and skull base surgery, practising at <strong>Max Super Speciality Hospital, Gurgaon</strong>. Here is why patients trust him with their care:</p>
+                                        <p class="mb-0">Choosing the right neurosurgeon is the single most important factor in determining the outcome of pituitary adenoma surgery. <strong>Dr. Arun Saroha</strong> is an experienced neurosurgeon in endoscopic pituitary and skull base surgery, practising at <strong>Max Super Speciality Hospital, Gurgaon</strong>. Here is why patients trust him with their care:</p>
                                         <ul class="mb-0">
                                             <li><strong>26+ years of neurosurgical experience</strong> with a particular focus on endoscopic and minimally invasive techniques</li>
                                             <li><strong>Extensive pituitary surgery caseload</strong> covering all adenoma subtypes including complex giant and invasive tumors</li>
                                             <li><strong>Advanced endoscopic expertise</strong> &mdash; uses the latest HD endoscopic systems with neuronavigation for precise tumor removal</li>
-                                            <li><strong>High success rates</strong> with excellent hormone normalization and low complication rates</li>
+                                            <li>Hormone levels are checked before and after surgery</li>
                                             <li><strong>Multidisciplinary approach</strong> &mdash; collaborates closely with endocrinologists, ophthalmologists, and radiation oncologists for comprehensive patient care</li>
                                             <li><strong>Personalised treatment plans</strong> &mdash; each patient receives an individualised assessment and treatment strategy tailored to their specific tumor type and clinical situation</li>
                                             <li><strong>International patient support</strong> &mdash; dedicated coordination for patients travelling from abroad, including visa assistance, airport transfers, and accommodation arrangements</li>
@@ -644,7 +644,7 @@
                                         <p class="mb-0">Dr. Arun Saroha also provides expert treatment for related neurological conditions:</p>
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive neurosurgical treatment for all types of brain tumors</li>
-                                            <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; full range of neurosurgical services for brain conditions</li>
+                                            <li><a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; full range of neurosurgical services for brain conditions</li>
                                             <li><a href="brain-aneurysm-treatment-in-India" title="Brain Aneurysm Treatment in India">Brain Aneurysm Treatment</a> &mdash; microsurgical clipping and endovascular coiling</li>
                                             <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients trust Dr. Arun Saroha</li>
                                         </ul>
@@ -767,9 +767,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Pituitary adenoma surgery success rates in India</span> are excellent and fully comparable to leading international centres. For microadenomas, surgical cure rates are 90&ndash;95% with hormone normalization achieved in 80&ndash;90% of functioning tumors. Macroadenomas have surgical success rates of 80&ndash;85%, and even giant adenomas achieve significant tumor reduction in 60&ndash;70% of cases. At Max Hospital, Dr. Arun Saroha consistently achieves outcomes above these benchmarks through his expertise in advanced endoscopic techniques, intraoperative navigation, and meticulous surgical planning. India&rsquo;s top neurosurgical centres are equipped with the same technology used at the world&rsquo;s best hospitals.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
 

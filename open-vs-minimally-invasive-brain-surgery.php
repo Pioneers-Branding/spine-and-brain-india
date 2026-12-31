@@ -642,11 +642,11 @@
 
                                         <p class="mb-0">While minimally invasive surgery may have a slightly higher surgical fee due to specialized equipment and instrumentation, the total cost of treatment is often comparable or even lower than open surgery because of the shorter hospital stay (2&ndash;4 days vs 5&ndash;7 days), reduced need for postoperative ICU care, fewer medications, and faster recovery that reduces follow-up visit costs.</p>
 
-                                        <p class="mb-0">At <a href="brain-surgery-in-India" title="Brain Surgery in India"><strong>Spine and Brain India</strong></a>, transparent pricing and comprehensive treatment packages are available. International patients benefit from assistance with travel logistics, accommodation, and insurance coordination. Contact <strong>+91-7860000705</strong> for a detailed cost estimate tailored to your specific case.</p>
+                                        <p class="mb-0">At <a href="brain-tumor-surgery-in-India" title="Brain Surgery in India"><strong>Spine and Brain India</strong></a>, transparent pricing and comprehensive treatment packages are available. International patients benefit from assistance with travel logistics, accommodation, and insurance coordination. Contact <strong>+91-7860000705</strong> for a detailed cost estimate tailored to your specific case.</p>
 
                                         <!-- DR. ARUN SAROHA'S EXPERTISE -->
                                         <h2 class="mb-0" style="margin-top:30px;">Dr. Arun Saroha's Expertise in Both Approaches</h2>
-                                        <p class="mb-0"><strong>Dr. Arun Saroha</strong> is one of India's most experienced neurosurgeons in both conventional and minimally invasive brain tumor surgery. With over 26 years of neurosurgical experience and more than 1,000 successful brain tumor surgeries, he brings a depth of expertise that allows him to select and execute the optimal surgical approach for each patient.</p>
+                                        <p class="mb-0"><strong>Dr. Arun Saroha</strong> is an experienced neurosurgeon in both conventional and minimally invasive brain tumor surgery. With over 26 years of neurosurgical experience and more than 1,000 successful brain tumor surgeries, he brings a depth of expertise that allows him to select and execute the optimal surgical approach for each patient.</p>
 
                                         <p class="mb-0">His qualifications and capabilities include:</p>
                                         <ul class="mb-0">
@@ -665,7 +665,7 @@
                                         <p class="mb-0" style="margin-top:20px;"><strong>Related pages:</strong></p>
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive guide to brain tumor treatment options and costs</li>
-                                            <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; overview of all neurosurgical procedures offered by Dr. Saroha</li>
+                                            <li><a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; overview of all neurosurgical procedures offered by Dr. Saroha</li>
                                             <li><a href="pituitary-adenoma-treatment-in-india" title="Pituitary Adenoma Treatment in India">Pituitary Adenoma Treatment in India</a> &mdash; detailed information on endoscopic transsphenoidal surgery</li>
                                         </ul>
 

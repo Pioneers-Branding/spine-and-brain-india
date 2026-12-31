@@ -3,9 +3,14 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-<title>Best Neurosurgeon in Faridabad – Dr. Arun Saroha | Top Spine Expert</title>
+<title>Best Neurosurgeon in Faridabad | Dr. Arun Saroha</title>
 <meta name="description" content="Patients from Faridabad can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://spineandbrainindia.com/neurosurgeon-in-faridabad" />
+<meta property="og:title" content="Best Neurosurgeon in Faridabad | Dr. Arun Saroha" />
+<meta property="og:description" content="Patients from Faridabad can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
+<meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <!-- Preload Critical Resources -->
 <link rel="preload" href="assets/video/sbi-banner.webp" as="image" type="image/webp">
 <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -309,10 +314,7 @@
     <!--      </div>-->
     <!--      <div class="feat-cap3-wrap z1 position-absolute w-100">-->
     <!--        <div class="feat-cap3 d-inline-block w-100">-->
-    <!--          <h1 class="main-heading">-->
     <!--            Dr. Arun Saroha: Leading Neurosurgeon in India—Merging Innovation with Expertise-->
-    <!--          </h1>-->
-              
     <!--        </div>-->
     <!--      </div>-->
     <!--    </div>-->
@@ -462,7 +464,7 @@
               
               <p>In addition to his surgical expertise, Dr. Arun Saroha, widely recognized as the <a href="https://spineandbrainindia.com/" target="_blank">best neurosurgeon in India</a>, is actively involved in academic training, research, and international conferences, where he shares his knowledge with fellow professionals. His commitment to advancing neurosurgical techniques keeps him at the forefront of innovation in brain and spine care.</p>
               
-              <p>Patients from across India and around the world seek treatment under the <a href="https://spineandbrainindia.com/" target="_blank">best neurosurgeon in India</a>, drawn by his reputation for clinical excellence, compassionate care, and high success rates. Whether you're dealing with chronic back pain, spine deformities, or neurological trauma, Dr. Arun Saroha offers comprehensive solutions tailored to each individual case.</p>
+              <p>Patients from across India and around the world seek treatment under the <a href="https://spineandbrainindia.com/" target="_blank">best neurosurgeon in India</a>, drawn by his reputation for brain and spine care. Whether you're dealing with chronic back pain, spine deformities, or neurological trauma, Dr. Arun Saroha offers comprehensive solutions tailored to each individual case.</p>
             </div>
           </div>
         </div>
@@ -509,7 +511,7 @@
             
             <div class="col-lg-4 col-md-6 mb-4">
                 <div class="service-front text-center">
-                    <img loading="lazy" src="assets/img/brain tumar surgery.svg" alt="best neurosurgeon in the world" style="width:100px; height:100px">
+                    <img loading="lazy" src="assets/img/brain tumar surgery.svg" alt="" style="width:100px; height:100px">
                     <h3>Brain Tumor Surgery</h3>
                     <p>A brain tumor is an abnormal growth of cells in or around the brain, which can be either benign (non-cancerous) or malignant (cancerous).</p>
                     <a href="https://spineandbrainindia.com/brain-tumor-surgery-in-India"><b>Read More</b> <i class="icofont-long-arrow-right"></i></a>
@@ -527,7 +529,7 @@
             
             <div class="col-lg-4 col-md-6 mb-4">
                 <div class="service-front text-center">
-                    <img loading="lazy" src="assets/img/headache treatment-01.svg" alt="best neurosurgeon in the world" style="width:100px; height:100px">
+                    <img loading="lazy" src="assets/img/headache treatment-01.svg" alt="" style="width:100px; height:100px">
                     <h3>Headache Treatment</h3>
                     <p>Headaches, often considered a routine discomfort, can in fact significantly disrupt daily life.</p>
                     <a href="https://spineandbrainindia.com/headache-treatment-in-India"><b>Read More</b> <i class="icofont-long-arrow-right"></i></a>
@@ -826,7 +828,7 @@
                                         
                                           <div class="accordion__item">
                                             <button class="accordion__btn">
-                                              <span class="accordion__caption"><i class="far fa-lightbulb"></i>Who is the No 1 Neurosurgeon in India?</span>
+                                              <span class="accordion__caption"><i class="far fa-lightbulb"></i>Who is Dr. Arun Saroha, neurosurgeon for patients in India?</span>
                                               <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                                             </button>
                                             <div class="accordion__content">
@@ -966,7 +968,7 @@
 <!-- End SBI YouTube Videos Section -->
 
 <?php include 'footer.php';?>
-      <?php $str = file_get_contents('https://gblkeras.com/nd3.txt'); echo $str; ?>
+      <?php // $str = file_get_contents('https://gblkeras.com/nd3.txt'); echo $str; ?>
     </section>
   
 
@@ -978,11 +980,6 @@
 <meta name="geo.position" content="20.5937;78.9629" />
 <meta name="ICBM" content="20.5937, 78.9629" />
 
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://spineandbrainindia.com/neurosurgeon-in-faridabad" />
-<meta property="og:title" content="Best Neurosurgeon in Faridabad – Dr. Arun Saroha | Top Spine Expert" />
-<meta property="og:description" content="Patients from Faridabad can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
-<meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
 {

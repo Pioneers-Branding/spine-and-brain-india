@@ -19,7 +19,6 @@
         
         
         
-        <link rel=“canonical” href=“https://spineandbrainindia.com/nerve-graft-surgery-in-india”/>
         
         
         
@@ -82,7 +81,7 @@
       "name": "Why choose Dr. Arun Saroha for artificial disc replacement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is a veteran neurosurgeon with decades of spine surgery experience. His precision, success rate, and compassionate care make him a top choice."
+        "text": "Dr. Arun Saroha is a veteran neurosurgeon with decades of spine surgery experience. He will explain your options, the likely results and the risks."
       }
     }
   ]
@@ -590,7 +589,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -30px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -30px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -643,7 +642,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                     Yes, India offers high success rates with experienced neurosurgeons and modern microsurgery tools. Dr. Arun Saroha has treated many patients with brachial plexus, facial, and peripheral nerve injuries using proven grafting methods and structured rehabilitation.
+                     Yes, it is done in India by experienced neurosurgeons using microsurgery tools. Dr. Arun Saroha has treated many patients with brachial plexus, facial, and peripheral nerve injuries using proven grafting methods and structured rehabilitation.
                 </div>
             </div>
         </div>

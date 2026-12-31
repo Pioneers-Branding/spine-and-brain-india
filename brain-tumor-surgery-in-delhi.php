@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Brain Tumor Surgery in Delhi | Best Neurosurgeon Dr. Arun Saroha | Max Hospital</title>
+<title>Brain Tumor Surgery in Delhi | Dr. Arun Saroha</title>
 
 <meta name="description" content="Brain tumor surgery for patients from Delhi: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
@@ -243,14 +243,14 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-delhi" />
-<meta property="og:title" content="Brain Tumor Surgery in Delhi | Best Neurosurgeon Dr. Arun Saroha | Max Hospital" />
+<meta property="og:title" content="Brain Tumor Surgery in Delhi | Dr. Arun Saroha" />
 <meta property="og:description" content="Brain tumor surgery for patients from Delhi: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Brain Tumor Surgery in Delhi | Dr. Arun Saroha" />
-<meta name="twitter:description" content="Expert brain tumor surgery in Delhi by Dr. Arun Saroha. 1000+ surgeries. 85-95% success rate. Affordable treatment at Max Hospital, Delhi." />
+<meta name="twitter:description" content="Expert brain tumor surgery in Delhi by Dr. Arun Saroha. 1000+ surgeries. Affordable treatment at Max Hospital, Delhi." />
 
 <script type="application/ld+json">
 {
@@ -317,7 +317,7 @@
           "name": "Which is the best hospital for brain tumor surgery in Delhi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Max Super Speciality Hospital in Delhi is one of the best hospitals for brain tumor surgery, equipped with advanced neuronavigation systems, intraoperative monitoring, and a dedicated neuro-ICU. Under Dr. Arun Saroha, patients receive world-class neurosurgical care with consistently high success rates."
+            "text": "Max Super Speciality Hospital in Delhi is one of the best hospitals for brain tumor surgery, equipped with advanced neuronavigation systems, intraoperative monitoring, and a dedicated neuro-ICU. Under Dr. Arun Saroha, patients receive world-class neurosurgical care."
           }
         },
         {
@@ -333,7 +333,7 @@
           "name": "What is the success rate of brain tumor surgery in Delhi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Brain tumor surgery success rates in Delhi range from 85-95% depending on tumor type, size, and location. Meningioma removal achieves 90-95% success, pituitary adenoma surgery exceeds 90%, and acoustic neuroma surgery has 95%+ success rates at leading hospitals like Max Hospital."
+            "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
           }
         }
       ]
@@ -399,7 +399,7 @@
                                         <h2 class="mb-0">Brain Tumor Surgery in Delhi &mdash; World-Class Neurosurgical Care</h2>
                                         <p class="mb-0">Delhi, the capital city of India, has established itself as one of the foremost destinations for advanced neurosurgical care, including <strong>brain tumor surgery</strong>. With a concentration of leading hospitals, highly experienced neurosurgeons, and cutting-edge medical technology, Delhi offers patients access to treatment standards that rival the best centres in the world. Thousands of patients from across India and abroad travel to Delhi each year seeking expert brain tumor treatment, drawn by the combination of medical excellence, affordability, and comprehensive post-operative care.</p>
 
-                                        <p class="mb-0"><strong>Dr. Arun Saroha</strong>, Chief Neurosurgeon at Max Super Speciality Hospital, is one of Delhi's most experienced and trusted brain tumor surgeons. With over <strong>26 years of neurosurgical experience</strong> and <strong>1,000+ successful brain surgeries</strong>, Dr. Saroha provides patients with personalised treatment plans that leverage the latest surgical techniques and technology. Whether you are dealing with a benign meningioma or an aggressive glioblastoma, <strong>brain tumor surgery in Delhi</strong> under Dr. Saroha's care ensures the best possible outcomes with a compassionate, patient-first approach.</p>
+                                        <p class="mb-0"><strong>Dr. Arun Saroha</strong>, Chief Neurosurgeon at Max Super Speciality Hospital, is an experienced brain tumor surgeon. With over <strong>26 years of neurosurgical experience</strong> and <strong>1,000+ successful brain surgeries</strong>, Dr. Saroha provides patients with personalised treatment plans that leverage the latest surgical techniques and technology. Whether you are dealing with a benign meningioma or an aggressive glioblastoma, <strong>brain tumor surgery in Delhi</strong> under Dr. Saroha's care ensures the best possible outcomes with a compassionate, patient-first approach.</p>
 
                                         <p class="mb-0">Delhi's healthcare infrastructure is supported by NABH and JCI accredited hospitals, state-of-the-art imaging facilities, dedicated neuro-ICUs, and multidisciplinary tumor boards that bring together neurosurgeons, oncologists, radiation specialists, and rehabilitation experts. This collaborative ecosystem ensures every patient receives a comprehensive, evidence-based treatment plan tailored to their specific condition.</p>
 
@@ -437,7 +437,7 @@
                                         <p class="mb-0"><strong>Craniotomy</strong> remains the most common and versatile approach for brain tumor removal in Delhi. The procedure involves creating a temporary opening in the skull to directly access and remove the tumor. Using high-powered surgical microscopes and neuronavigation guidance, Dr. Saroha achieves maximum safe resection while preserving surrounding healthy brain tissue. For tumors located near speech, motor, or sensory areas, <strong>awake craniotomy</strong> is performed &mdash; the patient remains conscious during the critical phase of surgery, allowing the surgical team to map and protect vital brain functions in real time. Craniotomy is ideal for large, accessible tumors and offers direct visualisation for thorough removal. Hospital stay typically ranges from 5-7 days, with initial recovery taking 4-6 weeks.</p>
 
                                         <h3 class="mb-0" style="margin-top:20px;">Endoscopic Brain Surgery</h3>
-                                        <p class="mb-0"><strong>Minimally invasive endoscopic surgery</strong> uses a thin, flexible tube with a high-definition camera and specialised instruments inserted through small openings in the skull or through natural passages such as the nose. This technique is particularly effective for <strong>pituitary adenomas</strong> (via the transsphenoidal approach), colloid cysts, and intraventricular tumors. The benefits of endoscopic brain surgery in Delhi include significantly reduced surgical trauma, less blood loss, shorter hospital stays (2-4 days), faster recovery (2-3 weeks), minimal scarring, and lower infection risk. Dr. Saroha has extensive experience in endoscopic neurosurgery, achieving success rates exceeding 90% for most pituitary adenomas.</p>
+                                        <p class="mb-0"><strong>Minimally invasive endoscopic surgery</strong> uses a thin, flexible tube with a high-definition camera and specialised instruments inserted through small openings in the skull or through natural passages such as the nose. This technique is particularly effective for <strong>pituitary adenomas</strong> (via the transsphenoidal approach), colloid cysts, and intraventricular tumors. The benefits of endoscopic brain surgery in Delhi include significantly reduced surgical trauma, less blood loss, shorter hospital stays (2-4 days), faster recovery (2-3 weeks), minimal scarring, and lower infection risk. Dr. Saroha has extensive experience in endoscopic neurosurgery.</p>
 
                                         <h3 class="mb-0" style="margin-top:20px;">Stereotactic Navigation Surgery</h3>
                                         <p class="mb-0"><strong>Stereotactic surgery</strong> combines advanced 3D imaging (MRI and CT) with computer-guided neuronavigation to locate the tumor with sub-millimetre precision. This GPS-like technology creates a detailed real-time map of the patient's brain, enabling Dr. Saroha to plan the safest surgical corridor and achieve maximum tumor removal while avoiding critical brain structures. Stereotactic techniques are particularly valuable for deep-seated tumors, small tumors, and biopsies of tumors in surgically challenging locations. At Max Hospital Delhi, the latest generation neuronavigation systems are used for all complex tumor surgeries.</p>
@@ -533,7 +533,7 @@
                                         <p class="mb-0">Explore more about the neurosurgical expertise offered by Dr. Arun Saroha:</p>
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive guide to brain tumor treatment options across India</li>
-                                            <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; full range of neurosurgical services for all brain conditions</li>
+                                            <li><a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; full range of neurosurgical services for all brain conditions</li>
                                             <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; learn why patients trust Dr. Arun Saroha for complex neurosurgery</li>
                                         </ul>
 
@@ -581,7 +581,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    <span class="keyword-highlight">Max Super Speciality Hospital</span> is widely recognised as one of the best hospitals for brain tumor surgery in Delhi. It is equipped with advanced neuronavigation systems, high-powered surgical microscopes with fluorescence guidance, intraoperative neurophysiological monitoring, 3T MRI and 128-slice CT scanners, and a dedicated neuro-ICU with round-the-clock monitoring. The hospital holds both NABH and JCI accreditation, reflecting its commitment to the highest standards of patient care and safety. Under the leadership of Dr. Arun Saroha, the neurosurgery department at Max Hospital has achieved consistently high success rates across all types of brain tumor surgeries.
+                    <span class="keyword-highlight">Max Super Speciality Hospital</span> is widely recognised as one of the best hospitals for brain tumor surgery in Delhi. It is equipped with advanced neuronavigation systems, high-powered surgical microscopes with fluorescence guidance, intraoperative neurophysiological monitoring, 3T MRI and 128-slice CT scanners, and a dedicated neuro-ICU with round-the-clock monitoring. The hospital holds both NABH and JCI accreditation, reflecting its commitment to the highest standards of patient care and safety. Under the leadership of Dr. Arun Saroha, the neurosurgery department at Max Hospital treats all types of brain tumors.
                 </div>
             </div>
         </div>
@@ -593,7 +593,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    <span class="keyword-highlight">Dr. Arun Saroha</span> is one of the most experienced and trusted neurosurgeons for brain tumor surgery in Delhi. With over 26 years of specialised neurosurgical experience and more than 1,000 successful brain surgeries, he brings unmatched expertise to the treatment of all brain tumor types. Dr. Saroha is proficient in advanced surgical techniques including microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, awake craniotomy, and stereotactic radiosurgery. His patient-first approach, combined with state-of-the-art facilities at Max Hospital, ensures the best possible outcomes. To book a consultation, call <strong>+91-7860000705</strong>.
+                    <span class="keyword-highlight">Dr. Arun Saroha</span> is an experienced neurosurgeon for brain tumor surgery in Delhi. With over 26 years of specialised neurosurgical experience and more than 1,000 successful brain surgeries, he brings unmatched expertise to the treatment of all brain tumor types. Dr. Saroha is proficient in advanced surgical techniques including microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, awake craniotomy, and stereotactic radiosurgery. His patient-first approach, combined with state-of-the-art facilities at Max Hospital, ensures the best possible outcomes. To book a consultation, call <strong>+91-7860000705</strong>.
                 </div>
             </div>
         </div>
@@ -652,9 +652,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Brain tumor surgery success rates in Delhi</span> are on par with the best centres globally, ranging from 85-95% depending on tumor type, size, location, and the surgeon's experience. Specific success rates include: meningioma removal at 90-95%, pituitary adenoma surgery exceeding 90%, acoustic neuroma surgery at 95%+, and low-grade glioma surgery at 85-90%. Even for challenging tumors like glioblastoma, experienced surgeons like Dr. Saroha achieve maximum safe resection in 60-70% of cases, which significantly improves survival outcomes when combined with adjuvant radiation and chemotherapy. The use of advanced technology such as neuronavigation, intraoperative monitoring, and fluorescence-guided surgery at Max Hospital Delhi contributes to these high success rates.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
 

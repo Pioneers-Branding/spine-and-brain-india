@@ -6,7 +6,7 @@
         <meta name="description" content="Thank you for choosing Spine and Brain India. Dr. Arun Saroha and team are committed to your neurological care. We will contact you shortly. Stay healthy!" />
         <meta name="keywords" content="" />
        
-        <title>Thank You | Dr. Arun Saroha</title>
+        <title>Thank You for Contacting Dr. Arun Saroha</title>
 <link rel="canonical" href="https://spineandbrainindia.com/thankyou" />
         
 
@@ -75,7 +75,7 @@
                 <br>
                 <br>
                 <h3 style="font-weight:bold;font-family:Nunito;">Thank You For Reaching Us. We Shall Get Back To You Shortly !!!</h3>
-                <!--<img src="assets/images/thankyou_11zon.webp">-->
+                <!--<img src="assets/images/thankyou_11zon.webp" alt="Thankyou 11zon">-->
                 <br>
                 <div class="btn-box w-100 mb-5">
                 <a href="index.php" class="thm-btn thm-bg brd-rd5 d-inline-block position-relative overflow-hidden" type="submit">Back To Home</a>

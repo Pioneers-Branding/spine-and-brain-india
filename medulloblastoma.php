@@ -4,10 +4,10 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Medulloblastoma treatment by Dr. Arun Saroha. Advanced pediatric brain tumor surgery. 26+ years experience." />
+        <meta name="description" content="Medulloblastoma is a fast-growing brain tumour, mostly in children. Know the warning signs, the scans needed, and how surgery, radiation and chemo fit in." />
         <meta name="keywords" content="" />
        
-        <title>Medulloblastoma Treatment | Dr. Arun Saroha</title>
+        <title>Medulloblastoma: Symptoms, Diagnosis &amp; Treatment</title>
 <link rel="canonical" href="https://spineandbrainindia.com/medulloblastoma" />
 
 
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/medulloblastoma" />
 <meta property="og:title" content="Medulloblastoma Treatment | Dr. Arun Saroha" />
-<meta property="og:description" content="Medulloblastoma treatment by Dr. Arun Saroha. Advanced pediatric brain tumor surgery. 26+ years experience." />
+<meta property="og:description" content="Medulloblastoma is a fast-growing brain tumour, mostly in children. Know the warning signs, the scans needed, and how surgery, radiation and chemo fit in." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -94,12 +94,25 @@
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail w-100">
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
-                                            <img class="img-fluid w-100" src="assets/img/services/Blood Clot Brain.webp" alt="Service Detail Image">
+                                            <img class="img-fluid w-100" src="assets/img/services/Blood Clot Brain.webp" alt="Illustration of the brain">
                                         </div>
                                         
                                         <h2 class="mb-0">Medulloblastoma </h2>
                                         <p class="mb-0">Medulloblastoma is a type of cancer that affects the brain and spinal cord. It is a fast-growing tumor that begins in the cerebellum, which is the part of the brain responsible for coordinating movement and balance. Medulloblastoma is most commonly found in children and young adults, and it can be difficult to treat due to its location in the brain.</p>
                                         <p class="mb-0">Treatment for medulloblastoma typically involves a combination of surgery, radiation therapy, and chemotherapy. The goal of surgery is to remove as much of the tumor as possible, while radiation therapy and chemotherapy are used to kill any remaining cancer cells. In some cases, doctors may recommend a procedure called craniospinal irradiation, which involves delivering radiation to the brain and spinal cord to kill any cancer cells that may have spread to those areas.</p>
+                                        <h2 class="mb-0">Symptoms of medulloblastoma</h2>
+                                        <p class="mb-0">Symptoms depend on the child's age and where the tumour is. Common ones are:</p>
+                                        <ul>
+                                            <li>headache, often in the morning, that may ease after vomiting</li>
+                                            <li>repeated nausea and vomiting</li>
+                                            <li>loss of balance, trouble walking, or getting clumsier</li>
+                                            <li>double vision or other eye problems</li>
+                                            <li>unusual sleepiness or low energy</li>
+                                        </ul>
+                                        <p class="mb-0">These signs often have a less serious cause. Still, see a doctor soon if they last more than a few days or keep coming back. Go to an emergency department at once for a seizure, severe drowsiness, or a sudden severe headache with vomiting.</p>
+                                        <h2 class="mb-0">How it is diagnosed</h2>
+                                        <p class="mb-0">The doctor checks balance, eye movements and reflexes, then asks for an MRI of the brain and spine. A tissue sample, usually taken during surgery, confirms the type. Fluid from around the spine may be tested to see if the tumour has spread. The results guide the treatment plan, which a neurosurgeon, a cancer specialist and a radiation specialist make together.</p>
+                                        <h2 class="mb-0">After the first treatment</h2>
                                          <p class="mb-0">After completing the initial treatment, doctors may recommend additional therapies to help prevent cancer from returning. This may include medications to boost the immune system, such as interferon, or low-dose chemotherapy to kill any remaining cancer cells. In some cases, doctors may also recommend clinical trials of new treatments that are not yet widely available.</p>
                                           <p class="mb-0">Overall, the outlook for people with medulloblastoma varies depending on a number of factors, such as the age of the patient and the stage of cancer at the time of diagnosis. In general, children and young adults tend to have a better prognosis than older adults, and early detection and treatment can improve the chances of a successful outcome. With appropriate treatment, many people with medulloblastoma can achieve long-term remission and lead healthy, active lives.</p>
                                         
@@ -108,6 +121,7 @@
                                         <!--    <p class="mb-0"><strong>NOTE: </strong> One must also keep a note that if back pain is accompanied by fever, bladder, or bowel problems, then one must seek immediate care, as it can be a sign of some serious medical condition.</p>-->
                                         <!--</blockquote>-->
                                         
+                                        <p class="mb-0">Read more about <a href="/brain-tumor-surgery-in-India">brain tumour surgery</a>, <a href="/hydrocephalus">hydrocephalus</a> (fluid build-up that this tumour can cause) and <a href="/astrocytoma">astrocytoma</a>. Source: <a href="https://www.cancer.gov/types/brain/patient/child-cns-embryonal-treatment-pdq" target="_blank" rel="noopener">National Cancer Institute, childhood medulloblastoma</a>.</p>
                                         <div class="team-detail-wrap">
                                             <h3 class="mb-0">Why choose Dr Arun Saroha?</h3>
                                             <ul class="mb-0 list-unstyled">
@@ -221,116 +235,6 @@
             <!--    </div>-->
             <!--</section>-->
             
-                   <section>
-                <div class="w-100 scndry-layer opc98 position-relative">
-                    <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1.jpg);"></div>
-                    <div class="testi-storie-wrap w-100">
-                        <div class="row mrg">
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                                    <div class="testi-nav-caro">
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 1"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 2"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 3"></div>
-                                        <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Nav Image 4"></div>
-                                    </div>
-                                    <div class="testi-inner d-inline-block w-100">
-                                        <div class="testi-list-caro">
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 1">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">John M.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">My experience with Dr. Saroha was nothing short of amazing. He is not only an expert in his field, but he also has a warm and caring bedside manner. He treated my medulloblastoma with the utmost care and professionalism, and I am now cancer-free thanks to him.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 2">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Mary T.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">I cannot say enough good things about Dr. Saroha. He is a true master of neurosurgery, and he treated my medulloblastoma with the utmost precision and skill. I am so grateful to him for giving me a second chance at life.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">David F.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is a true miracle worker. He treated my medulloblastoma with incredible skill and expertise, and I am now cancer-free thanks to him. He has a wonderful bedside manner and is always willing to answer any questions or concerns I have. I am so grateful to him.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Emily K.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is the best neurosurgeon I have ever encountered. He treated my medulloblastoma with the utmost care and attention, and I am now cancer-free thanks to his expertise. He is kind, compassionate, and incredibly knowledgeable, and I would recommend him to anyone in need of neurosurgery.</p>
-                                                </div>
-                                            </div>
-                                            <div class="testi-item-wrap d-block w-100">
-                                                <div class="testi-item-box position-relative brd-rd10 w-100">
-                                                    <div class="testi-img rounded-circle position-absolute">
-                                                        <img class="img-fluid rounded-circle" src="assets/img/testi.jpg" alt="Testimonial Image 3">
-                                                        <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                                    <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                                        <div class="testi-item-info">
-                                                            <h4 class="mb-0">Michael W.</h4>
-                                                            <span class="d-block thm-clr">Psychodynamic Therapy</span>
-                                                        </div>
-                                                        <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                                    </div>
-                                                    <p class="mb-0">Dr. Saroha is a true professional and an expert in his field. He treated my medulloblastoma with the utmost skill and care, and I am so grateful to him for giving me a second chance at life. He has a wonderful bedside manner and is always available to answer any questions or concerns I may have. I highly recommend him.</p>
-                                                </div>
-                                            </div>
-                                            
-                                           
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-12 col-sm-12 col-lg-6">
-                                <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                                    <div class="storie-inner d-inline-block w-100">
-                                        <i class="flaticon-neurology d-inline-block"></i>
-                                        <h2 class="mb-0">What our patient say</h2>
-                                        <p class="mb-0">Praising pain was born give you a complete.</p>
-                                        <!--<a class="simple-link scndry-clr d-inline-block" href="stories.html" title="">MORE STORIES</a>-->
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div><!-- Testimonials & Stories Wrap -->
-                </div>
-            </section>
             <?php include 'single-line-form.php';?>
 
 

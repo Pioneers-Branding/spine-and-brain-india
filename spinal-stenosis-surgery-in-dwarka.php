@@ -601,13 +601,13 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>When it comes to Spinal Stenosis Surgery in Dwarka, Dr. Arun Saroha is one of the most trusted and highly regarded spine surgeons. With extensive experience in treating complex spine conditions, Dr. Saroha has performed numerous successful spinal stenosis surgeries, helping patients regain their mobility and lead pain-free lives. His expertise in both traditional and minimally invasive surgical techniques ensures that patients receive the most appropriate and effective treatment tailored to their specific condition.
+                    <p>When it comes to Spinal Stenosis Surgery in Dwarka, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With extensive experience in treating complex spine conditions, Dr. Saroha has performed numerous successful spinal stenosis surgeries, helping patients regain their mobility and lead pain-free lives. His expertise in both traditional and minimally invasive surgical techniques ensures that patients receive the most appropriate and effective treatment tailored to their specific condition.
                     </p>
                     <p>Dr. Saroha is known for his patient-centric approach, offering personalized care from the initial consultation through to recovery. He uses cutting-edge technology and advanced surgical methods to ensure the best possible outcomes with minimal risk and quicker recovery times. Whether it’s a laminectomy, laminotomy, or spinal fusion, Dr. Saroha’s extensive knowledge and skill make him a top choice for those seeking Spinal Stenosis Surgery in Dwarka.</p>
                     

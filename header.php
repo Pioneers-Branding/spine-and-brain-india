@@ -138,7 +138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                                 <li><a href="spinal-stenosis-surgery-in-India" title="">Spinal Stenosis Surgery</a></li>
                                                 <li><a href="atlanto-axial-dislocations">Atlanto Axial Dislocations Treatment</a></li> 
                                                 <li><a href="spinal-tuberculosis-treatment-in-india">Spinal Tuberculosis Treatment</a></li>
-                                                <li><a href="endoscopic-removal-of-spinal-tumors-treatment-in-india">Endoscopic Removal of Spinal Tumors</a></li>
+                                                <li><a href="endoscopic-spine-tumor-surgery-in-india">Endoscopic Removal of Spinal Tumors</a></li>
                                                 <li><a href="brachial-plexus-treatment-in-india-new">Brachial Plexus Treatmen</a></li>
                                                 <li><a href="microvascular-decompression-surgery-in-india"> Microvascular Decompression Surgery</a></li>
                                                 <li><a href="nerve-graft-surgery-in-india">Nerve Graft Surgery</a></li>
@@ -154,7 +154,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                                 
                                                 <li><a href="brain-tumor-surgery-in-India" title="">Brain Tumor Surgery</a></li>
                                                 <li><a href="headache-treatment-in-India" title="">Headache Treatment</a></li>
-                                                <li><a href="hydrocephalus-treatment-in-india">Hydrocephalus Treatment</a></li>
+                                                <li><a href="hydrocephalus">Hydrocephalus Treatment</a></li>
                                                 <li><a href="head-injury" title="">Head Injury Treatment</a></li>
                                             </ul>
                                         </li>
@@ -204,7 +204,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                              <li><a href="spinal-stenosis-surgery-in-India" title="">Spinal Stenosis Surgery</a></li>
                                              <li><a href="atlanto-axial-dislocations">Atlanto Axial Dislocations Treatment</a></li> 
                                                 <li><a href="spinal-tuberculosis-treatment-in-india">Spinal Tuberculosis Treatment</a></li>
-                                                <li><a href="endoscopic-removal-of-spinal-tumors-treatment-in-india">Endoscopic Removal of Spinal Tumors</a></li>
+                                                <li><a href="endoscopic-spine-tumor-surgery-in-india">Endoscopic Removal of Spinal Tumors</a></li>
                                                 <li><a href="brachial-plexus-treatment-in-india-new">Brachial Plexus Treatment</a></li>
                                                 <li><a href="microvascular-decompression-surgery-in-india"> Microvascular Decompression Surgery</a></li>
                                                 <li><a href="nerve-graft-surgery-in-india">Nerve Graft Surgery</a></li>
@@ -215,10 +215,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                           <ul class="mb-0 list-unstyled">
                                                 <li><a href="blood-clot-brain-treatment-in-India" title="">Blood Clot Brain Treatment</a></li>
                                                 <li><a href="brain-aneurysm-treatment-in-India" title="">Brain Aneurysm Treatment</a></li>
-                                                <li><a href="brain-surgery-in-India" title="">Brain Surgery</a></li>
+                                                <li><a href="brain-tumor-surgery-in-India" title="">Brain Surgery</a></li>
                                                 <li><a href="brain-tumor-surgery-in-India" title="">Brain Tumor Surgery</a></li>
                                                 <li><a href="headache-treatment-in-India" title="">Headache Treatment</a></li>
-                                                <li><a href="hydrocephalus-treatment-in-india">Hydrocephalus Treatment</a></li>
+                                                <li><a href="hydrocephalus">Hydrocephalus Treatment</a></li>
                                                 <li><a href="head-injury" title="">Head Injury Treatment</a></li>
                                             </ul>
 
@@ -273,8 +273,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <li><a href="scoliosis-treatment-in-India" title="">Scoliosis Treatment</a></li>
                                 <li><a href="spinal-stenosis-surgery-in-India" title="">Spinal Stenosis Surgery</a></li>
                                 <li><a href="spinal-tuberculosis-treatment-in-india">Spinal Tuberculosis Treatment</a></li>
-                                <li><a href="endoscopic-removal-of-spinal-tumors-treatment-in-india">Endoscopic Removal of Spinal Tumors</a></li>
-                                <li><a href="brachial-plexus-treatment-in-india">Brachial Plexus Treatment</a></li>
+                                <li><a href="endoscopic-spine-tumor-surgery-in-india">Endoscopic Removal of Spinal Tumors</a></li>
+                                <li><a href="brachial-plexus-treatment-in-india-new">Brachial Plexus Treatment</a></li>
                                 <li><a href="microvascular-decompression-surgery-in-india"> Microvascular Decompression Surgery</a></li>
                                 <li><a href="nerve-graft-surgery-in-india">Nerve Graft Surgery</a></li>
                                 
@@ -285,10 +285,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <ul class="mb-0 list-unstyled">
                                     <li><a href="blood-clot-brain-treatment-in-India" title="">Blood Clot Brain Treatment</a> </li>
                                                 <li><a href="brain-aneurysm-treatment-in-India" title="">Brain Aneurysm Treatment</a></li>
-                                                <li><a href="brain-surgery-in-India" title="">Brain Surgery</a></li>
+                                                <li><a href="brain-tumor-surgery-in-India" title="">Brain Surgery</a></li>
                                                 <li><a href="brain-tumor-surgery-in-India" title="">Brain Tumor Surgery</a></li>
                                                 <li><a href="headache-treatment-in-India" title="">Best Headache Treatment</a></li>
-                                                <li><a href="hydrocephalus-treatment-in-india">Hydrocephalus Treatment</a></li>
+                                                <li><a href="hydrocephalus">Hydrocephalus Treatment</a></li>
                                                 <li><a href="head-injury" title="">Head Injury Treatment</a></li>
                                             </ul>
                          </li>

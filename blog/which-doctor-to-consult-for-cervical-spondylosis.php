@@ -8,10 +8,10 @@
              Internal links in this page are therefore absolute (start with /). -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Confused which doctor to see for cervical spondylosis? Learn when to consult a GP, neurosurgeon, orthopaedic spine surgeon, physiatrist or pain specialist." />
+        <meta name="description" content="See a general physician first for neck stiffness. See a neurosurgeon or spine surgeon if you have arm numbness, weakness or balance trouble. Full guide." />
         <meta name="keywords" content="which doctor for cervical spondylosis, cervical spondylosis specialist, neurosurgeon vs orthopaedic spine surgeon, neck pain doctor, cervical spondylosis treatment India, spine specialist, Dr Arun Saroha, physiatrist neck pain, cervical radiculopathy doctor, cervical myelopathy" />
 
-        <title>Which Doctor to Consult for Cervical Spondylosis | Dr. Saroha</title>
+        <title>Cervical Spondylosis or Neck Pain: Which Doctor to Consult</title>
         <link rel="canonical" href="https://spineandbrainindia.com/blog/which-doctor-to-consult-for-cervical-spondylosis/" />
 
 <meta name="geo.region" content="IN" />
@@ -22,11 +22,11 @@
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/which-doctor-to-consult-for-cervical-spondylosis/" />
-<meta property="og:title" content="Which Doctor to Consult for Cervical Spondylosis | Dr. Saroha" />
-<meta property="og:description" content="Confused which doctor to see for cervical spondylosis? Learn when to consult a GP, neurosurgeon, orthopaedic spine surgeon, physiatrist or pain specialist." />
+<meta property="og:title" content="Cervical Spondylosis or Neck Pain: Which Doctor to Consult" />
+<meta property="og:description" content="See a general physician first for neck stiffness. See a neurosurgeon or spine surgeon if you have arm numbness, weakness or balance trouble. Full guide." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Cervical%20Spine.webp" />
 <meta property="article:published_time" content="2026-07-10" />
-<meta property="article:modified_time" content="2026-07-10" />
+<meta property="article:modified_time" content="2026-12-22" />
 
 <script type="application/ld+json">
 {
@@ -59,11 +59,11 @@
             "@type": "MedicalWebPage",
             "@id": "https://spineandbrainindia.com/blog/which-doctor-to-consult-for-cervical-spondylosis/#article",
             "headline": "Which Doctor Should You Consult for Cervical Spondylosis?",
-            "description": "Confused which doctor to see for cervical spondylosis? Learn when to consult a GP, neurosurgeon, orthopaedic spine surgeon, physiatrist or pain specialist.",
+            "description": "See a general physician first for neck stiffness. See a neurosurgeon or spine surgeon if you have arm numbness, weakness or balance trouble. Full guide.",
             "inLanguage": "en",
             "url": "https://spineandbrainindia.com/blog/which-doctor-to-consult-for-cervical-spondylosis/",
             "datePublished": "2026-07-10",
-            "dateModified": "2026-07-10",
+            "dateModified": "2026-12-22",
             "image": "https://spineandbrainindia.com/assets/img/services/Cervical%20Spine.webp",
             "author": {
                 "@type": "Physician",
@@ -96,6 +96,14 @@
         {
             "@type": "FAQPage",
             "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "For spondylitis, which doctor should I consult?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "For neck or back wear and tear (spondylosis), start with a general physician and see a neurosurgeon or orthopaedic spine surgeon if pain or numbness spreads into an arm or leg. For ankylosing spondylitis, which causes long morning stiffness, see a rheumatologist."
+                    }
+                },
                 {
                     "@type": "Question",
                     "name": "Should I see an orthopaedic surgeon or a neurosurgeon for cervical spondylosis?",
@@ -221,6 +229,7 @@
                                         <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expert insight: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
 
                                         <div class="lead">
+                                            <p><strong>Short answer:</strong> For neck pain and stiffness from cervical spondylosis, see a general physician first. If pain, tingling or numbness runs into your arm, see a spine specialist: a neurosurgeon or an orthopaedic spine surgeon. Weak or clumsy hands, trouble walking, or loss of bladder control need a neurosurgeon the same day. For back spondylitis with long morning stiffness, see a rheumatologist.</p>
                                             <p>If you have been living with a stiff, aching neck, an unexplained tingling in your arm, or an MRI report that mentions <em>cervical spondylosis</em>, one very practical question usually follows: which doctor should you actually see? Should you start with your family physician, book an orthopaedic surgeon, look for a neurosurgeon, or try a physiotherapist first? The choices can feel confusing, and choosing the wrong door can mean weeks of delay.</p>
                                             <p>The reassuring news is that most cervical spondylosis is a gradual, age-related wear-and-tear change in the neck bones, discs and joints, and the majority of people improve with simple, non-surgical care. But a smaller number develop nerve-root or spinal-cord involvement, and for them, seeing the right specialist early can protect long-term function. This guide explains, in plain language, what each type of doctor does, the order in which to consult them, and the <strong>red-flag symptoms</strong> that mean you should go straight to a spine specialist or neurosurgeon.</p>
                                         </div>
@@ -233,6 +242,9 @@
                                             <li><strong>Nerve-root compression (cervical radiculopathy):</strong> a pinched nerve causes pain, tingling, numbness or weakness that shoots from the neck into a shoulder, arm or specific fingers.</li>
                                             <li><strong>Spinal-cord compression (cervical myelopathy):</strong> pressure on the spinal cord itself, which can cause clumsy hands, balance and walking difficulty, and, in advanced cases, bladder or bowel changes. This is the most serious pattern and needs prompt specialist review.</li>
                                         </ul>
+                                        <h2>Spondylitis or spondylosis: does the doctor change?</h2>
+                                        <p>Yes. Many people in India say "spondylitis" when the report says spondylosis. Spondylosis is wear and tear, and the doctors on this page treat it. Ankylosing spondylitis is different. It is an inflammatory disease that often starts before 45, with back stiffness that is worst in the morning and eases as you move. A rheumatologist treats that. If you are not sure which one you have, a physician can sort it out with an examination, blood tests and scans.</p>
+                                        <p>If the neck is the problem and your scan shows a pressed nerve, read about <a href="/cervical-spine-surgery-in-India">cervical spine surgery</a> and <a href="/degenerative-disc-disease-treatment-in-India">degenerative disc disease</a>. The <a href="https://www.nhs.uk/conditions/cervical-spondylosis/" target="_blank" rel="noopener">NHS guide to cervical spondylosis</a> also lists when to get help.</p>
                                         <h2>Start with a general physician or family doctor</h2>
                                         <p>For most people, the sensible first point of contact is a general physician (GP), family doctor or general practitioner. Ordinary neck pain and stiffness rarely needs a surgeon on day one, and a good GP can assess you, rule out other causes, start you on simple treatment and, importantly, decide whether you need a specialist referral.</p>
                                         <p>A general physician is well placed to handle the early, uncomplicated stage and to act as a gatekeeper who points you toward the right expert if things do not settle.</p>
@@ -358,6 +370,16 @@
                         <div class="accordion">
                             <div style="border-bottom: 3px solid #2f94e1;">
                                 <h2 class="mb-0 text-color3">Frequently Asked Questions</h2>
+                            </div>
+
+                            <div class="accordion__item">
+                                <button class="accordion__btn">
+                                    <span class="accordion__caption"><i class="far fa-lightbulb"></i>For spondylitis, which doctor should I consult?</span>
+                                    <span class="accordion__icon"><i class="fa fa-plus"></i></span>
+                                </button>
+                                <div class="accordion__content">
+                                    <p>For neck or back wear and tear (spondylosis), start with a general physician and see a neurosurgeon or orthopaedic spine surgeon if pain or numbness spreads into an arm or leg. For ankylosing spondylitis, which causes long morning stiffness, see a rheumatologist.</p>
+                                </div>
                             </div>
 
                             <div class="accordion__item">

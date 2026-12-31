@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-        <title>Degenerative Disc Disease Treatment in Goa | Degenerative Disc Treatment </title>
+        <title>Degenerative Disc Disease Treatment in Goa | Dr. Arun Saroha</title>
         
         <meta name="description" content="Degenerative disc disease care for patients from Goa: exercise, medicines, injections and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
         
@@ -422,7 +422,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/degenerative-disc-disease-treatment-in-goa" />
-<meta property="og:title" content="Degenerative Disc Disease Treatment in Goa | Degenerative Disc Treatment" />
+<meta property="og:title" content="Degenerative Disc Disease Treatment in Goa | Dr. Arun Saroha" />
 <meta property="og:description" content="Degenerative disc disease care for patients from Goa: exercise, medicines, injections and when surgery is discussed, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -693,7 +693,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -40px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -40px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>

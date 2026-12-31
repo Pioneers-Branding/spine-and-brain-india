@@ -26,7 +26,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="About Dr. Arun Saroha | Best Neurosurgeon & Spine Surgeon in India" />
-<meta name="twitter:description" content="India's leading neurosurgeon with 26+ years of experience & 9000+ successful surgeries at Max Hospital." />
+<meta name="twitter:description" content="India&#39;s leading neurosurgeon with 26+ years of experience & 9000+ successful surgeries at Max Hospital." />
 <meta name="twitter:image" content="https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp" />
 
 <!-- Geo Tags -->
@@ -197,7 +197,7 @@
       "name": "How many surgeries has Dr. Arun Saroha performed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha has successfully performed over 9,000 spine and brain surgeries throughout his 26+ year career, maintaining a 100% patient satisfaction rate."
+        "text": "Dr. Arun Saroha has successfully performed over 9,000 spine and brain surgeries throughout his 26+ year career."
       }
     },
     {
@@ -1058,6 +1058,7 @@
                 <div style="margin-top: 40px;">
                     <img class="img-fluid w-100" src="assets/img/about/dr-arun collage_11zon.webp" alt="Dr. Arun Saroha performing neurosurgery at Max Hospital" style="border-radius: 16px; box-shadow: 0 20px 50px rgba(0,0,0,0.1);">
                 </div>
+                <img class="img-fluid w-100" src="assets/images/dr-arun-saroha-reading-spine-mri.webp" alt="Dr. Arun Saroha reading a spine MRI film" width="900" height="650" loading="lazy" style="border-radius: 16px; margin-top: 24px; height: auto;">
                 <div class="bio-highlights">
                     <div class="bio-highlight-item">
                         <i class="fas fa-check-circle"></i>
@@ -1266,7 +1267,7 @@
                 <div class="why-icon"><i class="fas fa-star"></i></div>
                 <div>
                     <h4>4.9/5 Rating from 1,045+ Patients</h4>
-                    <p>Exceptional patient reviews and a 100% satisfaction rate reflecting the quality of care, surgical outcomes, and patient experience at Spine and Brain India.</p>
+                    <p>Patient reviews of the quality of care, surgical outcomes, and patient experience at Spine and Brain India.</p>
                 </div>
             </div>
         </div>
@@ -1405,7 +1406,7 @@
                     <span class="faq-toggle"><i class="fas fa-plus"></i></span>
                 </button>
                 <div class="faq-answer">
-                    <p>Dr. Arun Saroha has successfully performed over 9,000 spine and brain surgeries throughout his 26+ year career, maintaining a 100% patient satisfaction rate and a 4.9/5 rating based on 1,045+ patient reviews.</p>
+                    <p>Dr. Arun Saroha has successfully performed over 9,000 spine and brain surgeries throughout his 26+ year career, and has a 4.9/5 rating based on 1,045+ patient reviews.</p>
                 </div>
             </div>
             <div class="faq-item">

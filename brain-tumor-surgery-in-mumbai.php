@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Brain Tumor Surgery in Mumbai | Expert Neurosurgeon Dr. Arun Saroha</title>
+<title>Brain Tumor Surgery in Mumbai | Dr. Arun Saroha</title>
 
 <meta name="description" content="Brain tumor surgery for patients from Mumbai: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
@@ -241,14 +241,14 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-mumbai" />
-<meta property="og:title" content="Brain Tumor Surgery in Mumbai | Expert Neurosurgeon Dr. Arun Saroha" />
+<meta property="og:title" content="Brain Tumor Surgery in Mumbai | Dr. Arun Saroha" />
 <meta property="og:description" content="Brain tumor surgery for patients from Mumbai: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Brain Tumor Surgery in Mumbai | Dr. Arun Saroha" />
-<meta name="twitter:description" content="Expert brain tumor surgery for Mumbai patients by Dr. Arun Saroha. 1000+ surgeries. 85-95% success rate. Affordable treatment at Max Hospital, Delhi NCR." />
+<meta name="twitter:description" content="Expert brain tumor surgery for Mumbai patients by Dr. Arun Saroha. 1000+ surgeries. Affordable treatment at Max Hospital, Delhi NCR." />
 
 <script type="application/ld+json">
 {
@@ -371,7 +371,7 @@
           "name": "What is Dr. Arun Saroha's success rate for brain tumor surgery?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dr. Arun Saroha has performed over 1000 successful brain tumor surgeries with success rates of 85-95% depending on tumor type. Meningioma removal achieves 90-95% success, pituitary adenoma surgery exceeds 90%, and acoustic neuroma surgery achieves 95%+ success. He uses advanced neuronavigation, intraoperative MRI, and fluorescence-guided surgery for maximum precision."
+            "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
           }
         }
       ]
@@ -437,7 +437,7 @@
                                         <h2 class="mb-0">Why Mumbai Patients Choose Dr. Arun Saroha for Brain Tumor Surgery</h2>
                                         <p class="mb-0">If you or a loved one in Mumbai has been diagnosed with a brain tumor, finding the right neurosurgeon is one of the most critical decisions you will face. While Mumbai is home to several reputed hospitals, an increasing number of patients from the city are choosing to travel to Delhi NCR for <strong>brain tumor surgery</strong> under the expert care of <strong>Dr. Arun Saroha</strong> at <strong>Max Super Speciality Hospital</strong>. The reason is simple: Dr. Saroha offers a rare combination of exceptional surgical expertise, cutting-edge technology, proven outcomes, and significantly lower treatment costs compared to premium Mumbai hospitals.</p>
 
-                                        <p class="mb-0">With over <strong>26 years of neurosurgical experience</strong> and more than <strong>1,000 successful brain tumor surgeries</strong>, Dr. Arun Saroha is one of India's most trusted neurosurgeons. He specializes in all types of brain tumors &mdash; from common meningiomas and pituitary adenomas to complex glioblastomas and skull base tumors. His approach combines advanced microsurgical techniques with state-of-the-art technology including neuronavigation, intraoperative monitoring, and fluorescence-guided surgery to achieve the best possible outcomes for every patient.</p>
+                                        <p class="mb-0">With over <strong>26 years of neurosurgical experience</strong> and more than <strong>1,000 successful brain tumor surgeries</strong>, Dr. Arun Saroha is an experienced neurosurgeon. He specializes in all types of brain tumors &mdash; from common meningiomas and pituitary adenomas to complex glioblastomas and skull base tumors. His approach combines advanced microsurgical techniques with state-of-the-art technology including neuronavigation, intraoperative monitoring, and fluorescence-guided surgery to achieve the best possible outcomes for every patient.</p>
 
                                         <p class="mb-0">For <strong>Mumbai patients seeking brain tumor treatment</strong>, the journey to Max Hospital Delhi NCR is straightforward. A short 1.5-2 hour flight connects Mumbai to Delhi, and Dr. Saroha's dedicated patient coordination team handles everything from airport pickup to hospital admission, making the process seamless and stress-free. Many Mumbai patients have found that the combination of superior surgical outcomes and substantial cost savings more than justifies the short trip to Delhi NCR.</p>
 
@@ -446,7 +446,7 @@
                                         <p class="mb-0">Mumbai has reputed hospitals, but here is why hundreds of patients from the city choose Dr. Arun Saroha at Max Hospital Delhi NCR for their <strong>brain tumor surgery</strong>:</p>
 
                                         <h3 class="mb-0 mt-4">Unmatched Surgical Expertise</h3>
-                                        <p class="mb-0">Dr. Arun Saroha brings over two decades of focused neurosurgical experience to every case. Having performed <strong>1,000+ brain tumor surgeries</strong>, he has encountered and successfully treated virtually every type and complexity of brain tumor. His success rates of <strong>85-95%</strong> across different tumor types are among the highest in the country. He is specially trained in awake craniotomy for tumors near critical speech and motor areas, ensuring maximum tumor removal while preserving neurological function.</p>
+                                        <p class="mb-0">Dr. Arun Saroha brings over two decades of focused neurosurgical experience to every case. Having performed <strong>1,000+ brain tumor surgeries</strong>, he has encountered and successfully treated virtually every type and complexity of brain tumor. He is specially trained in awake craniotomy for tumors near critical speech and motor areas, ensuring maximum tumor removal while preserving neurological function.</p>
 
                                         <h3 class="mb-0 mt-4">Advanced Technology at Max Hospital</h3>
                                         <p class="mb-0">Max Super Speciality Hospital is equipped with the latest neurosurgical technology that enables Dr. Saroha to perform highly precise, minimally invasive procedures. This includes <strong>neuronavigation systems</strong> for real-time 3D brain mapping, <strong>intraoperative neurophysiological monitoring</strong> to protect critical brain functions during surgery, high-powered surgical microscopes with fluorescence capability for enhanced tumor visualization, and advanced ICU facilities with round-the-clock neurocritical care. This technological edge translates into safer surgeries, more complete tumor removal, and better recovery outcomes for patients.</p>
@@ -465,7 +465,7 @@
                                         <p class="mb-0"><strong>Craniotomy</strong> is the most established surgical approach for brain tumor removal. It involves creating a temporary opening in the skull to access and remove the tumor under direct visualization. Dr. Saroha uses high-powered surgical microscopes for precise tumor removal while protecting surrounding healthy brain tissue. This technique is ideal for large, accessible tumors on or near the brain surface. <strong>Awake craniotomy</strong> is performed for tumors located near speech, motor, or sensory areas &mdash; the patient remains conscious during surgery so the surgeon can map and protect critical brain functions in real time. Hospital stay is typically 5-7 days with initial recovery of 4-6 weeks. Craniotomy cost at Max Hospital ranges from <strong>&#8377;2,50,000 to &#8377;4,50,000</strong>.</p>
 
                                         <h3 class="mb-0 mt-4">Minimally Invasive Endoscopic Surgery</h3>
-                                        <p class="mb-0"><strong>Endoscopic brain surgery</strong> uses a thin, flexible tube with a camera inserted through small skull openings or natural passages like the nasal cavity. This approach is particularly effective for <strong>pituitary adenomas</strong> (transsphenoidal approach), colloid cysts, and intraventricular tumors. The benefits for Mumbai patients include significantly reduced surgical trauma, minimal blood loss, shorter hospital stays of just 2-4 days, faster recovery in 2-3 weeks, virtually no visible scarring, and lower infection risk. Dr. Saroha has extensive experience in endoscopic pituitary surgery with success rates exceeding 90%. Endoscopic surgery cost ranges from <strong>&#8377;2,40,000 to &#8377;4,00,000</strong>.</p>
+                                        <p class="mb-0"><strong>Endoscopic brain surgery</strong> uses a thin, flexible tube with a camera inserted through small skull openings or natural passages like the nasal cavity. This approach is particularly effective for <strong>pituitary adenomas</strong> (transsphenoidal approach), colloid cysts, and intraventricular tumors. The benefits for Mumbai patients include significantly reduced surgical trauma, minimal blood loss, shorter hospital stays of just 2-4 days, faster recovery in 2-3 weeks, virtually no visible scarring, and lower infection risk. Dr. Saroha has extensive experience in endoscopic pituitary surgery. Endoscopic surgery cost ranges from <strong>&#8377;2,40,000 to &#8377;4,00,000</strong>.</p>
 
                                         <h3 class="mb-0 mt-4">Stereotactic Navigation Surgery</h3>
                                         <p class="mb-0"><strong>Stereotactic surgery</strong> combines advanced 3D imaging with computer-guided <strong>neuronavigation</strong> to locate the tumor with sub-millimeter accuracy. This GPS-like technology creates a real-time 3D map of the brain, allowing Dr. Saroha to plan the safest surgical path and achieve maximum tumor removal while avoiding critical structures. Stereotactic techniques are especially valuable for deep-seated tumors, small tumors, and tumors near vital brain areas. This technology is used as part of both craniotomy and minimally invasive approaches and is available at Max Hospital for all complex brain tumor cases.</p>
@@ -551,10 +551,10 @@
 
                                         <!-- WHY CHOOSE DR. SAROHA -->
                                         <h2 class="mb-0" style="margin-top:30px;">Why Choose Dr. Arun Saroha for Brain Tumor Surgery</h2>
-                                        <p class="mb-0">Dr. Arun Saroha is among the most experienced and trusted neurosurgeons in India. Here is what sets him apart as the preferred choice for <strong>brain tumor surgery</strong> among Mumbai patients:</p>
+                                        <p class="mb-0">Here is what Mumbai patients should know about Dr. Arun Saroha and <strong>brain tumor surgery</strong>:</p>
                                         <ul class="mb-0">
                                             <li><strong>26+ Years of Neurosurgical Experience:</strong> Dr. Saroha has dedicated over two decades to neurosurgery, building deep expertise in brain tumor removal across all tumor types and complexities. His extensive experience allows him to handle even the most challenging cases with confidence and precision.</li>
-                                            <li><strong>1,000+ Successful Brain Tumor Surgeries:</strong> With over a thousand brain tumor surgeries to his name, Dr. Saroha has an exceptional track record. His consistent success rates of 85-95% across meningiomas, gliomas, pituitary tumors, acoustic neuromas, and metastatic tumors reflect his surgical mastery.</li>
+                                            <li><strong>1,000+ Successful Brain Tumor Surgeries:</strong> With over a thousand brain tumor surgeries to his name, Dr. Saroha treats meningiomas, gliomas, pituitary tumors, acoustic neuromas and metastatic tumors.</li>
                                             <li><strong>Chief Neurosurgeon at Max Hospital:</strong> As the lead neurosurgeon at Max Super Speciality Hospital, one of India's premier healthcare institutions, Dr. Saroha has access to the most advanced neurosurgical infrastructure, a dedicated neuro-ICU, and a highly skilled support team.</li>
                                             <li><strong>Pioneer in Minimally Invasive Techniques:</strong> Dr. Saroha is a recognized expert in minimally invasive neurosurgery, including endoscopic transsphenoidal surgery for pituitary tumors and neuroendoscopic procedures for intraventricular tumors, offering patients faster recovery and reduced surgical trauma.</li>
                                             <li><strong>Comprehensive Multimodal Approach:</strong> For malignant tumors like glioblastoma, Dr. Saroha coordinates with oncologists and radiation specialists to deliver a comprehensive treatment plan combining surgery, radiation therapy, and chemotherapy for the best possible outcomes.</li>
@@ -571,7 +571,7 @@
                                         <p class="mb-0">Dr. Arun Saroha also provides expert treatment for related neurological conditions:</p>
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive guide to brain tumor treatment across India</li>
-                                            <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; complete neurosurgical services for all brain conditions</li>
+                                            <li><a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; complete neurosurgical services for all brain conditions</li>
                                             <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients trust Dr. Arun Saroha</li>
                                             <li><a href="brain-aneurysm-treatment-in-India" title="Brain Aneurysm Treatment in India">Brain Aneurysm Treatment</a> &mdash; microsurgical clipping and endovascular coiling</li>
                                         </ul>
@@ -686,9 +686,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Dr. Arun Saroha's brain tumor surgery success rates</span> range from 85-95% depending on the tumor type and complexity. Specific success rates include: meningioma removal at 90-95% complete resection, pituitary adenoma surgery exceeding 90% success with endoscopic techniques, acoustic neuroma surgery at 95%+ with facial nerve preservation, and glioblastoma maximal safe resection achieving outcomes comparable to the best international centers. Dr. Saroha uses advanced neuronavigation, intraoperative neurophysiological monitoring, and fluorescence-guided surgery (5-ALA) to maximize the extent of tumor removal while preserving critical brain functions. With over 1,000 successful brain tumor surgeries, his experience across all tumor types gives Mumbai patients confidence that they are receiving care from one of India's most accomplished neurosurgeons.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
 

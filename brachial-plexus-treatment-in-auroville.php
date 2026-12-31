@@ -7,7 +7,7 @@
         
 <title>Brachial Plexus Treatment in Auroville | Dr. Arun Saroha</title>
 
-<meta name="description" content="Brachial plexus injury care for patients from Auroville: why timing matters, nerve tests and repair options, with Dr. Arun Saroha, neurosurgeon." />
+<meta name="description" content="Need brachial plexus treatment in Auroville? Dr. Arun Saroha offers advanced nerve surgery to restore arm function." />
         
 <meta name="keywords" content="" />
 <link rel="canonical" href="https://spineandbrainindia.com/brachial-plexus-treatment-in-auroville" />
@@ -347,14 +347,14 @@
 
 <!-- Unified SEO Schema and Tags -->
 <meta name="geo.region" content="IN" />
-<meta name="geo.placename" content="Auroville" />
+<meta name="geo.placename" content="India New" />
 <meta name="geo.position" content="20.5937;78.9629" />
 <meta name="ICBM" content="20.5937, 78.9629" />
 
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://spineandbrainindia.com/brachial-plexus-treatment-in-auroville" />
+<meta property="og:url" content="https://spineandbrainindia.com/brachial-plexus-treatment-in-india-new" />
 <meta property="og:title" content="Brachial Plexus Treatment in Auroville | Dr. Arun Saroha" />
-<meta property="og:description" content="Brachial plexus injury care for patients from Auroville: why timing matters, nerve tests and repair options, with Dr. Arun Saroha, neurosurgeon." />
+<meta property="og:description" content="Need brachial plexus treatment in Auroville? Dr. Arun Saroha offers advanced nerve surgery to restore arm function." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -366,22 +366,22 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a leading neurosurgeon in Auroville with over 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Auroville",
+        "addressLocality": "India New",
         "addressCountry": "IN"
       }
     },
     {
       "@type": "MedicalClinic",
-      "name": "Spine and Brain India - Auroville",
-      "url": "https://spineandbrainindia.com/brachial-plexus-treatment-in-auroville",
+      "name": "Spine and Brain Auroville - India New",
+      "url": "https://spineandbrainindia.com/brachial-plexus-treatment-in-india-new",
       "image": "https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Auroville",
+        "addressLocality": "India New",
         "addressCountry": "IN"
       },
       "geo": {
@@ -494,7 +494,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -672,33 +672,13 @@
             </section>
 
 
-<section class="locations-area pt-50 pb-50" style="background-color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-    <div class="container">
-        <div class="d-flex justify-content-between align-items-center mb-4" style="border-bottom: 1px solid #1e293b; padding-bottom: 15px; flex-wrap: wrap; gap: 15px;">
-            <h3 class="mb-0 text-white" style="font-size: 20px; font-weight: 600; display: flex; align-items: center; gap: 10px;">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Leading Districts in Puducherry
-            </h3>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 15px 20px;">
-            <a href="brachial-plexus-treatment-in-pondicherry.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Brachial Plexus Treatment in Pondicherry
-            </a>
-            <a href="brachial-plexus-treatment-in-auroville.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                Brachial Plexus Treatment in Auroville
-            </a>
-        </div>
-    </div>
-</section>
 <!-- SBI YouTube Videos Section -->
 <section class="sbi-vid" aria-label="Videos by Dr. Arun Saroha">
   <div class="sbi-vid-wrap">
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
-      <h2>Brachial Plexus Treatment in Auroville: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on nerve conditions and spine care for patients in Auroville and across India.</p>
+      <h2>Brachial Plexus Treatment in Auroville New: Watch Expert Videos</h2>
+      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on nerve conditions and spine care for patients in Auroville New and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">
@@ -724,4 +704,24 @@
 </section>
 <!-- End SBI YouTube Videos Section -->
 
+<section class="locations-area pt-50 pb-50" style="background-color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4" style="border-bottom: 1px solid #1e293b; padding-bottom: 15px; flex-wrap: wrap; gap: 15px;">
+            <h3 class="mb-0 text-white" style="font-size: 20px; font-weight: 600; display: flex; align-items: center; gap: 10px;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Leading Districts in Puducherry
+            </h3>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 15px 20px;">
+            <a href="brachial-plexus-treatment-in-pondicherry.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Brachial Plexus Treatment in Pondicherry
+            </a>
+            <a href="brachial-plexus-treatment-in-auroville.php" style="color: #94a3b8; text-decoration: none; font-size: 14px; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s;" onmouseover="this.style.color='#60a5fa'" onmouseout="this.style.color='#94a3b8'">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Brachial Plexus Treatment in Auroville
+            </a>
+        </div>
+    </div>
+</section>
 <?php include 'footer.php';?>

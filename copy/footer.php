@@ -220,6 +220,7 @@ function googleTranslateElementInit() {
 </script>-->
 <!--- Popupular JS Tag --->
 
-    </body>
+    <script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlsp5f000hojgqk58rk3xq" data-forms="direct" data-wa="917860000705" async></script><!-- bp-site-capture -->
+</body>
 
 </html>

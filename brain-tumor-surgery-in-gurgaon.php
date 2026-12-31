@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Brain Tumor Surgery in Gurgaon | Dr. Arun Saroha | Max Hospital Sushant Lok</title>
+<title>Brain Tumor Surgery in Gurgaon | Dr. Arun Saroha</title>
 
 <meta name="description" content="Brain tumor surgery for patients from Gurgaon: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
@@ -243,7 +243,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-gurgaon" />
-<meta property="og:title" content="Brain Tumor Surgery in Gurgaon | Dr. Arun Saroha | Max Hospital Sushant Lok" />
+<meta property="og:title" content="Brain Tumor Surgery in Gurgaon | Dr. Arun Saroha" />
 <meta property="og:description" content="Brain tumor surgery for patients from Gurgaon: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
@@ -318,7 +318,7 @@
           "name": "Which is the best hospital for brain tumor surgery in Gurgaon?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Max Super Speciality Hospital, Sushant Lok, Gurgaon is widely regarded as the best hospital for brain tumor surgery in Gurgaon. It is NABH and JCI accredited, equipped with advanced neuronavigation systems, intraoperative MRI, dedicated neuro-ICU, and led by Dr. Arun Saroha, one of India's most experienced neurosurgeons with 1000+ successful brain surgeries."
+            "text": "Max Super Speciality Hospital, Sushant Lok, Gurgaon is widely regarded as the best hospital for brain tumor surgery in Gurgaon. It is NABH and JCI accredited, equipped with advanced neuronavigation systems, intraoperative MRI, dedicated neuro-ICU, and led by Dr. Arun Saroha, an experienced neurosurgeon with 1000+ successful brain surgeries."
           }
         },
         {
@@ -400,7 +400,7 @@
                                         <h2 class="mb-0">Why Gurgaon Is a Leading Destination for Brain Tumor Surgery</h2>
                                         <p class="mb-0">Gurgaon (Gurugram) has emerged as one of India's foremost healthcare destinations, attracting patients from across the country and the world for advanced medical treatments. As the corporate headquarters of several leading hospital chains, Gurgaon is home to some of the most technologically advanced medical facilities in Asia. For patients seeking <strong>brain tumor surgery in Gurgaon</strong>, the city offers a unique combination of world-class neurosurgical expertise, state-of-the-art hospital infrastructure, and excellent connectivity to Delhi and the international airport.</p>
 
-                                        <p class="mb-0">Among the premier healthcare institutions in Gurgaon, <strong>Max Super Speciality Hospital, Sushant Lok</strong> stands out as a center of excellence for neurosurgery. Under the leadership of <strong>Dr. Arun Saroha</strong>, Chief Neurosurgeon, the hospital's neurosurgery department has built an outstanding reputation for treating the most complex brain tumors with consistently high success rates. With over 1,000 successful brain surgeries and more than 26 years of neurosurgical experience, Dr. Saroha is widely recognized as the <strong>best brain tumor surgeon in Gurgaon</strong>.</p>
+                                        <p class="mb-0">Among the premier healthcare institutions in Gurgaon, <strong>Max Super Speciality Hospital, Sushant Lok</strong> stands out as a center of excellence for neurosurgery. Under the leadership of <strong>Dr. Arun Saroha</strong>, Chief Neurosurgeon, the hospital's neurosurgery department has built an outstanding reputation for treating the most complex brain tumors. With over 1,000 successful brain surgeries and more than 26 years of neurosurgical experience, Dr. Saroha is widely recognized as the <strong>best brain tumor surgeon in Gurgaon</strong>.</p>
 
                                         <p class="mb-0">Gurgaon's strategic location in the National Capital Region (NCR), just 30 km from Indira Gandhi International Airport, makes it easily accessible for patients from all over India and abroad. The city's excellent road and metro connectivity, combined with a wide range of accommodation options, ensures that patients and their families can focus entirely on treatment and recovery. Whether you are from Haryana, Rajasthan, Punjab, or any other part of India, choosing <strong>brain tumor treatment in Gurgaon</strong> means access to the best neurosurgical care available in the country.</p>
 
@@ -430,7 +430,7 @@
                                         <p class="mb-0"><strong>Craniotomy</strong> remains the gold standard for removing large, accessible brain tumors. Dr. Saroha performs both conventional and keyhole craniotomies at Max Hospital Gurgaon, using microscopic magnification and neuronavigation guidance for precise tumor removal. Awake craniotomy is available for tumors located near speech, motor, or sensory areas of the brain, allowing real-time functional testing during surgery to preserve critical brain functions. Recovery from craniotomy at Max Hospital Gurgaon typically involves 5-7 days of hospitalization followed by 4-6 weeks of initial home recovery.</p>
 
                                         <h3 class="mb-0" style="margin-top:20px;">Minimally Invasive Endoscopic Surgery</h3>
-                                        <p class="mb-0"><strong>Minimally invasive brain surgery</strong> at Max Hospital Sushant Lok uses advanced endoscopic technology to remove tumors through small openings or natural passages such as the nose. This approach is particularly effective for pituitary adenomas (transsphenoidal approach), colloid cysts, and intraventricular tumors. Patients benefit from significantly reduced surgical trauma, less blood loss, shorter hospital stays of 2-4 days, faster recovery within 2-3 weeks, and minimal visible scarring. Dr. Saroha has extensive experience in endoscopic neurosurgery with success rates exceeding 90% for pituitary tumor removal.</p>
+                                        <p class="mb-0"><strong>Minimally invasive brain surgery</strong> at Max Hospital Sushant Lok uses advanced endoscopic technology to remove tumors through small openings or natural passages such as the nose. This approach is particularly effective for pituitary adenomas (transsphenoidal approach), colloid cysts, and intraventricular tumors. Patients benefit from significantly reduced surgical trauma, less blood loss, shorter hospital stays of 2-4 days, faster recovery within 2-3 weeks, and minimal visible scarring. Dr. Saroha has extensive experience in endoscopic neurosurgery.</p>
 
                                         <h3 class="mb-0" style="margin-top:20px;">Stereotactic Neuronavigation Surgery</h3>
                                         <p class="mb-0"><strong>Stereotactic surgery</strong> at Max Hospital Gurgaon combines advanced 3D imaging with computer-guided neuronavigation to achieve sub-millimeter accuracy in tumor localization. This GPS-like technology creates a detailed real-time map of the patient's brain during surgery, allowing Dr. Saroha to plan the safest surgical corridor and maximize tumor removal while avoiding critical brain structures. Neuronavigation is used in virtually all complex tumor surgeries performed at Max Hospital Sushant Lok.</p>
@@ -454,7 +454,7 @@
                                                         </div>
                                                     </div>
                                                     <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
-                                                        <p>Dr. Arun Saroha is the <strong>best neurosurgeon in Gurgaon</strong> and one of the most experienced brain tumor surgeons in India. As Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok, he brings unmatched expertise in diagnosing and surgically treating even the most complex brain tumors. His primary practice is at Max Hospital Sushant Lok, Gurgaon, where he is available for consultations, surgeries, and emergency cases.</p>
+                                                        <p>Dr. Arun Saroha is the <strong>best neurosurgeon in Gurgaon</strong> and an experienced brain tumor surgeon in India. As Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok, he brings unmatched expertise in diagnosing and surgically treating even the most complex brain tumors. His primary practice is at Max Hospital Sushant Lok, Gurgaon, where he is available for consultations, surgeries, and emergency cases.</p>
 
                                                         <ul class="mb-0">
                                                             <li><strong>26+ Years of Neurosurgical Experience</strong> specializing in brain tumor surgery, with expertise across all tumor types including glioblastoma, meningioma, pituitary adenoma, and acoustic neuroma</li>
@@ -570,10 +570,10 @@
                                         <p class="mb-0">Dr. Arun Saroha also provides expert treatment for related neurological conditions at Max Hospital Sushant Lok, Gurgaon:</p>
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive overview of brain tumor treatment options across India</li>
-                                            <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; complete neurosurgical services for all brain conditions</li>
+                                            <li><a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; complete neurosurgical services for all brain conditions</li>
                                             <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients across Delhi NCR trust Dr. Arun Saroha</li>
                                             <li><a href="brain-aneurysm-treatment-in-India" title="Brain Aneurysm Treatment in India">Brain Aneurysm Treatment</a> &mdash; microsurgical clipping and endovascular coiling</li>
-                                            <li><a href="hydrocephalus-treatment-in-india" title="Hydrocephalus Treatment in India">Hydrocephalus Treatment</a> &mdash; VP shunt placement and endoscopic third ventriculostomy</li>
+                                            <li><a href="hydrocephalus" title="Hydrocephalus Treatment in India">Hydrocephalus Treatment</a> &mdash; VP shunt placement and endoscopic third ventriculostomy</li>
                                         </ul>
 
                                     </div>
@@ -627,7 +627,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    <span class="keyword-highlight">Dr. Arun Saroha</span> is widely recognized as the best neurosurgeon in Gurgaon. With over 26 years of neurosurgical experience and more than 1,000 successful brain surgeries, he serves as Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok. Dr. Saroha specializes in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology. He holds an MBBS, MS in General Surgery, and MCh in Neurosurgery from premier medical institutions, along with specialized fellowships in advanced neurosurgery. He is proficient in all modern surgical techniques including microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, and awake craniotomy. His patient-first approach, combined with consistently high success rates and low complication rates, has earned him the trust of patients from across India and abroad. Book a consultation at <strong>+91-7860000705</strong>.
+                    <span class="keyword-highlight">Dr. Arun Saroha</span> is widely recognized as the best neurosurgeon in Gurgaon. With over 26 years of neurosurgical experience and more than 1,000 successful brain surgeries, he serves as Chief Neurosurgeon at Max Super Speciality Hospital, Sushant Lok. Dr. Saroha specializes in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology. He holds an MBBS, MS in General Surgery, and MCh in Neurosurgery from premier medical institutions, along with specialized fellowships in advanced neurosurgery. He is proficient in all modern surgical techniques including microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, and awake craniotomy. His patient-first approach has earned him the trust of patients from across India and abroad. Book a consultation at <strong>+91-7860000705</strong>.
                 </div>
             </div>
         </div>
@@ -639,7 +639,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    Yes, <span class="keyword-highlight">Max Hospital Sushant Lok, Gurgaon</span> is an excellent choice for brain surgery. The hospital is NABH and JCI accredited, ensuring that it meets the highest national and international standards for patient care, safety, and clinical outcomes. Its neurosurgery department is equipped with state-of-the-art technology including advanced neuronavigation, high-powered surgical microscopes, intraoperative neurophysiological monitoring, 3T MRI, and a dedicated neuro-ICU with round-the-clock specialist monitoring. The department is led by Dr. Arun Saroha, one of India's most experienced neurosurgeons, who has performed over 1,000 successful brain surgeries. The hospital's multidisciplinary tumor board, comprehensive rehabilitation services, and dedicated patient coordination team make it a complete center for brain tumor care in Gurgaon.
+                    Yes, <span class="keyword-highlight">Max Hospital Sushant Lok, Gurgaon</span> is an excellent choice for brain surgery. The hospital is NABH and JCI accredited, ensuring that it meets the highest national and international standards for patient care, safety, and clinical outcomes. Its neurosurgery department is equipped with state-of-the-art technology including advanced neuronavigation, high-powered surgical microscopes, intraoperative neurophysiological monitoring, 3T MRI, and a dedicated neuro-ICU with round-the-clock specialist monitoring. The department is led by Dr. Arun Saroha, an experienced neurosurgeon, who has performed over 1,000 successful brain surgeries. The hospital's multidisciplinary tumor board, comprehensive rehabilitation services, and dedicated patient coordination team make it a complete center for brain tumor care in Gurgaon.
                 </div>
             </div>
         </div>
@@ -699,7 +699,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    Yes, <span class="keyword-highlight">Dr. Arun Saroha</span> at Max Hospital Sushant Lok, Gurgaon regularly provides expert second opinions for brain tumor cases. If you have been diagnosed with a brain tumor elsewhere and want a second opinion from one of India's most experienced neurosurgeons, you can: visit in person for a consultation at Max Hospital Gurgaon, or send your MRI scans, CT reports, biopsy results, and medical history via email at drarunsaroha@gmail.com or WhatsApp at +91-7860000705 for a remote review. Telemedicine video consultations are also available for patients who cannot travel to Gurgaon immediately. Dr. Saroha's multidisciplinary tumor board reviews complex cases to provide a comprehensive second opinion covering diagnosis confirmation, recommended treatment approach, surgical plan, and expected outcomes. Getting a second opinion is always recommended before undergoing major brain surgery.
+                    Yes, <span class="keyword-highlight">Dr. Arun Saroha</span> at Max Hospital Sushant Lok, Gurgaon regularly provides expert second opinions for brain tumor cases. If you have been diagnosed with a brain tumor elsewhere and want a second opinion from an experienced neurosurgeon, you can: visit in person for a consultation at Max Hospital Gurgaon, or send your MRI scans, CT reports, biopsy results, and medical history via email at drarunsaroha@gmail.com or WhatsApp at +91-7860000705 for a remote review. Telemedicine video consultations are also available for patients who cannot travel to Gurgaon immediately. Dr. Saroha's multidisciplinary tumor board reviews complex cases to provide a comprehensive second opinion covering diagnosis confirmation, recommended treatment approach, surgical plan, and expected outcomes. Getting a second opinion is always recommended before undergoing major brain surgery.
                 </div>
             </div>
         </div>

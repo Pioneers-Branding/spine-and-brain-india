@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>CyberKnife vs Gamma Knife vs Surgery | Brain Tumor Treatment Comparison</title>
+<title>CyberKnife vs Gamma Knife vs Surgery | Dr. Arun Saroha</title>
 
 <meta name="description" content="Compare CyberKnife, Gamma Knife &amp; open brain surgery for brain tumors. Expert guidance by Dr. Arun Saroha." />
 
@@ -241,7 +241,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/cyberknife-vs-gamma-knife-vs-surgery" />
-<meta property="og:title" content="CyberKnife vs Gamma Knife vs Surgery | Brain Tumor Treatment Comparison" />
+<meta property="og:title" content="CyberKnife vs Gamma Knife vs Surgery | Dr. Arun Saroha" />
 <meta property="og:description" content="Compare CyberKnife, Gamma Knife &amp; open brain surgery for brain tumors. Expert guidance by Dr. Arun Saroha." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
@@ -294,7 +294,7 @@
           "name": "What is the success rate of CyberKnife for brain tumors?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CyberKnife achieves tumor control rates of 85-95% for most brain tumors, comparable to Gamma Knife. For brain metastases, local control rates exceed 90%. For acoustic neuromas and meningiomas, tumor control rates are 93-97%. Results are typically measured as tumor stabilization or shrinkage over months to years, rather than immediate removal."
+            "text": "It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans."
           }
         },
         {
@@ -672,9 +672,7 @@
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">CyberKnife achieves tumor control rates of 85&ndash;95%</span> for most brain tumors, which is comparable to Gamma Knife outcomes. For brain metastases, local control rates exceed 90%. For benign tumors such as acoustic neuromas and meningiomas, tumor control rates range from 93&ndash;97%. It is important to understand that radiosurgery "success" is measured as tumor stabilisation or gradual shrinkage over months to years, rather than immediate physical removal. Follow-up MRI scans at 3, 6, and 12 months are used to monitor tumor response. Results may continue to improve over several years after treatment.
-                </div>
+                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
             </div>
         </div>
 

@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Brain Tumor Surgery in Bangalore | Expert Neurosurgeon Dr. Arun Saroha</title>
+<title>Brain Tumor Surgery in Bangalore | Dr. Arun Saroha</title>
 
 <meta name="description" content="Brain tumor surgery for patients from Bangalore: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 
@@ -241,14 +241,14 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-bangalore" />
-<meta property="og:title" content="Brain Tumor Surgery in Bangalore | Expert Neurosurgeon Dr. Arun Saroha" />
+<meta property="og:title" content="Brain Tumor Surgery in Bangalore | Dr. Arun Saroha" />
 <meta property="og:description" content="Brain tumor surgery for patients from Bangalore: scans, biopsy, the operation and follow-up, explained by Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Brain Tumor Surgery in Bangalore | Dr. Arun Saroha" />
-<meta name="twitter:description" content="Expert brain tumor surgery for Bangalore patients by Dr. Arun Saroha. 1000+ surgeries. 85-95% success rate. Affordable treatment at Max Hospital, Delhi NCR." />
+<meta name="twitter:description" content="Expert brain tumor surgery for Bangalore patients by Dr. Arun Saroha. 1000+ surgeries. Affordable treatment at Max Hospital, Delhi NCR." />
 
 <script type="application/ld+json">
 {
@@ -441,7 +441,7 @@
 
                                         <ul class="mb-0">
                                             <li><strong>Unparalleled Surgical Experience:</strong> With over 1,000 brain surgeries performed, Dr. Saroha brings a depth of experience that is critical for achieving optimal outcomes in complex tumor cases. His extensive case volume means he has encountered and successfully managed virtually every type of brain tumor, including rare and challenging presentations.</li>
-                                            <li><strong>85-95% Success Rate:</strong> Dr. Saroha maintains consistently high success rates across all tumor types. Meningioma removal achieves 90-95% complete resection, pituitary adenoma surgery exceeds 90% success, and acoustic neuroma surgery achieves 95%+ success with facial nerve preservation.</li>
+                                            <li><strong>Results depend on the tumor:</strong> The type, size and position all matter. Meningioma removal achieves 90-95% complete resection, pituitary adenoma surgery exceeds 90% success, and acoustic neuroma surgery achieves 95%+ success with facial nerve preservation.</li>
                                             <li><strong>State-of-the-Art Technology at Max Hospital:</strong> Max Super Speciality Hospital is equipped with the latest neurosurgical technology including intraoperative neuronavigation, high-powered surgical microscopes, intraoperative MRI capability, neurophysiological monitoring, and fluorescence-guided tumor resection. This technology enables maximum safe tumor removal while preserving critical brain function.</li>
                                             <li><strong>Minimally Invasive Expertise:</strong> Dr. Saroha is a pioneer in minimally invasive brain tumor surgery techniques, including endoscopic transsphenoidal surgery for pituitary tumors and keyhole craniotomy approaches. These techniques result in faster recovery, less pain, shorter hospital stays, and better cosmetic outcomes.</li>
                                             <li><strong>Comprehensive Multidisciplinary Care:</strong> At Max Hospital, patients benefit from a coordinated team of neuro-oncologists, radiation oncologists, neuropathologists, neuroradiologists, and rehabilitation specialists who collaborate to deliver the best possible treatment plan for each patient.</li>
@@ -457,7 +457,7 @@
                                         <p class="mb-0"><strong>Craniotomy</strong> is the most established and widely used approach for brain tumor removal. During this procedure, a section of the skull is temporarily removed to access the tumor directly. Dr. Saroha uses advanced neuronavigation systems to plan the smallest possible craniotomy window, minimizing disruption to healthy brain tissue. Awake craniotomy is employed for tumors located near critical speech or motor areas, allowing real-time functional monitoring during surgery. This technique is ideal for large or deep-seated tumors including glioblastoma, meningioma, and metastatic brain tumors. Recovery typically involves 5-7 days of hospitalization followed by 4-6 weeks of home recovery.</p>
 
                                         <h3 class="mb-0 mt-4">Endoscopic Brain Tumor Surgery</h3>
-                                        <p class="mb-0"><strong>Endoscopic surgery</strong> is a minimally invasive technique that uses a thin, flexible tube with a camera and surgical instruments to remove tumors through small openings. The most common application is <strong>endoscopic transsphenoidal surgery</strong> for pituitary adenomas, performed through the nasal passage with no external incision. This technique offers significant advantages including shorter hospital stays (2-4 days), minimal scarring, faster recovery (2-3 weeks), and reduced post-operative pain. Dr. Saroha has extensive experience in endoscopic pituitary surgery with success rates exceeding 90%.</p>
+                                        <p class="mb-0"><strong>Endoscopic surgery</strong> is a minimally invasive technique that uses a thin, flexible tube with a camera and surgical instruments to remove tumors through small openings. The most common application is <strong>endoscopic transsphenoidal surgery</strong> for pituitary adenomas, performed through the nasal passage with no external incision. This technique offers significant advantages including shorter hospital stays (2-4 days), minimal scarring, faster recovery (2-3 weeks), and reduced post-operative pain. Dr. Saroha has extensive experience in endoscopic pituitary surgery.</p>
 
                                         <h3 class="mb-0 mt-4">Stereotactic Surgery</h3>
                                         <p class="mb-0"><strong>Stereotactic surgery</strong> uses advanced 3D imaging and computer-guided technology to precisely target tumors deep within the brain. This technique is particularly useful for biopsies of deep-seated tumors that cannot be safely removed through open surgery, and for the precise placement of treatment devices. Stereotactic frames or frameless navigation systems guide the surgeon with millimeter accuracy. This approach minimizes damage to surrounding brain tissue and is often performed through a small burr hole rather than a full craniotomy, resulting in faster recovery times.</p>
@@ -564,7 +564,7 @@
                                         <p class="mb-0">Dr. Arun Saroha also provides expert treatment for related neurological conditions:</p>
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive information on brain tumor treatment options and outcomes</li>
-                                            <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; complete neurosurgical services for all brain conditions</li>
+                                            <li><a href="brain-tumor-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; complete neurosurgical services for all brain conditions</li>
                                             <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients across India trust Dr. Arun Saroha</li>
                                         </ul>
 

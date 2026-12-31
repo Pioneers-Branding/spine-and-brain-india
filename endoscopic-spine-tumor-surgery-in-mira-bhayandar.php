@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-<title>Endoscopic Spine Tumor Surgery in Mira Bhayandar | Dr. Arun Saroha</title>
+<title>Endoscopic Spine Tumor Surgery in Mira Bhayandar</title>
 
 <meta name="description" content="Endoscopic spine tumor surgery for patients from Mira Bhayandar: symptoms, MRI, how the operation is done and recovery, with Dr. Arun Saroha, neurosurgeon." />
         
@@ -419,7 +419,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/endoscopic-spine-tumor-surgery-in-mira-bhayandar" />
-<meta property="og:title" content="Endoscopic Spine Tumor Surgery in Mira Bhayandar | Dr. Arun Saroha" />
+<meta property="og:title" content="Endoscopic Spine Tumor Surgery in Mira Bhayandar" />
 <meta property="og:description" content="Endoscopic spine tumor surgery for patients from Mira Bhayandar: symptoms, MRI, how the operation is done and recovery, with Dr. Arun Saroha, neurosurgeon." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -560,7 +560,7 @@
                                         
                                         <!--<h3 class="mb-0 mt-3">Why Choose Dr. Arun Saroha for Spine Tumor Surgery in Mira Bhayandar?</h3>-->
                                         <!--<p class="mb-0">Dr. Arun Saroha is a highly regarded neurosurgeon with over two decades of experience specializing in complex spinal surgeries, including spine tumor surgery in Mira Bhayandar. He is renowned for his expertise in treating both benign and malignant spinal tumors using advanced techniques like endoscopic and minimally invasive spine surgeries, which ensure quicker recovery, reduced pain, and minimal scarring. Dr. Saroha leads a multidisciplinary team that works together to provide comprehensive care tailored to each patient’s needs.</p>-->
-                                        <!--<p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to ensure precision during surgery, making him one of the most trusted specialists in the field. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>-->
+                                        <!--<p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to help plan and guide the operation. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>-->
                                         
                                         <div class="container mt-4">
         <div class="service-header">
@@ -614,7 +614,7 @@
                 <div class="col-lg-5 col-md-12 mt-4 mt-lg-0">
                     <div class="card-body p-3 p-md-4 ">
                         <div>
-                            <img src="assets/images/resources2/drarundef_11zon.webp" alt="" class=" service-img" style="    margin-top: -100px;">
+                            <img src="assets/images/resources2/drarundef_11zon.webp" class=" service-img" style="    margin-top: -100px;" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon">
                         </div>
                     </div>
                 </div>
@@ -622,7 +622,7 @@
                     
                     <p>Dr. Arun Saroha is a highly regarded neurosurgeon with over two decades of experience specializing in complex spinal surgeries, including spine tumor surgery in Mira Bhayandar. He is renowned for his expertise in treating both benign and malignant spinal tumors using advanced techniques like endoscopic and minimally invasive spine surgeries, which ensure quicker recovery, reduced pain, and minimal scarring. Dr. Saroha leads a multidisciplinary team that works together to provide comprehensive care tailored to each patient’s needs.
                     </p>
-                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to ensure precision during surgery, making him one of the most trusted specialists in the field. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
+                    <p>He uses cutting-edge technologies like robotic navigation systems and intraoperative imaging to help plan and guide the operation. Choosing Dr. Arun Saroha for spine tumor surgery not only ensures access to world-class medical care but also personalized treatment plans that prioritize patient well-being and long-term recovery.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->

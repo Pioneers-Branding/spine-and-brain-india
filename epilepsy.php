@@ -5,7 +5,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-        <title>Best Epilepsy Treatment in India | Expert Neurosurgeon Dr. Arun Saroha</title>
+        <title>Best Epilepsy Treatment in India | Dr. Arun Saroha</title>
 
         <meta name="description" content="Expert epilepsy treatment by Dr. Arun Saroha. Advanced neurological care and surgical options for seizure control. 26+ years experience. Consult today!" />
         <meta name="keywords" content="epilepsy treatment in india, best epilepsy doctor india, epilepsy surgery india, epilepsy specialist delhi, epilepsy treatment gurgaon, drug resistant epilepsy india, temporal lobe epilepsy treatment, seizure treatment india, epilepsy neurosurgeon, Dr Arun Saroha epilepsy" />
@@ -15,7 +15,7 @@
         <!-- Open Graph Tags -->
         <meta property="og:type" content="article" />
         <meta property="og:url" content="https://spineandbrainindia.com/epilepsy" />
-        <meta property="og:title" content="Best Epilepsy Treatment in India | Expert Neurosurgeon Dr. Arun Saroha" />
+        <meta property="og:title" content="Best Epilepsy Treatment in India | Dr. Arun Saroha" />
         <meta property="og:description" content="Advanced epilepsy treatment by top neurosurgeon Dr. Arun Saroha. Medication, surgery & latest techniques at Max Hospital, Delhi & Gurgaon." />
         <meta property="og:image" content="https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp" />
         <meta property="og:site_name" content="Spine and Brain India" />
@@ -188,7 +188,7 @@
       "name": "Can epilepsy be completely cured?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, epilepsy can be completely cured in many cases. Approximately 70% of patients achieve seizure freedom with proper medication. For drug-resistant epilepsy, surgical treatment achieves a cure rate of 60-80% in temporal lobe epilepsy cases. Some children with epilepsy outgrow the condition. The key is accurate diagnosis, identifying the seizure focus, and choosing the right treatment approach. Dr. Arun Saroha has helped numerous patients achieve complete seizure freedom through both medical and surgical treatments."
+        "text": "Many people become free of seizures with treatment, but not everyone. Approximately 70% of patients achieve seizure freedom with proper medication. For drug-resistant epilepsy, surgical treatment stops seizures in about 60-80% in temporal lobe epilepsy cases. Some children with epilepsy outgrow the condition. The key is accurate diagnosis, identifying the seizure focus, and choosing the right treatment approach. Dr. Arun Saroha has helped numerous patients achieve complete seizure freedom through both medical and surgical treatments."
       }
     },
     {
@@ -1637,7 +1637,7 @@
                     <span class="faq-icon"><i class="fas fa-plus"></i></span>
                 </button>
                 <div class="faq-a">
-                    <p>Yes, epilepsy can be completely cured in many cases. Approximately 70% of patients achieve seizure freedom with proper medication. For drug-resistant epilepsy, surgical treatment achieves a cure rate of 60-80% in temporal lobe cases. Some children with epilepsy outgrow the condition. The key is accurate diagnosis, identifying the seizure focus, and choosing the right treatment approach.</p>
+                    <p>Many people become free of seizures with treatment, but not everyone. Approximately 70% of patients achieve seizure freedom with proper medication. For drug-resistant epilepsy, surgical treatment stops seizures in about 60-80% in temporal lobe cases. Some children with epilepsy outgrow the condition. The key is accurate diagnosis, identifying the seizure focus, and choosing the right treatment approach.</p>
                 </div>
             </div>
             <div class="faq-item">
@@ -1718,98 +1718,6 @@
 
 
 <!-- ===== TESTIMONIALS ===== -->
-<section>
-    <div class="w-100 scndry-layer opc98 position-relative">
-        <div class="fixed-bg patern-bg" style="background-image: url(assets/images/pattern-bg1_11zon.webp);"></div>
-        <div class="testi-storie-wrap w-100">
-            <div class="row mrg">
-                <div class="col-md-12 col-sm-12 col-lg-6">
-                    <div class="testi-wrap d-flex flex-wrap justify-content-center align-items-center position-relative w-100">
-                        <div class="testi-nav-caro">
-                            <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Epilepsy patient testimonial"></div>
-                            <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Epilepsy patient testimonial"></div>
-                            <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Epilepsy patient testimonial"></div>
-                            <div class="testi-nav-item rounded-circle"><img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Epilepsy patient testimonial"></div>
-                        </div>
-                        <div class="testi-inner d-inline-block w-100">
-                            <div class="testi-list-caro">
-                                <div class="testi-item-wrap d-block w-100">
-                                    <div class="testi-item-box position-relative brd-rd10 w-100">
-                                        <div class="testi-img rounded-circle position-absolute">
-                                            <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Priya Sharma epilepsy treatment review">
-                                            <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                        <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                            <div class="testi-item-info">
-                                                <h4 class="mb-0">Priya Sharma</h4>
-                                                <span class="d-block thm-clr">Epilepsy Treatment — Delhi</span>
-                                            </div>
-                                            <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                        </div>
-                                        <p class="mb-0">Dr. Arun Saroha is a true expert in epilepsy treatment. After years of uncontrolled seizures, he identified the exact seizure focus and recommended surgery. I am now seizure-free for over 2 years. His expertise and compassion changed my life completely.</p>
-                                    </div>
-                                </div>
-                                <div class="testi-item-wrap d-block w-100">
-                                    <div class="testi-item-box position-relative brd-rd10 w-100">
-                                        <div class="testi-img rounded-circle position-absolute">
-                                            <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Rajesh Patel epilepsy surgery review">
-                                            <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                        <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                            <div class="testi-item-info">
-                                                <h4 class="mb-0">Rajesh Patel</h4>
-                                                <span class="d-block thm-clr">Drug-Resistant Epilepsy — Gurgaon</span>
-                                            </div>
-                                            <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                        </div>
-                                        <p class="mb-0">My son had drug-resistant epilepsy and no medication was working. Dr. Saroha performed a thorough evaluation and recommended VNS therapy. The seizures have reduced by more than 80%. We are incredibly grateful for his skill and dedication.</p>
-                                    </div>
-                                </div>
-                                <div class="testi-item-wrap d-block w-100">
-                                    <div class="testi-item-box position-relative brd-rd10 w-100">
-                                        <div class="testi-img rounded-circle position-absolute">
-                                            <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Meera Bhaskar seizure treatment review">
-                                            <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                        <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                            <div class="testi-item-info">
-                                                <h4 class="mb-0">Meera Bhaskar</h4>
-                                                <span class="d-block thm-clr">Temporal Lobe Epilepsy — International Patient</span>
-                                            </div>
-                                            <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                        </div>
-                                        <p class="mb-0">I traveled from abroad for epilepsy surgery with Dr. Saroha. The entire team was incredibly supportive — from airport pickup to post-surgery care. The surgery was successful, and I am now living seizure-free. The cost was a fraction of what it would have been back home.</p>
-                                    </div>
-                                </div>
-                                <div class="testi-item-wrap d-block w-100">
-                                    <div class="testi-item-box position-relative brd-rd10 w-100">
-                                        <div class="testi-img rounded-circle position-absolute">
-                                            <img class="img-fluid rounded-circle" src="assets/img/testi_11zon.webp" alt="Ravi Gupta epilepsy medication review">
-                                            <i class="flaticon-left-quotes-sign rounded-circle text-center scndry-clr"></i></div>
-                                        <div class="testi-item-top d-flex flex-wrap align-items-center justify-content-between w-100">
-                                            <div class="testi-item-info">
-                                                <h4 class="mb-0">Ravi Gupta</h4>
-                                                <span class="d-block thm-clr">Epilepsy Treatment — Haryana</span>
-                                            </div>
-                                            <span class="rate d-inline-block thm-clr"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
-                                        </div>
-                                        <p class="mb-0">I was diagnosed with epilepsy and was terrified. Dr. Saroha explained everything clearly, adjusted my medications, and within months my seizures were completely under control. He is incredibly knowledgeable yet makes you feel comfortable and cared for.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-12 col-sm-12 col-lg-6">
-                    <div class="storie-wrap text-center d-flex flex-wrap justify-content-center align-items-center overflow-hidden position-relative w-100" style="background-image: url(assets/img/testi.webp);">
-                        <div class="storie-inner d-inline-block w-100">
-                            <i class="flaticon-neurology d-inline-block"></i>
-                            <h2 class="mb-0">What Our Epilepsy Patients Say</h2>
-                            <p class="mb-0">Real stories from patients who overcame epilepsy with Dr. Saroha's expert care.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
 
 
 <!-- ===== CTA SECTION ===== -->

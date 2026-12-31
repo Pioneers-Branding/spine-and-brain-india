@@ -62,15 +62,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -87,11 +82,6 @@
         "addressLocality": "India",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -102,7 +92,7 @@
       "@type": "MedicalProcedure",
       "name": "Contact",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -151,10 +141,8 @@
                                 <div class="field-box w-100"><input class="brd-rd10 subject" type="tel" name="phone" placeholder="Phone" required>
                                 <input type="hidden" name="page" value="contact page query">
                                 </div>
-                                <lable>Upload File</lable>
-                                <div class="field-box w-100"><input class="brd-rd10 subject" type="file" name="file" placeholder="Attach file"></div>
-                                <div class="field-box w-100"><textarea class="brd-rd10 contact_message" name="message" placeholder="Comments" required></textarea></div>
-                                <div class="btn-box w-100"><button name="submit" class="thm-btn thm-bg brd-rd5 d-inline-block position-relative overflow-hidden" type="submit" >Contact Us Now</button></div>
+                                <div class="field-box w-100"><textarea class="brd-rd10 contact_message" name="message" placeholder="How can we help? (e.g. preferred appointment date or location)" required></textarea></div>
+                                <div class="sbi-form-consent"><label><input type="checkbox" name="consent" value="Agreed to Privacy Policy" required> I agree that Spine and Brain India may use the details I submit to contact me about my enquiry and appointment, as explained in the <a href="/privacy-policy" target="_blank">Privacy Policy</a>. I can withdraw this at any time.</label><small>Please do not include medical reports or detailed health history in this form.</small></div><div class="btn-box w-100"><button name="submit" class="thm-btn thm-bg brd-rd5 d-inline-block position-relative overflow-hidden" type="submit" >Contact Us Now</button></div>
                             </form>
                         </div>
                     </div>
@@ -204,20 +192,6 @@
                     </div>
                 </div>
             </section>
-            
-            
-            <script>
-            const scriptURLs = 'https://script.google.com/macros/s/AKfycbxuRUugtcuEfm4KxFKy7bGSQlxtpAXp5GMfTL4lpW3wn42-d69XQRUNJB5KLYjjRrofMQ/exec'
-            const formm = document.forms['google-sheet']
-          
-            formm.addEventListener('submit', e => {
-              e.preventDefault()
-              fetch(scriptURLs, { method: 'POST', body: new FormData(formm)})
-                .then(response => alert("Thanks for Contacting us..! We Will Contact You Soon..."))
-                .catch(error => console.error('Error!', error.message))
-            })
-            
-          </script
             
             
 

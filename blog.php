@@ -16,7 +16,7 @@ exit;
         <meta name="description" content="Read expert blogs on neurosurgery by Dr. Arun Saroha. Latest insights on brain surgery, spine surgery and neurological treatments in India. Stay informed. Explore now!" />
         <meta name="keywords" content="" />
        
-        <title>Dr. Arun Saroha: Best Neurosurgeon & Spine Surgeon in India</title>
+        <title>Dr. Arun Saroha: Neurosurgeon & Spine Surgeon for Patients in India</title>
 <link rel="canonical" href="https://spineandbrainindia.com/blog" />
         <style>
             .qb-banner{
@@ -44,7 +44,7 @@ exit;
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog" />
-<meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in India" />
+<meta property="og:title" content="Dr. Arun Saroha: Neurosurgeon &amp; Spine Surgeon for Patients in India" />
 <meta property="og:description" content="" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -55,15 +55,10 @@ exit;
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -80,11 +75,6 @@ exit;
         "addressLocality": "India",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -95,7 +85,7 @@ exit;
       "@type": "MedicalProcedure",
       "name": "Blog",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]

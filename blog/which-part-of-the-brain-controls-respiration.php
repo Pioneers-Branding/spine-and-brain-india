@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="The medulla oblongata and pons in the brainstem control breathing — a neurosurgeon explains the respiratory centres and why they matter." />
+        <meta name="description" content="The medulla oblongata and pons in the brainstem control breathing — this guide explains the respiratory centres and why they matter." />
         <meta name="keywords" content="which part of the brain controls respiration, which part of the brain controls breathing, medulla oblongata, pons, brainstem breathing centre, respiratory centres, dorsal respiratory group, ventral respiratory group, chemoreceptors, phrenic nerve, brainstem stroke, Dr. Arun Saroha, neurosurgeon India" />
 
         <title>Which Part of the Brain Controls Respiration? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/which-part-of-the-brain-controls-respiration/" />
 <meta property="og:title" content="Which Part of the Brain Controls Respiration? | Dr. Arun Saroha" />
-<meta property="og:description" content="The medulla oblongata and pons in the brainstem control breathing — a neurosurgeon explains the respiratory centres and why they matter." />
+<meta property="og:description" content="The medulla oblongata and pons in the brainstem control breathing — this guide explains the respiratory centres and why they matter." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20surgery_11zon.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/which-part-of-the-brain-controls-respiration/#article",
       "headline": "Which Part of the Brain Controls Respiration?",
-      "description": "A neurosurgeon explains that the brainstem — the medulla oblongata supported by the pons — controls breathing, how chemoreceptors trigger each breath, and why the brainstem is so critical.",
+      "description": "This guide explains that the brainstem — the medulla oblongata supported by the pons — controls breathing, how chemoreceptors trigger each breath, and why the brainstem is so critical.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/which-part-of-the-brain-controls-respiration/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Brain%20surgery_11zon.webp",
       "about": { "@type": "MedicalCondition", "name": "Respiratory Control (Brainstem)" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -108,7 +98,7 @@
         {
           "@type": "Question",
           "name": "Can you control your breathing consciously?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, up to a point. The cerebral cortex lets you take voluntary control of breathing for tasks such as talking, singing, playing wind instruments or practising slow, deep breathing in yoga and pranayama. But this control has limits. If you hold your breath, carbon dioxide builds up in the blood and the brainstem's chemoreceptors force you to breathe again — which is why it is essentially impossible to hold your breath until you harm yourself. The automatic system always regains control to keep you safe." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, up to a point. The cerebral cortex lets you take voluntary control of breathing for tasks such as talking, singing, playing wind instruments or practising slow, deep breathing in yoga and pranayama. But this control has limits. If you hold your breath, carbon dioxide builds up in the blood and the brainstem's chemoreceptors force you to breathe again — On dry land this usually forces a breath, or causes a brief faint after which breathing restarts. In water, however, this safety system can fail: over-breathing (hyperventilating) before a breath-hold can cause a sudden blackout without warning, which can lead to drowning. Never practise breath-holding games or underwater breath-holds, especially alone." }
         },
         {
           "@type": "Question",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,16 +176,17 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain surgery_11zon.webp" alt="Illustration of the brainstem, the region that controls breathing">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Medically reviewed by Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>You take roughly 20,000 breaths a day, and almost none of them cross your mind. You breathe while you sleep, while you talk, while you run for a train — all without a single conscious command. So which part of the brain quietly runs this life-support system in the background?</p>
                                             <p>The short answer is the <strong>brainstem</strong> — and more precisely the <strong>medulla oblongata</strong>, supported by the <strong>pons</strong> just above it. These small structures sit at the base of the brain, where it joins the spinal cord, and they are among the most vital few centimetres of tissue in the entire body.</p>
-                                            <p>In this article, a neurosurgeon's perspective explains exactly where breathing is controlled, how your body knows when to take the next breath, how the signal travels from the brain all the way down to the muscles of your chest, and why damage to this region — from a stroke, tumour or injury — is treated as a genuine emergency.</p>
+                                            <p>This article explains exactly where breathing is controlled, how your body knows when to take the next breath, how the signal travels from the brain all the way down to the muscles of your chest, and why damage to this region — from a stroke, tumour or injury — is treated as a genuine emergency.</p>
                                         </div>
 
                                         <h2>The short answer: the brainstem</h2>
@@ -203,7 +195,7 @@
 
                                         <h2>Why breathing is special: both automatic and voluntary</h2>
                                         <p>Most vital functions are entirely automatic — you cannot, for example, decide to speed up or slow down your heartbeat by willpower. Breathing is the great exception, and that is what makes it so interesting.</p>
-                                        <p>On one hand, breathing is <strong>involuntary</strong>: the brainstem keeps it going continuously, whether you are awake, asleep or unconscious. On the other hand, it is also <strong>voluntary</strong> for short periods: you can choose to breathe faster, slower, deeper, or hold your breath altogether. That is how you blow out birthday candles, speak a long sentence, sing, or swim underwater. Very few body systems allow this kind of shared control between the automatic brainstem and the thinking part of your brain — and, as we will see, the automatic system always has the final say.</p>
+                                        <p>On one hand, breathing is <strong>involuntary</strong>: the brainstem keeps it going continuously, whether you are awake, asleep or unconscious. On the other hand, it is also <strong>voluntary</strong> for short periods: you can choose to breathe faster, slower, deeper, or hold your breath altogether. That is how you blow out birthday candles, speak a long sentence, sing, or swim underwater. Very few body systems allow this kind of shared control between the automatic brainstem and the thinking part of your brain — and, as we will see, the automatic system usually has the final say, with one important exception in water.</p>
 
                                         <h2>The medulla oblongata: the rhythm generator</h2>
                                         <p>The medulla oblongata is the heart of the respiratory system in the brain. It contains clusters of nerve cells that fire in a repeating pattern, producing the steady in-and-out rhythm of quiet breathing. These clusters are usually described as two groups:</p>
@@ -239,7 +231,7 @@
 
                                         <h2>Voluntary control from the cerebral cortex — and its limits</h2>
                                         <p>Above the brainstem, the <strong>cerebral cortex</strong> — the thinking, conscious part of the brain — can temporarily take the wheel. This lets you hold your breath, control your breathing while speaking or singing, blow out a candle, or practise slow, deliberate breathing in yoga and pranayama.</p>
-                                        <p>But this voluntary control is deliberately limited for your safety. If you try to hold your breath, carbon dioxide steadily builds up, the chemoreceptors sound the alarm, and the brainstem overrides your conscious decision and forces you to breathe. This is why you cannot hold your breath until you come to harm — the automatic system always wins. The cortex can borrow control of breathing, but the brainstem never truly hands it over.</p>
+                                        <p>But this voluntary control is deliberately limited for your safety. If you try to hold your breath, carbon dioxide steadily builds up, the chemoreceptors sound the alarm, and the brainstem overrides your conscious decision and forces you to breathe. On land, this usually stops a breath-hold before it causes harm. In water it is a different story: over-breathing before a breath-hold can switch off the warning signal, so a swimmer may black out underwater without feeling the urge to breathe, which can lead to drowning. The cortex can borrow control of breathing, but this is why breath-holding underwater is never a safe game.</p>
 
                                         <h2>What happens when the brainstem is damaged</h2>
                                         <p>Because the medulla and pons control breathing and other vital functions, injury to this region is extremely serious. Several conditions that a neurosurgeon treats can affect the brainstem's respiratory centres:</p>
@@ -271,11 +263,12 @@
                                         <h2>When should you consult a neurosurgeon like Dr. Arun Saroha?</h2>
                                         <p>Curiosity about how the brain controls breathing is one thing; a real neurological concern is another. Most people never need to worry about their brainstem. But some situations do call for expert assessment by a neuro and spine specialist.</p>
                                         <p>You should seek a neurosurgical opinion if a scan has already shown a <strong>brainstem or brain tumour, an aneurysm, a bleed (haemorrhage), or a pressure problem such as hydrocephalus</strong>; if you have had a significant <strong>head or neck injury</strong> with any breathing or neurological changes; or if you have persistent, unexplained neurological symptoms such as progressive weakness, swallowing difficulty, or repeated episodes of altered consciousness. These require careful evaluation, imaging and, sometimes, timely surgery.</p>
-                                        <p>Conditions involving the brainstem and cervical spine are among the most delicate in medicine, and experience matters enormously. <strong>Dr. Arun Saroha</strong>, a leading neuro and spine surgeon with more than 26 years of experience, evaluates such cases to determine the safest and most effective path forward — whether that is close monitoring, medication, or surgery. Getting the right opinion early can be genuinely life-saving.</p>
+                                        <p>Conditions involving the brainstem and cervical spine are among the most delicate in medicine, and experience matters enormously. <strong>Dr. Arun Saroha</strong>, a neuro and spine surgeon with more than 26 years of experience, evaluates such cases to determine the safest and most effective path forward — whether that is close monitoring, medication, or surgery. Getting the right opinion early can be genuinely life-saving.</p>
 
                                         <div class="blog-cta mt-4">
                                             <h3>Concerned about a brain or brainstem condition?</h3>
-                                            <p>If you or a loved one has been diagnosed with a brain tumour, aneurysm, bleed or pressure problem — or has neurological symptoms after a head or neck injury — do not delay. Consult Dr. Arun Saroha, one of India's leading neuro &amp; spine surgeons, for an expert assessment and a clear treatment plan.</p>
+                                            <p>If you or a loved one has been diagnosed with a brain tumour, aneurysm, bleed or pressure problem — or has neurological symptoms after a head or neck injury — do not delay. Consult Dr. Arun Saroha, neuro &amp; spine surgeon, for an expert assessment and a clear treatment plan.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -353,7 +346,7 @@
                                     <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                                 </button>
                                 <div class="accordion__content">
-                                    <p>Yes, up to a point. The cerebral cortex lets you take voluntary control of breathing for tasks such as talking, singing, playing wind instruments or practising slow, deep breathing in yoga and pranayama. But this control has limits. If you hold your breath, carbon dioxide builds up in the blood and the brainstem's chemoreceptors force you to breathe again — which is why it is essentially impossible to hold your breath until you harm yourself. The automatic system always regains control to keep you safe.</p>
+                                    <p>Yes, up to a point. The cerebral cortex lets you take voluntary control of breathing for tasks such as talking, singing, playing wind instruments or practising slow, deep breathing in yoga and pranayama. But this control has limits. If you hold your breath, carbon dioxide builds up in the blood and the brainstem's chemoreceptors force you to breathe again — On dry land this usually forces a breath, or causes a brief faint after which breathing restarts. In water, however, this safety system can fail: over-breathing (hyperventilating) before a breath-hold can cause a sudden blackout without warning, which can lead to drowning. Never practise breath-holding games or underwater breath-holds, especially alone.</p>
                                 </div>
                             </div>
 
@@ -436,7 +429,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain health, memory and nutrition &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain health, memory and nutrition &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

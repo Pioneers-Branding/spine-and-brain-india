@@ -8,10 +8,10 @@
              Internal links in this page are therefore absolute (start with /). -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="How successful is spine surgery in India? A neurosurgeon explains realistic success rates for microdiscectomy, decompression, fusion and disc replacement." />
+        <meta name="description" content="How successful is spine surgery in India? This guide explains realistic success rates for microdiscectomy, decompression, fusion and disc replacement." />
         <meta name="keywords" content="spine surgery success rate in India, spine surgery success rate, microdiscectomy success rate, spinal fusion success rate, disc replacement success rate, decompression surgery outcomes, spine surgery India cost, best spine surgeon India, minimally invasive spine surgery, spine surgery recovery, Dr. Arun Saroha, neurosurgeon India" />
 
-        <title>Spine Surgery Success Rate in India | By Dr. Arun Saroha</title>
+        <title>Spine Surgery Success Rate in India | Spine and Brain India</title>
         <link rel="canonical" href="https://spineandbrainindia.com/blog/spine-surgery-success-rate-in-india/" />
 
 <meta name="geo.region" content="IN" />
@@ -22,8 +22,8 @@
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/spine-surgery-success-rate-in-india/" />
-<meta property="og:title" content="Spine Surgery Success Rate in India | By Dr. Arun Saroha" />
-<meta property="og:description" content="How successful is spine surgery in India? A neurosurgeon explains realistic success rates for microdiscectomy, decompression, fusion and disc replacement." />
+<meta property="og:title" content="Spine Surgery Success Rate in India | Spine and Brain India" />
+<meta property="og:description" content="How successful is spine surgery in India? This guide explains realistic success rates for microdiscectomy, decompression, fusion and disc replacement." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Surgery%20Types.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -59,18 +59,13 @@
             "@type": "MedicalWebPage",
             "@id": "https://spineandbrainindia.com/blog/spine-surgery-success-rate-in-india/#article",
             "headline": "Spine Surgery Success Rate in India: What the Numbers Really Mean",
-            "description": "How successful is spine surgery in India? A neurosurgeon explains realistic success rates for microdiscectomy, decompression, fusion and disc replacement.",
+            "description": "How successful is spine surgery in India? This guide explains realistic success rates for microdiscectomy, decompression, fusion and disc replacement.",
             "inLanguage": "en",
             "url": "https://spineandbrainindia.com/blog/spine-surgery-success-rate-in-india/",
             "datePublished": "2026-07-10",
             "dateModified": "2026-07-10",
             "image": "https://spineandbrainindia.com/assets/img/services/Surgery%20Types.webp",
-            "author": {
-                "@type": "Physician",
-                "name": "Dr. Arun Saroha",
-                "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-                "medicalSpecialty": "Neurosurgery"
-            },
+            "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
             "publisher": {
                 "@type": "MedicalClinic",
                 "name": "Spine and Brain India",
@@ -83,15 +78,10 @@
         {
             "@type": "Physician",
             "name": "Dr. Arun Saroha",
-            "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+            "url": "https://spineandbrainindia.com/about",
             "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-            "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+            "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
             "medicalSpecialty": "Neurosurgery",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "1045"
-            },
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "India",
@@ -106,7 +96,7 @@
                     "name": "What is the success rate of spine surgery in India?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "There is no single number, because it depends on the operation and the patient. For well-selected patients, common procedures perform very well: microdiscectomy for sciatica commonly relieves leg pain in roughly 85 to 95 percent of cases, decompression for spinal stenosis improves symptoms in about 80 to 90 percent, and spinal fusion typically gives good results in around 70 to 90 percent depending on the reason for surgery. These are general ranges, not guarantees, and your individual outcome depends on correct diagnosis, surgeon experience, your general health and your rehabilitation. Leading Indian centres achieve results comparable to top hospitals worldwide."
+                        "text": "There is no single number, because it depends on the operation and the patient. For well-selected patients, common procedures perform very well: microdiscectomy for sciatica commonly relieves leg pain in roughly 85 to 95 percent of cases, decompression for spinal stenosis improves symptoms in about 80 to 90 percent, and spinal fusion typically gives good results in around 70 to 90 percent depending on the reason for surgery. These are general ranges, not guarantees, and your individual outcome depends on correct diagnosis, surgeon experience, your general health and your rehabilitation."
                     }
                 },
                 {
@@ -130,7 +120,7 @@
                     "name": "Why is spine surgery cheaper in India, and is the quality lower?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "The lower cost mainly reflects lower overall healthcare and operating costs in India, not lower quality. Leading Indian centres use the same advanced technology — high-field MRI, microscopes, endoscopes, neuromonitoring and navigation — as top international hospitals, and many surgeons are internationally trained and operate on high volumes of complex cases. That high experience is exactly what supports strong success rates and low complication rates. Patients often receive world-class spine care at a fraction of the price charged in Western countries."
+                        "text": "The lower cost mainly reflects lower overall healthcare and operating costs in India, not lower quality. Leading Indian centres use the same advanced technology — high-field MRI, microscopes, endoscopes, neuromonitoring and navigation — as top international hospitals, and many surgeons are internationally trained and operate on high volumes of complex cases. That high experience is exactly what supports strong success rates and low complication rates."
                     }
                 },
                 {
@@ -184,6 +174,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; margin-top: 30px; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -219,11 +210,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Surgery Types.webp" alt="Neurosurgeon performing a microscopic spine surgery in a modern operating theatre in India">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expert insight: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>If you or a loved one has been advised spine surgery, one question tends to come first: <strong>will it actually work?</strong> It is a fair and important question. Spine surgery has a reputation, built over decades, of being risky or unpredictable, yet for most modern, well-planned operations the reality is far more reassuring. In carefully selected patients, today's spine surgeries relieve pain and restore function in a large majority of cases.</p>
@@ -278,7 +270,7 @@
                                         <p>India has become a leading destination for spine surgery for both domestic patients and international medical travellers, and the reasons go well beyond cost. Leading Indian centres combine internationally trained, high-volume surgeons with the same advanced technology found in top hospitals worldwide.</p>
                                         <p>Cost-effectiveness is genuinely significant — spine surgery in India often costs a fraction of the price in Western countries — but the more important point for outcomes is the depth of experience. Because these surgeons operate on high volumes of complex spine cases, they build the judgement that drives good patient selection and low complication rates, which is exactly what determines success.</p>
                                         <ul class="blog-list">
-                                            <li><strong>Experienced, specialised surgeons:</strong> many with fellowship training and thousands of spine procedures.</li>
+                                            <li><strong>Experienced, specialised surgeons:</strong> many with fellowship training and extensive experience in spine procedures.</li>
                                             <li><strong>Advanced technology:</strong> high-field MRI, intra-operative imaging, microscopes, endoscopes, neuromonitoring and, in some centres, navigation and robotics.</li>
                                             <li><strong>Accredited hospitals:</strong> internationally accredited facilities with modern ICUs and infection-control standards.</li>
                                             <li><strong>Cost-effectiveness:</strong> world-class care at a substantially lower cost than many Western countries.</li>
@@ -286,7 +278,7 @@
                                             <li><strong>English-speaking care teams:</strong> smoother communication for patients from within India and abroad.</li>
                                         </ul>
                                         <h2>Dr. Arun Saroha's Approach to Spine Surgery</h2>
-                                        <p>Dr. Arun Saroha is a leading neurosurgeon and spine surgeon in India with more than 26 years of experience, practising at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, Delhi. His philosophy reflects everything that drives high success rates: careful diagnosis, honest counselling, and surgery only when it is genuinely the best option.</p>
+                                        <p>Dr. Arun Saroha is a neurosurgeon and spine surgeon with more than 26 years of experience, practising at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, Delhi. His approach emphasises careful diagnosis, honest counselling, and surgery only when it is genuinely the best option.</p>
                                         <p>In practice, this means conservative care such as medication, physiotherapy and, where appropriate, injections is usually explored first, with surgery reserved for patients who have red-flag signs, progressive nerve problems, or symptoms that have not responded to non-surgical treatment. When surgery is the right choice, the emphasis is on the least invasive technique that will fully and safely solve the problem, followed by a clear rehabilitation plan. This combination of correct selection, technical experience and structured recovery is what gives the best chance of a lasting, successful outcome.</p>
                                         <h2>What Recovery Looks Like After Spine Surgery</h2>
                                         <p>Recovery is part of the success equation, not just an afterthought. Even a technically perfect operation can be undermined by rushing back to heavy activity, ignoring physiotherapy, or continuing to smoke. Conversely, patients who follow their recovery plan tend to get the fullest and most durable benefit.</p>
@@ -326,7 +318,8 @@
 
                                         <div class="blog-cta">
                                             <h3>Have a concern that needs expert advice?</h3>
-                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, one of India's leading neuro and spine surgeons, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, neuro and spine surgeon, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a consultation">Book a Consultation</a>
                                         </div>
 
@@ -374,7 +367,7 @@
                                     <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                                 </button>
                                 <div class="accordion__content">
-                                    <p>There is no single number, because it depends on the operation and the patient. For well-selected patients, common procedures perform very well: microdiscectomy for sciatica commonly relieves leg pain in roughly 85 to 95 percent of cases, decompression for spinal stenosis improves symptoms in about 80 to 90 percent, and spinal fusion typically gives good results in around 70 to 90 percent depending on the reason for surgery. These are general ranges, not guarantees, and your individual outcome depends on correct diagnosis, surgeon experience, your general health and your rehabilitation. Leading Indian centres achieve results comparable to top hospitals worldwide.</p>
+                                    <p>There is no single number, because it depends on the operation and the patient. For well-selected patients, common procedures perform very well: microdiscectomy for sciatica commonly relieves leg pain in roughly 85 to 95 percent of cases, decompression for spinal stenosis improves symptoms in about 80 to 90 percent, and spinal fusion typically gives good results in around 70 to 90 percent depending on the reason for surgery. These are general ranges, not guarantees, and your individual outcome depends on correct diagnosis, surgeon experience, your general health and your rehabilitation.</p>
                                 </div>
                             </div>
 
@@ -404,7 +397,7 @@
                                     <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                                 </button>
                                 <div class="accordion__content">
-                                    <p>The lower cost mainly reflects lower overall healthcare and operating costs in India, not lower quality. Leading Indian centres use the same advanced technology — high-field MRI, microscopes, endoscopes, neuromonitoring and navigation — as top international hospitals, and many surgeons are internationally trained and operate on high volumes of complex cases. That high experience is exactly what supports strong success rates and low complication rates. Patients often receive world-class spine care at a fraction of the price charged in Western countries.</p>
+                                    <p>The lower cost mainly reflects lower overall healthcare and operating costs in India, not lower quality. Leading Indian centres use the same advanced technology — high-field MRI, microscopes, endoscopes, neuromonitoring and navigation — as top international hospitals, and many surgeons are internationally trained and operate on high volumes of complex cases. That high experience is exactly what supports strong success rates and low complication rates.</p>
                                 </div>
                             </div>
 
@@ -485,7 +478,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on spine health and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on spine health and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

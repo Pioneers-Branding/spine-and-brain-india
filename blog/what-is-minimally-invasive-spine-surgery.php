@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="What is minimally invasive spine surgery? A neurosurgeon explains how MISS works, the technology it uses, the conditions it treats and its key benefits." />
+        <meta name="description" content="What is minimally invasive spine surgery? This guide explains how MISS works, the technology it uses, the conditions it treats and its key benefits." />
         <meta name="keywords" content="minimally invasive spine surgery, MISS, what is minimally invasive spine surgery, endoscopic spine surgery, tubular retractor surgery, microdiscectomy, spinal decompression, minimally invasive fusion, keyhole spine surgery, open spine surgery, spine surgery benefits, Dr. Arun Saroha, spine surgeon India" />
 
         <title>What Is Minimally Invasive Spine Surgery? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/what-is-minimally-invasive-spine-surgery/" />
 <meta property="og:title" content="What Is Minimally Invasive Spine Surgery? | Dr. Arun Saroha" />
-<meta property="og:description" content="A neurosurgeon explains what minimally invasive spine surgery (MISS) is, how it differs from open surgery, the technology used and the conditions it treats." />
+<meta property="og:description" content="This guide explains what minimally invasive spine surgery (MISS) is, how it differs from open surgery, the technology used and the conditions it treats." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Surgery%20Types.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -46,7 +46,7 @@
     {
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/what-is-minimally-invasive-spine-surgery/#article",
-      "headline": "What Is Minimally Invasive Spine Surgery? A Neurosurgeon Explains",
+      "headline": "What Is Minimally Invasive Spine Surgery? A Patient Guide",
       "description": "A clear explainer of what minimally invasive spine surgery (MISS) is, how it differs from traditional open surgery, the technology involved, the conditions it treats and its general advantages.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/what-is-minimally-invasive-spine-surgery/",
@@ -54,12 +54,7 @@
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Surgery%20Types.webp",
       "about": { "@type": "MedicalProcedure", "name": "Minimally Invasive Spine Surgery" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -166,7 +157,7 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">What Is Minimally Invasive Spine Surgery? A Neurosurgeon Explains</h1>
+                                <h1 class="mb-0">What Is Minimally Invasive Spine Surgery? A Patient Guide</h1>
                                 <ol class="breadcrumb mb-0 justify-content-center">
                                     <li class="breadcrumb-item"><a href="/" title="Home">Home</a></li>
                                     <li class="breadcrumb-item"><a href="/blog/" title="Blog">Blog</a></li>
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Surgery Types.webp" alt="Surgeon performing minimally invasive spine surgery using a tubular retractor and microscope">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Medically reviewed by Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>If you have been told you may need spine surgery, one phrase you have probably come across is <strong>minimally invasive spine surgery</strong>, often shortened to <strong>MISS</strong>. It sounds reassuring — and for many patients it genuinely is — but the term can also be confusing. Does it mean a smaller operation? A safer one? A different result? This article answers those questions in plain language.</p>
@@ -267,7 +259,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Wondering If Minimally Invasive Spine Surgery Could Help You?</h3>
-                                            <p>If you are living with persistent back or neck pain, sciatica or nerve symptoms, an accurate diagnosis is the first step. Consult Dr. Arun Saroha, a leading neuro &amp; spine surgeon in India, to understand your condition and whether a minimally invasive or non-surgical option is right for you.</p>
+                                            <p>If you are living with persistent back or neck pain, sciatica or nerve symptoms, an accurate diagnosis is the first step. Consult Dr. Arun Saroha, a neuro &amp; spine surgeon, to understand your condition and whether a minimally invasive or non-surgical option is right for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -428,7 +421,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on spine health and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on spine health and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

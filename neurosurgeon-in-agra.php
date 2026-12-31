@@ -5,11 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-<title>Best Neurosurgeon in Agra | Dr. Arun Saroha</title>
+<title>Neurosurgeon in Agra | Dr. Arun Saroha</title>
         
-<meta name="description" content="Consult the best neurosurgeon in Agra - Dr. Arun Saroha at Max Hospital. Expert brain and spine surgery with 9000+ successful procedures. Book appointment now!" />
+<meta name="description" content="Consult a neurosurgeon in Agra - Dr. Arun Saroha at Max Hospital. Expert brain and spine surgery with 9000+ successful procedures. Book appointment now!" />
         
-<meta name="keywords" content="Best neurosurgeon in Agra, neurosurgeon in Agra" />
+<meta name="keywords" content="neurosurgeon in Agra, neurosurgeon in Agra" />
 <link rel="canonical" href="https://spineandbrainindia.com/neurosurgeon-in-agra" />
        
        
@@ -37,8 +37,8 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/neurosurgeon-in-agra" />
-<meta property="og:title" content="Best Neurosurgeon in Agra | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking the best neurosurgeon in Agra? Dr. Arun Saroha offers expert care for neurological conditions with advanced treatments. Schedule your consultation today." />
+<meta property="og:title" content="Neurosurgeon in Agra | Dr. Arun Saroha" />
+<meta property="og:description" content="Seeking a neurosurgeon in Agra? Dr. Arun Saroha offers expert care for neurological conditions with advanced treatments. Schedule your consultation today." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -48,15 +48,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Agra",
@@ -73,11 +68,6 @@
         "addressLocality": "Agra",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -88,7 +78,7 @@
       "@type": "MedicalProcedure",
       "name": "Neurosurgeon",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -103,7 +93,7 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">Best Neurosurgeon in Agra: Dr. Arun Saroha </h1>
+                                <h1 class="mb-0">Neurosurgeon for Patients in Agra: – Dr. Arun Saroha </h1>
                                 
                             </div>
                         </div><!-- Page Title Wrap -->
@@ -212,7 +202,7 @@
                       ><h2>About Doctor</h2></span>
                     
                     <!--<strong>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis.</strong>-->
-                    <p class="mb-0">Dr. Arun Saroha is regarded as the Best Neurosurgeon in Agra, offering unmatched expertise in treating a wide range of neurological conditions. With over 26 years of experience and specialized training, Dr. Saroha has developed a reputation for his skill in performing intricate surgeries on the brain, spine, and nervous system. His focus on providing personalized, compassionate care ensures that each patient receives tailored treatment plans that prioritize safety, precision, and faster recovery.</p>
+                    <p class="mb-0">Dr. Arun Saroha is regarded as the Neurosurgeon in Agra, offering unmatched expertise in treating a wide range of neurological conditions. With over 26 years of experience and specialized training, Dr. Saroha has developed a reputation for his skill in performing intricate surgeries on the brain, spine, and nervous system. His focus on providing personalized, compassionate care ensures that each patient receives tailored treatment plans that prioritize safety, precision, and faster recovery.</p>
                      <p class="mb-0">
                      Dr. Saroha specializes in treating complex cases such as brain and spine tumors, spinal disorders, cerebrovascular conditions, and degenerative spine diseases. He is well-known for his expertise in minimally invasive neurosurgery, which reduces recovery time, minimizes pain, and promotes quicker healing. His use of advanced neurosurgical techniques, combined with his deep commitment to patient care, allows him to achieve positive outcomes for even the most challenging cases.
                     </p>
@@ -284,21 +274,6 @@
                       <i style="font-size: 0px"
                         ><img
                           class="icon-img1"
-                          src="assets/img/icons/icon_6.webp" alt="A Happy Smiley Face potraying a happy face."
-                      /></i>
-                      <div class="fact-box-inner">
-                        <span style="color: white" class="scndry-clr d-block"
-                          ><i class="counter">100</i>%</span
-                        >
-                        <h4 class="mb-0">Patient Satisfaction Rate</h4>
-                      </div>
-                    </div>
-                    <div
-                      class="fact-box position-relative d-flex flex-wrap w-100 blue-layer-text-small-div"
-                    >
-                      <i style="font-size: 0px"
-                        ><img
-                          class="icon-img1"
                           src="assets/img/icons/icon_7.webp" alt="A start Badge Icon Displaying Years of Experience."
                       /></i>
                       <div class="fact-box-inner">
@@ -308,24 +283,7 @@
                         <h4 class="mb-0">Years of Experience</h4>
                       </div>
                     </div>
-                    <div
-                      class="fact-box position-relative d-flex flex-wrap w-100 blue-layer-text-small-div"
-                    >
-                      <i style="font-size: 0px"
-                        ><img
-                          class="icon-img1"
-                          src="assets/img/icons/icon_5.webp" alt = "A Brain Image Illustrating Successful Surgeries."
-                      /></i>
-                      <div class="fact-box-inner">
-                        <span style="color: white" class="scndry-clr d-block"
-                          ><i class="counter">9000</i>+</span
-                        >
-                        <h4 class="mb-0">
-                          Brain & Spine Surgeries
-                        </h4>
-                      </div>
                     </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -439,21 +397,9 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Neurosurgeon in Agra: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on brain and spine neurosurgery for patients in Agra and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on brain and spine neurosurgery for patients in Agra and across India.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="X2yWKJKHs2A" data-title="Scoliosis Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg')" aria-label="Play video: Scoliosis Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Scoliosis Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="YaqEacpw-kE" data-title="Understanding a Complex Neurological Condition" style="background-image:url('https://i.ytimg.com/vi/YaqEacpw-kE/hqdefault.jpg')" aria-label="Play video: Understanding a Complex Neurological Condition"><span class="sbi-vid-play"></span></button>

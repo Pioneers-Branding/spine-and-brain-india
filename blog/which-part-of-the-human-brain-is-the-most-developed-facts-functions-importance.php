@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="The cerebrum — above all the frontal lobe's prefrontal cortex — is the most developed part of the human brain. A neurosurgeon explains why it matters." />
+        <meta name="description" content="The cerebrum — above all the frontal lobe's prefrontal cortex — is the most developed part of the human brain. This guide explains why it matters." />
         <meta name="keywords" content="which part of the brain is most developed, most developed part of the human brain, frontal lobe, prefrontal cortex, cerebrum, cerebral cortex, four lobes of the brain, brain anatomy, human brain facts, eloquent brain areas, Dr. Arun Saroha, neurosurgeon India" />
 
         <title>Which Part of the Human Brain Is Most Developed? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/which-part-of-the-human-brain-is-the-most-developed-facts-functions-importance/" />
 <meta property="og:title" content="Which Part of the Human Brain Is Most Developed? | Dr. Arun Saroha" />
-<meta property="og:description" content="The cerebrum — above all the frontal lobe's prefrontal cortex — is the most developed part of the human brain. A neurosurgeon explains why it matters." />
+<meta property="og:description" content="The cerebrum — above all the frontal lobe's prefrontal cortex — is the most developed part of the human brain. This guide explains why it matters." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20surgery_11zon.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/which-part-of-the-human-brain-is-the-most-developed-facts-functions-importance/#article",
       "headline": "Which Part of the Human Brain Is the Most Developed? Facts, Functions & Importance",
-      "description": "A neurosurgeon explains why the cerebrum — and above all the frontal lobe's prefrontal cortex — is the most developed part of the human brain, and what it means for daily life.",
+      "description": "This guide explains why the cerebrum — and above all the frontal lobe's prefrontal cortex — is the most developed part of the human brain, and what it means for daily life.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/which-part-of-the-human-brain-is-the-most-developed-facts-functions-importance/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Brain%20surgery_11zon.webp",
       "about": { "@type": "Thing", "name": "Human brain (neuroanatomy)" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -151,6 +141,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -186,11 +177,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain surgery_11zon.webp" alt="Illustration of the human brain highlighting the cerebrum and frontal lobe, the most developed regions">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Medically reviewed by Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>When people ask which part of the human brain is the most developed, they are really asking a much bigger question: what makes us human? Why can we plan a wedding a year in advance, argue about philosophy, learn three languages, resist a second slice of cake, or feel embarrassment when we say the wrong thing? The answer lives, for the most part, in one remarkable region of the brain.</p>
@@ -273,12 +265,13 @@
 
                                         <h2>When to see a doctor or neurosurgeon</h2>
                                         <p>Most changes in mood or memory have everyday explanations — tiredness, stress or lack of sleep. But when symptoms are sudden, severe, or steadily progressive, they deserve professional assessment. Early diagnosis of conditions affecting the cerebrum, such as tumours, strokes or bleeds, very often leads to better outcomes.</p>
-                                        <p>You should seek a specialist opinion if a scan has already shown a brain tumour, aneurysm or bleed; if you have had a significant head injury with any lasting change in thinking, speech or behaviour; or if you have unexplained, worsening neurological symptoms. <strong>Dr. Arun Saroha</strong>, a leading neuro and spine surgeon with more than 26 years of experience at Max Hospital, Gurugram and Dwarka, evaluates such cases to determine the safest and most effective way forward — whether that is watchful monitoring, medication, or surgery.</p>
+                                        <p>You should seek a specialist opinion if a scan has already shown a brain tumour, aneurysm or bleed; if you have had a significant head injury with any lasting change in thinking, speech or behaviour; or if you have unexplained, worsening neurological symptoms. <strong>Dr. Arun Saroha</strong>, a neuro and spine surgeon with more than 26 years of experience at Max Hospital, Gurugram and Dwarka, evaluates such cases to determine the safest and most effective way forward — whether that is watchful monitoring, medication, or surgery.</p>
                                         <p><em>This article is intended for education and general awareness only. It is not a substitute for professional medical advice, diagnosis or treatment. Always consult a qualified doctor about your specific situation.</em></p>
 
                                         <div class="blog-cta mt-4">
                                             <h3>Worried about a brain-related symptom?</h3>
-                                            <p>If you or a loved one has a brain tumour, a stroke, a head injury, or unexplained changes in speech, memory or behaviour, do not wait. Consult Dr. Arun Saroha, one of India's leading neuro &amp; spine surgeons, for an expert assessment and a clear, personalised plan.</p>
+                                            <p>If you or a loved one has a brain tumour, a stroke, a head injury, or unexplained changes in speech, memory or behaviour, do not wait. Consult Dr. Arun Saroha, neuro &amp; spine surgeon, for an expert assessment and a clear, personalised plan.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -438,7 +431,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain health, memory and nutrition &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain health, memory and nutrition &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

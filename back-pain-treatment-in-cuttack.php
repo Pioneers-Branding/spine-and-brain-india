@@ -7,9 +7,9 @@
         
 <title>Back Pain Treatment in Cuttack | Dr. Arun Saroha </title>
         
-<meta name="description" content="Suffering from back pain in Cuttack? Dr. Arun Saroha offers advanced minimally invasive spine surgery with 9000+ successful surgeries. Get lasting relief. Book consultation today!" />
+<meta name="description" content="Suffering from back pain in Cuttack? Dr. Arun Saroha offers advanced minimally invasive spine surgery. Get lasting relief. Book consultation today!" />
         
-<meta name="keywords" content="best back pain treatment in cuttack, Back Pain Specialist in Cuttack" />
+<meta name="keywords" content="back pain treatment in cuttack, Back Pain Specialist in Cuttack" />
 <link rel="canonical" href="https://spineandbrainindia.com/back-pain-treatment-in-cuttack" />
        
        
@@ -513,7 +513,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/back-pain-treatment-in-cuttack" />
 <meta property="og:title" content="Back Pain Treatment in Cuttack | Dr. Arun Saroha" />
-<meta property="og:description" content="Get expert back pain treatment in Cuttack with Dr. Arun Saroha, top spine surgeon offering advanced, minimally invasive solutions for lasting relief." />
+<meta property="og:description" content="Get expert back pain treatment in Cuttack with Dr. Arun Saroha, a spine surgeon offering advanced, minimally invasive solutions for lasting relief." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -523,15 +523,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Cuttack",
@@ -548,11 +543,6 @@
         "addressLocality": "Cuttack",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -563,7 +553,7 @@
       "@type": "MedicalProcedure",
       "name": "Back Pain Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -760,10 +750,10 @@
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
                     <p class="lead mt-3 fs-6 fs-md-5">
-                        Dr. Arun Saroha is widely recognized as the Best Doctor for Back Pain Treatment in Cuttack, offering unparalleled expertise and compassionate care for patients suffering from various spine-related conditions. With over 26 years of experience in neurosurgery and spine surgery, Dr. Saroha has successfully treated thousands of patients with chronic back pain, providing them with long-lasting relief and improved quality of life.
+                        Dr. Arun Saroha, a neurosurgeon, treats patients from Cuttack for back pain and patients suffering from various spine-related conditions. With over 26 years of experience in neurosurgery and spine surgery, Dr. Saroha has successfully treated thousands of patients with chronic back pain, providing them with long-lasting relief and improved quality of life.
                     </p>    
                     <p class="lead fs-6 fs-md-5">
-                        Dr. Saroha's approach to back pain treatment is comprehensive, addressing both medical and surgical options. He specializes in treating complex spine conditions such as degenerative spine disorders, herniated discs, and spinal stenosis. His expertise in minimally invasive spine surgery ensures faster recovery times, less post-operative pain, and reduced scarring, making him a top choice for patients looking for advanced back pain treatment.
+                        Dr. Saroha's approach to back pain treatment is comprehensive, addressing both medical and surgical options. He specializes in treating complex spine conditions such as degenerative spine disorders, herniated discs, and spinal stenosis. His expertise in minimally invasive spine surgery ensures faster recovery times, less post-operative pain, and reduced scarring, making him an option for patients looking for advanced back pain treatment.
                     </p>
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -794,7 +784,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    The <span class="keyword-highlight">best Back Pain</span> recommend surgery based on individual conditions. ACDF is ideal for herniated discs with nerve compression. Cervical disc replacement suits younger patients wanting mobility preservation. <span class="keyword-highlight">Top cervical spine surgeons</span> like Dr. Arun Saroha evaluate each case using advanced imaging to determine the optimal surgical approach for long-term success.
+                    The <span class="keyword-highlight">best Back Pain</span> recommend surgery based on individual conditions. ACDF is ideal for herniated discs with nerve compression. Cervical disc replacement suits younger patients wanting mobility preservation. <span class="keyword-highlight">Cervical spine surgeons</span> like Dr. Arun Saroha evaluate each case using advanced imaging to determine the optimal surgical approach for long-term success.
                 </div>
             </div>
         </div>
@@ -842,8 +832,8 @@
                         <div class="container">
                             
                             <!--<div class="team-detail-wrap">-->
-                            <!--   <h3 class="mb-0">Best Doctor for Cervical Spondylosis in Cuttack</h3>-->
-                            <!--   <p>Dr. Arun Saroha is a renowned neurosurgeon with expertise in treating cervical spondylosis. He has participated in various symposiums and workshops and has attended various national and international</p>-->
+                            <!--   <h3 class="mb-0">Doctor for Cervical Spondylosis in Cuttack</h3>-->
+                            <!--   <p>Dr. Arun Saroha is a neurosurgeon with expertise in treating cervical spondylosis. He has participated in various symposiums and workshops and has attended various national and international</p>-->
                                
                             <!--</div>-->
                             
@@ -962,15 +952,9 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Back Pain Treatment in Cuttack: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on back pain relief and treatment for patients in Cuttack and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on back pain relief and treatment for patients in Cuttack and across India.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="KBrY8kbD0p4" data-title="Back Pain Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg')" aria-label="Play video: Back Pain Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Back Pain Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="wJTbhjE8ol0" data-title="Top Spine Pain Relief Tips" style="background-image:url('https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg')" aria-label="Play video: Top Spine Pain Relief Tips"><span class="sbi-vid-play"></span></button>

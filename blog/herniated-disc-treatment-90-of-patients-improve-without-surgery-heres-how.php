@@ -8,10 +8,10 @@
              Internal links in this page are therefore absolute (start with /). -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Around 90% of people with a herniated (slipped) disc improve without surgery. A neurosurgeon explains how discs heal, what speeds recovery, and the red flags." />
+        <meta name="description" content="Around 90% of people with a herniated (slipped) disc improve without surgery. This guide explains how discs heal, what speeds recovery, and the red flags." />
         <meta name="keywords" content="herniated disc treatment, slipped disc treatment without surgery, herniated disc recovery, how to heal a herniated disc naturally, lumbar disc herniation, disc resorption, sciatica treatment, physiotherapy for herniated disc, when does a herniated disc need surgery, cauda equina syndrome, herniated disc red flags, core exercises for slipped disc, herniated disc recovery time, Dr. Arun Saroha, spine surgeon India, neurosurgeon India" />
 
-        <title>Herniated Disc: 90% Improve Without Surgery | Dr. Arun Saroha</title>
+        <title>Herniated Disc: Most Improve Without Surgery | Dr. Arun Saroha</title>
         <link rel="canonical" href="https://spineandbrainindia.com/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/" />
 
 <meta name="geo.region" content="IN" />
@@ -22,8 +22,8 @@
 <meta property="og:type" content="article" />
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/" />
-<meta property="og:title" content="Herniated Disc: 90% Improve Without Surgery | Dr. Arun Saroha" />
-<meta property="og:description" content="Around 90% of people with a herniated (slipped) disc improve without surgery. A neurosurgeon explains how discs heal, what speeds recovery, and the red flags." />
+<meta property="og:title" content="Herniated Disc: Most Improve Without Surgery | Dr. Arun Saroha" />
+<meta property="og:description" content="Around 90% of people with a herniated (slipped) disc improve without surgery. This guide explains how discs heal, what speeds recovery, and the red flags." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/disc-replacement.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -50,7 +50,7 @@
                 {
                     "@type": "ListItem",
                     "position": 3,
-                    "name": "Herniated Disc Treatment: 90% of Patients Improve Without Surgery — Here's How",
+                    "name": "Herniated Disc Treatment: Why Most Patients Improve Without Surgery",
                     "item": "https://spineandbrainindia.com/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/"
                 }
             ]
@@ -58,19 +58,14 @@
         {
             "@type": "MedicalWebPage",
             "@id": "https://spineandbrainindia.com/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/#article",
-            "headline": "Herniated Disc Treatment: 90% of Patients Improve Without Surgery — Here's How",
-            "description": "Around 90% of people with a herniated (slipped) disc improve without surgery. A neurosurgeon explains how discs heal, what speeds recovery, and the red flags.",
+            "headline": "Herniated Disc Treatment: Why Most Patients Improve Without Surgery",
+            "description": "Around 90% of people with a herniated (slipped) disc improve without surgery. This guide explains how discs heal, what speeds recovery, and the red flags.",
             "inLanguage": "en",
             "url": "https://spineandbrainindia.com/blog/herniated-disc-treatment-90-of-patients-improve-without-surgery-heres-how/",
             "datePublished": "2026-07-10",
             "dateModified": "2026-07-10",
             "image": "https://spineandbrainindia.com/assets/img/services/disc-replacement.webp",
-            "author": {
-                "@type": "Physician",
-                "name": "Dr. Arun Saroha",
-                "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-                "medicalSpecialty": "Neurosurgery"
-            },
+            "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
             "publisher": {
                 "@type": "MedicalClinic",
                 "name": "Spine and Brain India",
@@ -83,15 +78,10 @@
         {
             "@type": "Physician",
             "name": "Dr. Arun Saroha",
-            "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+            "url": "https://spineandbrainindia.com/about",
             "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-            "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+            "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
             "medicalSpecialty": "Neurosurgery",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "1045"
-            },
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "India",
@@ -184,6 +174,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; margin-top: 30px; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -200,11 +191,11 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">Herniated Disc Treatment: 90% of Patients Improve Without Surgery — Here's How</h1>
+                                <h1 class="mb-0">Herniated Disc Treatment: Why Most Patients Improve Without Surgery</h1>
                                 <ol class="breadcrumb mb-0 justify-content-center">
                                     <li class="breadcrumb-item"><a href="/" title="Home">Home</a></li>
                                     <li class="breadcrumb-item"><a href="/blog/" title="Blog">Blog</a></li>
-                                    <li class="breadcrumb-item">Herniated Disc Treatment: 90% of Patients Improve Without Surgery — Here&#039;s How</li>
+                                    <li class="breadcrumb-item">Herniated Disc Treatment: Why Most Patients Improve Without Surgery — Here&#039;s How</li>
                                 </ol>
                             </div>
                         </div>
@@ -219,11 +210,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/disc-replacement.webp" alt="Diagram of a herniated (slipped) lumbar disc pressing on a spinal nerve, illustrating non-surgical recovery">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expert insight: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Few phrases frighten people as much as "slipped disc". The words conjure an image of something broken deep in the spine, a problem that surely needs an operation to put right. So it comes as a genuine relief to most patients when they learn the truth: the vast majority of people with a herniated disc get better <strong>without surgery at all</strong>. The commonly cited figure for lumbar (lower back) disc herniation is that around <strong>90% improve with non-surgical care</strong> over a matter of weeks to a few months.</p>
@@ -235,7 +227,7 @@
                                         <p>Between each pair of bones in your spine sits a small cushion called an intervertebral disc. Think of it like a jam doughnut: a tough, fibrous outer ring surrounding a soft, gel-like centre. Its job is to absorb shock and let your spine bend and twist smoothly.</p>
                                         <p>A herniated disc — also called a slipped, prolapsed or ruptured disc — happens when the soft centre pushes out through a weak point or tear in the outer ring. The disc has not actually "slipped" out of place; rather, a small amount of its inner material has bulged or leaked out. If that material presses on a nearby spinal nerve, or irritates it chemically, you feel pain, and sometimes tingling, numbness or weakness along the path of that nerve.</p>
                                         <p>Herniated discs are most common in the lower back (the lumbar spine), where they often cause sciatica down the leg, and in the neck (the cervical spine), where they can send pain into the shoulder and arm. Importantly, they are extremely common — many people have disc bulges on a scan and feel nothing at all. The disc itself is not the whole story; how the nerve responds is what determines your symptoms.</p>
-                                        <h2>Why 90% of Patients Improve Without Surgery</h2>
+                                        <h2>Why Most Patients Improve Without Surgery</h2>
                                         <p>The reassuring 90% figure is one of the best-established facts in spine care. Across large studies of lumbar disc herniation, the great majority of people find their symptoms settle substantially with conservative (non-surgical) care, typically within about six weeks to three months. Surgery, when it is done, tends to relieve leg pain a little faster in the early weeks, but by six months to a year the results of surgical and non-surgical treatment for most people are broadly similar.</p>
                                         <p>It is worth being honest about what this figure does and does not mean, so you can hold on to it sensibly:</p>
                                         <p>The number is an average across many people. Your own recovery may be quicker or slower, and a smaller number of patients do genuinely need surgery. The 90% is a strong reason for optimism and patience — not a guarantee, and never a reason to ignore serious warning signs (covered later). Used properly, it should lower your fear, encourage you to stay active within comfort, and buy you the confidence to give your body the time it usually needs.</p>
@@ -329,7 +321,8 @@
 
                                         <div class="blog-cta">
                                             <h3>Have a concern that needs expert advice?</h3>
-                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, one of India's leading neuro and spine surgeons, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, neuro and spine surgeon, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a consultation">Book a Consultation</a>
                                         </div>
 
@@ -488,7 +481,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on disc problems and disc replacement &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on disc problems and disc replacement &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

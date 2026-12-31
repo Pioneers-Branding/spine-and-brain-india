@@ -10,7 +10,7 @@
                                                 <input type="hidden" name="page" value="service page query"></div>
                                                 <div class="field-box"><input class="brd-rd5" name="phone" type="tel" placeholder="Phone No *"></div>
                                                 <div class="field-box w-100"><textarea class="brd-rd10 contact_message" name="message" placeholder="Comments" required></textarea></div>
-                                                <div class="btn-box"><button name="submit" class="thm-btn scndry-bg brd-rd5 position-relative overflow-hidden" type="submit">Submit</button></div>
+                                                <div class="sbi-form-consent"><label><input type="checkbox" name="consent" value="Agreed to Privacy Policy" required> I agree that Spine and Brain India may use the details I submit to contact me about my enquiry and appointment, as explained in the <a href="/privacy-policy" target="_blank">Privacy Policy</a>. I can withdraw this at any time.</label><small>Please do not include medical reports or detailed health history in this form.</small></div><div class="btn-box"><button name="submit" class="thm-btn scndry-bg brd-rd5 position-relative overflow-hidden" type="submit">Submit</button></div>
                                             </form>
                                         </div>
                                         <div class="widget-box v3 brd-rd10 bg-color6 services_widget overflow-hidden w-100">

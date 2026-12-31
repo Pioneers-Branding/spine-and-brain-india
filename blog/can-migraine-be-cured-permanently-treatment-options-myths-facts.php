@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Can migraine be cured permanently? A neurosurgeon gives the honest myth-vs-fact answer, realistic acute and preventive treatment options, and red flags that need a scan." />
+        <meta name="description" content="Can migraine be cured permanently? This guide gives the honest myth-vs-fact answer, realistic acute and preventive treatment options, and red flags that need a scan." />
         <meta name="keywords" content="can migraine be cured permanently, is migraine curable, migraine cure, migraine treatment, migraine triggers, migraine aura, CGRP medicines for migraine, Botox for chronic migraine, preventive migraine treatment, acute migraine treatment, chronic migraine, when to see a neurologist, Dr. Arun Saroha, migraine treatment in India" />
 
         <title>Can Migraine Be Cured Permanently? Myths &amp; Facts | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/can-migraine-be-cured-permanently-treatment-options-myths-facts/" />
 <meta property="og:title" content="Can Migraine Be Cured Permanently? Myths &amp; Facts | Dr. Arun Saroha" />
-<meta property="og:description" content="Can migraine be cured permanently? A neurosurgeon gives the honest myth-vs-fact answer, realistic acute and preventive treatment options, and red flags that need a scan." />
+<meta property="og:description" content="Can migraine be cured permanently? This guide gives the honest myth-vs-fact answer, realistic acute and preventive treatment options, and red flags that need a scan." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/migrane1.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/can-migraine-be-cured-permanently-treatment-options-myths-facts/#article",
       "headline": "Can Migraine Be Cured Permanently? Treatment Options, Myths & Facts",
-      "description": "A neurosurgeon explains why migraine is a manageable chronic neurological condition rather than a permanently curable one, and how the right acute and preventive treatment can make many patients nearly migraine-free.",
+      "description": "This guide explains why migraine is a manageable chronic neurological condition rather than a permanently curable one, and how the right acute and preventive treatment can make many patients nearly migraine-free.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/can-migraine-be-cured-permanently-treatment-options-myths-facts/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/migrane1.webp",
       "about": { "@type": "MedicalCondition", "name": "Migraine" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -69,11 +64,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1045" },
       "address": { "@type": "PostalAddress", "addressLocality": "India", "addressCountry": "IN" }
     },
     {
@@ -108,6 +102,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -143,11 +138,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/migrane1.webp" alt="Illustration of a person with migraine holding their head, representing whether migraine can be cured permanently">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Reviewed by: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Of all the questions patients bring to a neurosurgery clinic about headaches, this is the one asked most often, and usually with real hope in the voice: <strong>can migraine be cured permanently?</strong> It is an understandable wish. Migraine can steal days out of a month, disrupt work and family life, and leave people feeling that their own head has turned against them.</p>
@@ -239,6 +235,7 @@
                                         <div class="blog-cta mt-4">
                                             <h3>Struggling with Frequent or Severe Migraines?</h3>
                                             <p>You do not have to accept a life planned around headaches. Dr. Arun Saroha, Neuro &amp; Spine Surgeon with 26+ years' experience at Max Hospital, Gurugram &amp; Dwarka, can help confirm your diagnosis, rule out red flags, and build a realistic plan to bring your migraines under control.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -372,7 +369,7 @@ document.addEventListener('click', function (e) {
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/can-cervical-spondylosis-be-cured-recovery-treatment-guide/">Can Cervical Spondylosis Be Cured? A Recovery and Treatment Guide</a></li>
                             <li><a href="/blog/cervical-pain-causes-symptoms-expert-treatment-options/">Cervical Pain: Causes, Symptoms and Expert Treatment Options</a></li>
-                            <li><a href="/blog/how-to-cure-cervical-spondylosis-permanently-treatment-guide/">How to Cure Cervical Spondylosis Permanently: A Practical Treatment Guide</a></li>
+                            <li><a href="/blog/how-to-cure-cervical-spondylosis-permanently-treatment-guide/">Can Cervical Spondylosis Be Cured Permanently? A Practical Treatment Guide</a></li>
                             <li><a href="/blog/brain-tumor-treatment-success-rate-latest-statistics-outcomes/">Brain Tumor Treatment Success Rate: Latest Statistics and Outcomes</a></li>
                             <li><a href="/blog/migraine-when-the-weather-changes-in-spring/">Why Do Migraines Flare When the Weather Changes in Spring?</a></li>
                             <li><a href="/blog/monsoon-migraine-humidity-and-pressure-changes/">Monsoon Migraine: How Humidity and Pressure Changes Can Affect You</a></li>
@@ -389,7 +386,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on headaches and migraine &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on headaches and migraine &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

@@ -8,7 +8,7 @@
              Internal links in this page are therefore absolute (start with /). -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="A neurosurgeon explains treating a blood clot in the brain without open surgery, including clot-busting drugs, mechanical thrombectomy, prevention and rehab." />
+        <meta name="description" content="This guide explains treating a blood clot in the brain without open surgery, including clot-busting drugs, mechanical thrombectomy, prevention and rehab." />
         <meta name="keywords" content="how to remove a blood clot in the brain, non-surgical brain clot treatment, blood clot in brain without surgery, thrombolysis, tPA, tenecteplase, clot-busting drugs, mechanical thrombectomy, ischaemic stroke treatment, minimally invasive stroke treatment, haemorrhagic stroke, anticoagulants, antiplatelets, stroke prevention, time is brain, FAST stroke signs, Dr. Arun Saroha, neurosurgeon in India" />
 
         <title>How to Remove a Blood Clot in the Brain Without Surgery: Options</title>
@@ -23,7 +23,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/non-surgical-options-how-to-remove-a-blood-clot-in-the-brain/" />
 <meta property="og:title" content="How to Remove a Blood Clot in the Brain Without Surgery: Options" />
-<meta property="og:description" content="A neurosurgeon explains treating a blood clot in the brain without open surgery, including clot-busting drugs, mechanical thrombectomy, prevention and rehab." />
+<meta property="og:description" content="This guide explains treating a blood clot in the brain without open surgery, including clot-busting drugs, mechanical thrombectomy, prevention and rehab." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/blood%20cot.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -59,18 +59,13 @@
             "@type": "MedicalWebPage",
             "@id": "https://spineandbrainindia.com/blog/non-surgical-options-how-to-remove-a-blood-clot-in-the-brain/#article",
             "headline": "Non-Surgical Options: How to Remove a Blood Clot in the Brain",
-            "description": "A neurosurgeon explains treating a blood clot in the brain without open surgery, including clot-busting drugs, mechanical thrombectomy, prevention and rehab.",
+            "description": "This guide explains treating a blood clot in the brain without open surgery, including clot-busting drugs, mechanical thrombectomy, prevention and rehab.",
             "inLanguage": "en",
             "url": "https://spineandbrainindia.com/blog/non-surgical-options-how-to-remove-a-blood-clot-in-the-brain/",
             "datePublished": "2026-07-10",
             "dateModified": "2026-07-10",
             "image": "https://spineandbrainindia.com/assets/img/services/blood%20cot.webp",
-            "author": {
-                "@type": "Physician",
-                "name": "Dr. Arun Saroha",
-                "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-                "medicalSpecialty": "Neurosurgery"
-            },
+            "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
             "publisher": {
                 "@type": "MedicalClinic",
                 "name": "Spine and Brain India",
@@ -83,15 +78,10 @@
         {
             "@type": "Physician",
             "name": "Dr. Arun Saroha",
-            "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+            "url": "https://spineandbrainindia.com/about",
             "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-            "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+            "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
             "medicalSpecialty": "Neurosurgery",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "1045"
-            },
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "India",
@@ -176,6 +166,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; margin-top: 30px; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -211,11 +202,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/blood cot.webp" alt="Medical illustration of a blood clot blocking a brain artery and non-surgical treatment options">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expert insight: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>When a loved one is told there is a <strong>blood clot in the brain</strong>, the very first question families ask is almost always the same: <em>can it be removed without surgery?</em> It is a fair and important question, and the reassuring news is that many brain clots today are treated <strong>without open surgery</strong> at all, using powerful clot-dissolving medicine or a minimally invasive catheter procedure.</p>
@@ -291,7 +283,7 @@
                                         <div class="redflag-box">
                                         <h2>Red flags and when to seek a neurosurgeon like Dr. Arun Saroha</h2>
                                         <p>A brain clot rarely gives you time to wait and see. For any <strong>sudden</strong> stroke symptom, the first call is to emergency services, not to a clinic, because the treatments that work best are the ones started fastest. Call your local emergency number immediately if you notice any of the warning signs below.</p>
-                                        <p>Once the emergency is stabilised, or when a clot or bleed has been found on a scan, the guidance of an experienced neurosurgeon becomes invaluable in choosing the safest path forward. <strong>Dr. Arun Saroha</strong>, a leading neuro and spine surgeon with over 26 years of experience at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, can review your scans and condition and help you understand which option is right for you or your loved one: conservative care, medication, a minimally invasive procedure or surgery.</p>
+                                        <p>Once the emergency is stabilised, or when a clot or bleed has been found on a scan, the guidance of an experienced neurosurgeon becomes invaluable in choosing the safest path forward. <strong>Dr. Arun Saroha</strong>, a neuro and spine surgeon with over 26 years of experience at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, can review your scans and condition and help you understand which option is right for you or your loved one: conservative care, medication, a minimally invasive procedure or surgery.</p>
                                         <ul class="blog-list">
                                             <li><strong>Face drooping</strong> on one side or a sudden uneven smile.</li>
                                             <li><strong>Sudden weakness or numbness</strong> of the arm, leg or face, especially on one side.</li>
@@ -304,7 +296,8 @@
 
                                         <div class="blog-cta">
                                             <h3>Have a concern that needs expert advice?</h3>
-                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, one of India's leading neuro and spine surgeons, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, neuro and spine surgeon, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a consultation">Book a Consultation</a>
                                         </div>
 
@@ -453,7 +446,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on stroke, brain bleed and prevention &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on stroke, brain bleed and prevention &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">
@@ -464,12 +457,6 @@ document.addEventListener('click', function (e) {
         </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="--B0mtbHavg" data-title="Top Nutrition Tips for a Sharp Mind" style="background-image:url('https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg')" aria-label="Play video: Top Nutrition Tips for a Sharp Mind"><span class="sbi-vid-play"></span></button>
           </div>
           <p class="sbi-vid-title">Top Nutrition Tips for a Sharp Mind</p>
@@ -477,7 +464,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Essential Tips for Stroke Prevention","description":"Dr. Arun Saroha shares essential lifestyle tips to help prevent stroke.","thumbnailUrl":"https://i.ytimg.com/vi/4owaxuzEbCc/hqdefault.jpg","uploadDate":"2024-08-17","contentUrl":"https://www.youtube.com/watch?v=4owaxuzEbCc","embedUrl":"https://www.youtube-nocookie.com/embed/4owaxuzEbCc","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Brain Tumour Surgery Recovery \u2014 Patient Testimonial","description":"A patient shares their recovery journey after brain tumour surgery with neurosurgeon Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg","uploadDate":"2025-09-17","contentUrl":"https://www.youtube.com/watch?v=mOv1ZCC1UY8","embedUrl":"https://www.youtube-nocookie.com/embed/mOv1ZCC1UY8","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Essential Tips for Stroke Prevention","description":"Dr. Arun Saroha shares essential lifestyle tips to help prevent stroke.","thumbnailUrl":"https://i.ytimg.com/vi/4owaxuzEbCc/hqdefault.jpg","uploadDate":"2024-08-17","contentUrl":"https://www.youtube.com/watch?v=4owaxuzEbCc","embedUrl":"https://www.youtube-nocookie.com/embed/4owaxuzEbCc","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

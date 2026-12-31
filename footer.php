@@ -54,17 +54,17 @@
                                             <img class="footer-logoicon" src="assets/img/SBI-4_11zon.webp" alt="spine icon">
                                         </i>Important Links</h4>
                                          <ul class="mb-0 list-unstyled w-100">
-                                           <li><a href="/best-neurosurgeon-in-delhi" title="">Best Neurosurgeon in Delhi</a></li>
-                                            <li><a href="/best-neurosurgeon-in-gurgaon" title="">Best Neurosurgeon in Gurgaon</a></li>
-                                            <li><a href="/neurosurgeon-in-faridabad" title="">Best Neurosurgeon in Faridabad</a></li>
-                                            <li><a href="/neurosurgeon-in-rohtak" title="">Best Neurosurgeon in Rohtak</a></li>
-                                            <li><a href="/neurosurgeon-in-rewari" title="">Best Neurosurgeon in Rewari</a></li>
-                                            <li><a href="/neurosurgeon-in-mathura" title="">Best Neurosurgeon in Mathura</a></li>
-                                            <li><a href="/neurosurgeon-in-agra" title="">Best Neurosurgeon in Agra</a></li>
-                                            <li><a href="/neurosurgeon-in-alwar" title="">Best Neurosurgeon in Alwar</a></li>
-                                            <li><a href="/neurosurgeon-in-noida" title="">Best Neurosurgeon in Noida</a></li>
-                                            <li><a href="/neurosurgeon-in-dehradun" title="">Best Neurosurgeon in Dehradun</a></li>
-                                            <!--<li><a href="/" title="">Best Neurosurgeon in India</a></li>-->
+                                           <li><a href="/best-neurosurgeon-in-delhi" title="">Neurosurgeon in Delhi</a></li>
+                                            <li><a href="/best-neurosurgeon-in-gurgaon" title="">Neurosurgeon in Gurgaon</a></li>
+                                            <li><a href="/neurosurgeon-in-faridabad" title="">Neurosurgeon in Faridabad</a></li>
+                                            <li><a href="/neurosurgeon-in-rohtak" title="">Neurosurgeon in Rohtak</a></li>
+                                            <li><a href="/neurosurgeon-in-rewari" title="">Neurosurgeon in Rewari</a></li>
+                                            <li><a href="/neurosurgeon-in-mathura" title="">Neurosurgeon in Mathura</a></li>
+                                            <li><a href="/neurosurgeon-in-agra" title="">Neurosurgeon in Agra</a></li>
+                                            <li><a href="/neurosurgeon-in-alwar" title="">Neurosurgeon in Alwar</a></li>
+                                            <li><a href="/neurosurgeon-in-noida" title="">Neurosurgeon in Noida</a></li>
+                                            <li><a href="/neurosurgeon-in-dehradun" title="">Neurosurgeon in Dehradun</a></li>
+                                            <!--<li><a href="/" title="">Neurosurgeon in India</a></li>-->
                                             <!--<li><a href="#" title="">Top Neurosurgeon</a></li>-->
                                             <!--<li><a href="#" title="">Top Spine Surgeon</a></li>-->
 
@@ -122,10 +122,21 @@
                         <!--</div>-->
                         <div class="copyright-links d-inline-flex flex-wrap align-items-center justify-content-center justify-content-md-between w-100 mt-0">
                             <p class="mb-0"><a href="index.php" title="Neurology">Dr. Arun Saroha</a> - © 2025. Designed & Developed by <a href="https://brandingpioneers.com/"  target="_blank">Branding Pioneers</a></p>
+                            <!-- NMC Guidelines on Ethical Advertising (06-10-2026), clause 3.2 Explanation III: electronic media must
+                                 disclose the RMP's name, qualifications, registration status and SMR/NMR registration number.
+                                 Fill in the bracketed details from the doctor's registration certificate before going live. -->
+                            <p class="mb-0 w-100 sbi-rmp-disclosure" style="font-size:13px;margin-top:6px">Dr. Arun Saroha, <span style="background:#fef08a;color:#713f12;padding:0 4px">[qualifications exactly as registered, e.g. MBBS, MS, MCh (Neurosurgery)]</span> &middot; Registered Medical Practitioner, <span style="background:#fef08a;color:#713f12;padding:0 4px">[State Medical Council]</span> Reg. No. <span style="background:#fef08a;color:#713f12;padding:0 4px">[number]</span> &middot; Website content is for general information only; see our <a href="/disclaimer">Medical Disclaimer</a>.</p>
                             <ul class="bottom-links d-flex flex-wrap justify-content-end mb-0 list-unstyled">
                                 <li><a href="about.php" title="">About Us</a></li>
                                 <!--<li><a href="" title="">Services</a></li>-->
                                 <li><a href="contact.php" title="">Contact</a></li>
+                                <li><a href="/disclaimer" title="Medical Disclaimer">Disclaimer</a></li>
+                                <li><a href="/privacy-policy" title="Privacy Policy">Privacy Policy</a></li>
+                                <li><a href="/cookie-policy" title="Cookie Policy">Cookie Policy</a></li>
+                                <li><a href="/terms-of-use" title="Terms of Use">Terms of Use</a></li>
+                                <li><a href="/editorial-policy" title="Editorial Policy">Editorial Policy</a></li>
+                                <li><a href="/privacy-policy#grievance" title="Grievance Redressal">Grievance Redressal</a></li>
+                                <li><a href="#" class="sbi-cookie-settings" title="Change cookie preferences">Cookie Settings</a></li>
                             </ul>
                         </div>
                     </div>
@@ -283,6 +294,106 @@ function googleTranslateElementInit() {
 })();
 </script>
 <!-- End SBI Video Assets -->
+
+<!-- Cookie / tracking consent banner (DPDP). Choices are stored in localStorage "sbi_consent" and
+     applied by the consent block at the top of header.php. "Reject" is as easy as "Accept", and the
+     footer "Cookie Settings" link reopens this panel so consent can be withdrawn at any time. -->
+<style id="sbi-consent-css">
+.sbi-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483647;max-height:calc(100vh - 32px);overflow-y:auto;max-width:720px;margin:0 auto;background:#0f172a;color:#f1f5f9;border-radius:12px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:14px;line-height:1.55;display:none}
+.sbi-consent.is-open{display:block}
+.sbi-consent h2{font-size:17px;font-weight:700;color:#fff;margin:0 0 6px}
+.sbi-consent p{color:#e2e8f0;margin:0 0 12px}
+.sbi-consent a{color:#fff;text-decoration:underline}
+.sbi-consent-opts{display:none;margin:0 0 14px;padding:12px 14px;background:#1e293b;border-radius:8px}
+.sbi-consent.show-opts .sbi-consent-opts{display:block}
+.sbi-consent-opts label{display:flex;gap:10px;align-items:flex-start;margin:0 0 8px;color:#f1f5f9;cursor:pointer}
+.sbi-consent-opts label:last-child{margin-bottom:0}
+.sbi-consent-opts input{margin-top:4px}
+.sbi-consent-btns{display:flex;flex-wrap:wrap;gap:10px}
+.sbi-consent-btns button{flex:1 1 140px;border:2px solid #fff;border-radius:8px;padding:9px 14px;font-weight:700;font-size:14px;cursor:pointer;background:transparent;color:#fff}
+.sbi-consent-btns button.sbi-primary{background:#fff;color:#0f172a}
+.sbi-consent-btns button:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+/* Clear the floating chat / translate widgets on phones */
+@media (max-width:575px){.sbi-consent{left:10px;right:10px;bottom:72px;padding:16px;max-height:calc(100vh - 96px)}}
+/* Consent line inside enquiry forms */
+.sbi-form-consent{flex:1 1 100%;width:100%;margin:6px 0 12px;font-size:13px;line-height:1.5;text-align:left}
+.sbi-form-consent label{display:flex;gap:8px;align-items:flex-start;margin:0;font-weight:400;cursor:pointer;color:inherit}
+.sbi-form-consent input[type=checkbox]{width:16px!important;height:16px!important;min-width:16px;margin:3px 0 0!important;padding:0!important;flex:0 0 auto;display:inline-block!important;appearance:auto;-webkit-appearance:checkbox}
+.sbi-form-consent a{color:inherit;text-decoration:underline}
+.sbi-form-consent small{display:block;margin-top:4px;font-size:12px;opacity:.85}
+</style>
+<div class="sbi-consent" id="sbi-consent" role="dialog" aria-labelledby="sbi-consent-title" aria-describedby="sbi-consent-desc">
+    <h2 id="sbi-consent-title">Your privacy choices</h2>
+    <p id="sbi-consent-desc">We use essential cookies to run this website. With your permission, we would also like to use analytics cookies to understand how the site is used, and advertising cookies. These are off unless you turn them on, and you can change your choice at any time from "Cookie Settings" in the footer. See our <a href="/cookie-policy">Cookie Policy</a> and <a href="/privacy-policy">Privacy Policy</a>.</p>
+    <div class="sbi-consent-opts">
+        <label><input type="checkbox" checked disabled> <span><strong>Essential</strong> (always on): needed for the site to work and to remember this choice.</span></label>
+        <label><input type="checkbox" id="sbi-consent-analytics"> <span><strong>Analytics</strong>: Google Analytics/Tag Manager and Usermaven measure visits and page usage.</span></label>
+        <label><input type="checkbox" id="sbi-consent-ads"> <span><strong>Advertising</strong>: Google AdSense and advertising measurement.</span></label>
+    </div>
+    <div class="sbi-consent-btns">
+        <button type="button" data-sbi-consent="reject">Reject non-essential</button>
+        <button type="button" data-sbi-consent="manage" class="sbi-manage">Manage choices</button>
+        <button type="button" data-sbi-consent="accept" class="sbi-primary">Accept all</button>
+    </div>
+</div>
+<script id="sbi-consent-js">
+(function () {
+    var box = document.getElementById('sbi-consent');
+    if (!box) { return; }
+    var an = document.getElementById('sbi-consent-analytics');
+    var ad = document.getElementById('sbi-consent-ads');
+    var manageBtn = box.querySelector('.sbi-manage');
+
+    function open(showOpts) {
+        var c = window.sbiConsent || {};
+        an.checked = !!c.analytics;
+        ad.checked = !!c.ads;
+        box.classList.toggle('show-opts', !!showOpts);
+        manageBtn.textContent = showOpts ? 'Save choices' : 'Manage choices';
+        box.classList.add('is-open');
+    }
+    function save(analytics, ads) {
+        var hadConsent = window.sbiConsent && (window.sbiConsent.analytics || window.sbiConsent.ads);
+        var c = { v: 1, analytics: !!analytics, ads: !!ads, ts: new Date().toISOString() };
+        try { localStorage.setItem('sbi_consent', JSON.stringify(c)); } catch (e) {}
+        window.sbiConsent = c;
+        if (typeof gtag === 'function') {
+            gtag('consent', 'update', {
+                analytics_storage: c.analytics ? 'granted' : 'denied',
+                ad_storage: c.ads ? 'granted' : 'denied',
+                ad_user_data: c.ads ? 'granted' : 'denied',
+                ad_personalization: c.ads ? 'granted' : 'denied'
+            });
+        }
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'sbi_consent_update', sbi_analytics: c.analytics, sbi_ads: c.ads });
+        box.classList.remove('is-open');
+        // Scripts already running cannot be unloaded; reload so a withdrawal takes effect immediately.
+        if (hadConsent && !(c.analytics && c.ads)) { location.reload(); return; }
+        if (window.sbiLoadConsented) { window.sbiLoadConsented(); }
+    }
+
+    box.addEventListener('click', function (e) {
+        var b = e.target.closest ? e.target.closest('[data-sbi-consent]') : null;
+        if (!b) { return; }
+        var act = b.getAttribute('data-sbi-consent');
+        if (act === 'accept') { save(true, true); }
+        else if (act === 'reject') { save(false, false); }
+        else if (act === 'manage') {
+            if (box.classList.contains('show-opts')) { save(an.checked, ad.checked); }
+            else { open(true); }
+        }
+    });
+    document.addEventListener('click', function (e) {
+        var l = e.target.closest ? e.target.closest('.sbi-cookie-settings') : null;
+        if (!l) { return; }
+        e.preventDefault();
+        open(true);
+    });
+    if (!window.sbiConsent) { open(false); }
+})();
+</script>
+<!-- End cookie consent banner -->
 
     </body>
 

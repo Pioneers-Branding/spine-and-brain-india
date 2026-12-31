@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="How risky is brain tumor surgery? A neurosurgeon explains what truly drives the risk, the possible complications, and how modern techniques keep most patients safe." />
+        <meta name="description" content="How risky is brain tumor surgery? This guide explains what truly drives the risk, the possible complications, and how modern techniques keep most patients safe." />
         <meta name="keywords" content="how risky is brain tumor surgery, brain tumor surgery risks, brain surgery complications, is brain surgery dangerous, awake craniotomy, neuronavigation, intraoperative MRI, brain tumor surgery success rate, eloquent brain areas, craniotomy recovery, neurological deficit after surgery, Dr. Arun Saroha, neurosurgeon India" />
 
         <title>How Risky Is Brain Tumor Surgery? An Honest Guide | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/how-risky-is-brain-tumor-surgery/" />
 <meta property="og:title" content="How Risky Is Brain Tumor Surgery? An Honest Guide | Dr. Arun Saroha" />
-<meta property="og:description" content="How risky is brain tumor surgery? A neurosurgeon explains what truly drives the risk, the possible complications, and how modern techniques keep most patients safe." />
+<meta property="og:description" content="How risky is brain tumor surgery? This guide explains what truly drives the risk, the possible complications, and how modern techniques keep most patients safe." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20Tumor%20Surgery.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/how-risky-is-brain-tumor-surgery/#article",
       "headline": "How Risky Is Brain Tumor Surgery?",
-      "description": "A neurosurgeon explains how risky brain tumor surgery really is — why the risk depends on tumor location, size, type and the surgical team, and how modern techniques keep most patients safe.",
+      "description": "This guide explains how risky brain tumor surgery really is — why the risk depends on tumor location, size, type and the surgical team, and how modern techniques keep most patients safe.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/how-risky-is-brain-tumor-surgery/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Brain%20Tumor%20Surgery.webp",
       "about": { "@type": "MedicalCondition", "name": "Brain Tumor Surgery" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -151,6 +141,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -186,11 +177,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain Tumor Surgery.webp" alt="Neurosurgical team performing brain tumor surgery with modern image-guided equipment">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Medically reviewed by Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Few sentences frighten a family more than &ldquo;you may need surgery on the brain.&rdquo; The idea of an operation so close to the seat of who we are — our thoughts, movements, speech and memories — naturally raises the question: <em>how risky is brain tumor surgery, really?</em> It is one of the most common and most important things patients ask, and it deserves a clear, honest answer.</p>
@@ -288,11 +280,12 @@
 
                                         <h2>When to consult a neurosurgeon like Dr. Arun Saroha</h2>
                                         <p>If a scan has shown a brain tumor, or a specialist has raised the possibility of surgery, the most valuable next step is an unhurried conversation with an experienced neurosurgeon. The risk of your particular operation can only be judged once your images, symptoms and general health are considered together — not from a statistic or an internet search.</p>
-                                        <p><strong>Dr. Arun Saroha</strong>, a leading neuro &amp; spine surgeon in India with over 26 years of experience, helps patients and families understand exactly this: what the tumor is likely to be, how risky surgery would be for them, which modern techniques would be used to keep them safe, and what recovery would look like. Whether the right answer is surgery, radiosurgery or careful observation, that decision is best made with expert guidance and a clear, honest explanation of your own situation.</p>
+                                        <p><strong>Dr. Arun Saroha</strong>, a neuro &amp; spine surgeon with over 26 years of experience, helps patients and families understand exactly this: what the tumor is likely to be, how risky surgery would be for them, which modern techniques would be used to keep them safe, and what recovery would look like. Whether the right answer is surgery, radiosurgery or careful observation, that decision is best made with expert guidance and a clear, honest explanation of your own situation.</p>
 
                                         <div class="blog-cta mt-4">
                                             <h3>Facing a decision about brain tumor surgery?</h3>
-                                            <p>Don&rsquo;t weigh the risks alone or from general averages online. Consult Dr. Arun Saroha, a leading neuro &amp; spine surgeon in India, for a clear, honest assessment of your tumor, your specific risks, and the safest way forward for you.</p>
+                                            <p>Don&rsquo;t weigh the risks alone or from general averages online. Consult Dr. Arun Saroha, a neuro &amp; spine surgeon, for a clear, honest assessment of your tumor, your specific risks, and the safest way forward for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -452,15 +445,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain tumour diagnosis and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain tumour diagnosis and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>
@@ -476,7 +463,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Brain Tumour Surgery Recovery \u2014 Patient Testimonial","description":"A patient shares their recovery journey after brain tumour surgery with neurosurgeon Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg","uploadDate":"2025-09-17","contentUrl":"https://www.youtube.com/watch?v=mOv1ZCC1UY8","embedUrl":"https://www.youtube-nocookie.com/embed/mOv1ZCC1UY8","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

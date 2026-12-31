@@ -6,6 +6,10 @@ RewriteBase /
 RewriteCond %{HTTP_HOST} ^www\.spineandbrainindia\.com$ [NC]
 RewriteRule ^(.*)$ https://spineandbrainindia.com/$1 [L,R=301]
 
+# Security: page generators/maintenance scripts write files and the old mailer relays form data.
+# They are run from the command line only, so block all web requests to them (with or without .php).
+RewriteRule ^(generate_[^/]*|add_locations_to_pages|add_schemas|add_youtube_videos|update_locations_design|verify_youtube_videos|test|test_cleaning|test_output|mail)(\.php)?/?$ - [F,L,NC]
+
 # 1. External redirect: /index.php to /
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /index\.php\ HTTP/ [NC]
 RewriteRule ^index\.php$ / [R=301,L]

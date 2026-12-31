@@ -5,11 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-<title>Best Neurologist in Bahadurgarh | Dr. Arun Saroha</title>
+<title>Neurologist in Bahadurgarh | Dr. Arun Saroha</title>
         
-<meta name="description" content="Consult the best neurologist in Bahadurgarh - Dr. Arun Saroha at Max Hospital. Expert care for brain, spine and nerve disorders with 26+ years experience. Book appointment now!" />
+<meta name="description" content="Consult a neurologist in Bahadurgarh - Dr. Arun Saroha at Max Hospital. Expert care for brain, spine and nerve disorders with 26+ years experience. Book appointment now!" />
         
-<meta name="keywords" content="Best neurosurgeon in Bahadurgarh, neurosurgeon in Bahadurgarh, Spine Surgeon in Bahadurgarh, Neurologist in Bahadurgarh, Best Neurologist in Bahadurgarh" />
+<meta name="keywords" content="neurosurgeon in Bahadurgarh, neurosurgeon in Bahadurgarh, Spine Surgeon in Bahadurgarh, Neurologist in Bahadurgarh, Neurologist in Bahadurgarh" />
 <link rel="canonical" href="https://spineandbrainindia.com/neurologist-in-bahadurgarh" />
        
        
@@ -37,8 +37,8 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/neurologist-in-bahadurgarh" />
-<meta property="og:title" content="Best Neurologist in Bahadurgarh | Dr. Arun Saroha" />
-<meta property="og:description" content="Seeking the Best Neurologist in Bahadurgarh? Dr. Arun Saroha is renowned for treating brain, spine, and neurological disorders with advanced care." />
+<meta property="og:title" content="Neurologist in Bahadurgarh | Dr. Arun Saroha" />
+<meta property="og:description" content="Seeking the Neurologist in Bahadurgarh? Dr. Arun Saroha is renowned for treating brain, spine, and neurological disorders with advanced care." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -48,15 +48,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bahadurgarh",
@@ -73,11 +68,6 @@
         "addressLocality": "Bahadurgarh",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -88,7 +78,7 @@
       "@type": "MedicalProcedure",
       "name": "Neurologist",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -103,7 +93,7 @@
                     <div class="container">
                         <div class="page-title-wrap text-center w-100">
                             <div class="page-title-inner d-inline-block">
-                                <h1 class="mb-0">Best Neurologist in Bahadurgarh: Dr. Arun Saroha </h1>
+                                <h1 class="mb-0">Neurologist in Bahadurgarh: Dr. Arun Saroha </h1>
                                 
                             </div>
                         </div><!-- Page Title Wrap -->
@@ -147,13 +137,13 @@
                       ><h2>About Doctor</h2></span>
                     
                     <!--<strong>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis.</strong>-->
-                    <p class="mb-0">Dr. Arun Saroha is widely regarded as the Best Neurologist in Bahadurgarh, offering exceptional care with over 26 years of experience in the field of neurosurgery and neurology. His expertise extends to treating a wide range of complex neurological conditions, including brain tumors, spine disorders, cerebrovascular diseases, and degenerative conditions of the nervous system. As a leading neurosurgeon and neurologist, Dr. Saroha employs the latest advancements and minimally invasive techniques to ensure reduced pain, quicker recovery, and optimal outcomes for his patients.</p>
+                    <p class="mb-0">Dr. Arun Saroha is widely regarded as the Neurologist in Bahadurgarh, offering exceptional care with over 26 years of experience in the field of neurosurgery and neurology. His expertise extends to treating a wide range of complex neurological conditions, including brain tumors, spine disorders, cerebrovascular diseases, and degenerative conditions of the nervous system. As a neurosurgeon and neurologist, Dr. Saroha employs the latest advancements and minimally invasive techniques to ensure reduced pain, quicker recovery, and optimal outcomes for his patients.</p>
                      <p class="mb-0">
                      Dr. Saroha is committed to precision and patient safety, providing each individual with personalized treatment plans that address their unique needs. His comprehensive consultations focus on educating patients about their condition and the most effective treatment options. Known for his compassionate approach, Dr. Saroha ensures that every patient feels confident and supported throughout their journey to recovery. 
                     </p>
                     
                     <p class= "mb-0">
-                        Staying at the forefront of neurology and neurosurgery, Dr. Saroha continually updates his skills to offer cutting-edge treatments for conditions such as spinal stenosis, brain tumors, and nerve disorders. Recognized as the Best Neurologist in Bahadurgarh, he leverages advanced technology and his extensive experience to deliver successful outcomes and improve the quality of life for his patients.</p>
+                        Staying at the forefront of neurology and neurosurgery, Dr. Saroha continually updates his skills to offer cutting-edge treatments for conditions such as spinal stenosis, brain tumors, and nerve disorders. Recognized as the Neurologist in Bahadurgarh, he leverages advanced technology and his extensive experience to deliver successful outcomes and improve the quality of life for his patients.</p>
 
                     <!--<span class="about-time d-block"><span class="scndry-clr">Every Week:</span> Monday To Friday: 9:00am to 5:00pm</span>-->
                   </div>
@@ -219,21 +209,6 @@
                       <i style="font-size: 0px"
                         ><img
                           class="icon-img1"
-                          src="assets/img/icons/icon_6.webp" alt="A Happy Smiley Face potraying a happy face."
-                      /></i>
-                      <div class="fact-box-inner">
-                        <span style="color: white" class="scndry-clr d-block"
-                          ><i class="counter">100</i>%</span
-                        >
-                        <h4 class="mb-0">Patient Satisfaction Rate</h4>
-                      </div>
-                    </div>
-                    <div
-                      class="fact-box position-relative d-flex flex-wrap w-100 blue-layer-text-small-div"
-                    >
-                      <i style="font-size: 0px"
-                        ><img
-                          class="icon-img1"
                           src="assets/img/icons/icon_7.webp" alt="A start Badge Icon Displaying Years of Experience."
                       /></i>
                       <div class="fact-box-inner">
@@ -243,24 +218,7 @@
                         <h4 class="mb-0">Years of Experience</h4>
                       </div>
                     </div>
-                    <div
-                      class="fact-box position-relative d-flex flex-wrap w-100 blue-layer-text-small-div"
-                    >
-                      <i style="font-size: 0px"
-                        ><img
-                          class="icon-img1"
-                          src="assets/img/icons/icon_5.webp" alt = "A Brain Image Illustrating Successful Surgeries."
-                      /></i>
-                      <div class="fact-box-inner">
-                        <span style="color: white" class="scndry-clr d-block"
-                          ><i class="counter">9000</i>+</span
-                        >
-                        <h4 class="mb-0">
-                          Brain & Spine Surgeries
-                        </h4>
-                      </div>
                     </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -440,7 +398,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Neurologist in Bahadurgarh: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on neurological conditions and brain care for patients in Bahadurgarh and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on neurological conditions and brain care for patients in Bahadurgarh and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

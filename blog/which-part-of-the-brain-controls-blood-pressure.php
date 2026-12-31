@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="The medulla oblongata in the brainstem is the main part of the brain that controls blood pressure — a neurosurgeon explains the baroreflex and vasomotor centre." />
+        <meta name="description" content="The medulla oblongata in the brainstem is the main part of the brain that controls blood pressure — this guide explains the baroreflex and vasomotor centre." />
         <meta name="keywords" content="which part of the brain controls blood pressure, medulla oblongata, vasomotor centre, cardiovascular centre, baroreceptor reflex, baroreflex, brainstem blood pressure, autonomic nervous system, hypothalamus, sympathetic nervous system, Cushing reflex, hypertension and the brain, Dr. Arun Saroha, neurosurgeon India" />
 
         <title>Which Part of the Brain Controls Blood Pressure? | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/which-part-of-the-brain-controls-blood-pressure/" />
 <meta property="og:title" content="Which Part of the Brain Controls Blood Pressure? | Dr. Arun Saroha" />
-<meta property="og:description" content="The medulla oblongata in the brainstem is the main part of the brain that controls blood pressure — a neurosurgeon explains the baroreflex and vasomotor centre." />
+<meta property="og:description" content="The medulla oblongata in the brainstem is the main part of the brain that controls blood pressure — this guide explains the baroreflex and vasomotor centre." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20surgery_11zon.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/which-part-of-the-brain-controls-blood-pressure/#article",
       "headline": "Which Part of the Brain Controls Blood Pressure?",
-      "description": "A neurosurgeon explains that the medulla oblongata in the brainstem controls blood pressure through the vasomotor centre and the baroreceptor reflex, working with the hypothalamus and autonomic nervous system.",
+      "description": "This guide explains that the medulla oblongata in the brainstem controls blood pressure through the vasomotor centre and the baroreceptor reflex, working with the hypothalamus and autonomic nervous system.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/which-part-of-the-brain-controls-blood-pressure/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Brain%20surgery_11zon.webp",
       "about": { "@type": "MedicalCondition", "name": "Blood Pressure Regulation (Brainstem/Autonomic)" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -151,6 +141,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -186,11 +177,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain surgery_11zon.webp" alt="Illustration of the brainstem and medulla oblongata, the part of the brain that controls blood pressure">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Medically reviewed by Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Your blood pressure changes hundreds of times a day — it rises when you climb stairs, dips when you sleep, and corrects itself the instant you stand up from a chair. All of this happens automatically, without a single conscious thought. So which part of the brain quietly manages this constant balancing act?</p>
@@ -264,11 +256,12 @@
                                         <h2>When should you consult a neurosurgeon like Dr. Arun Saroha?</h2>
                                         <p>Understanding how the brain controls blood pressure is reassuring, but it is also worth knowing when curiosity should become a consultation. Everyday high blood pressure is usually managed superbly well by your physician or cardiologist with lifestyle changes and medication, and most people never need a neurosurgeon.</p>
                                         <p>A neurosurgical opinion becomes relevant in specific situations: when a scan has revealed a <strong>brain or brainstem tumour, an aneurysm, a bleed, or a pressure problem such as hydrocephalus</strong>; after a significant <strong>head injury</strong> with neurological symptoms; or when high blood pressure comes together with warning signs like a sudden severe headache, vision changes, confusion or one-sided weakness. Blood pressure that is severe, sudden or resistant to several medications also deserves a careful search for an underlying cause.</p>
-                                        <p>Conditions involving the brainstem, brain vessels and raised intracranial pressure are among the most delicate in medicine, and experience matters. <strong>Dr. Arun Saroha</strong>, a leading neuro and spine surgeon with more than 26 years of experience, evaluates such cases to determine the safest path forward — whether that means close monitoring, medical treatment or surgery. This article is for education only and is not a substitute for a personal assessment by a qualified doctor; if in doubt, always seek professional medical advice.</p>
+                                        <p>Conditions involving the brainstem, brain vessels and raised intracranial pressure are among the most delicate in medicine, and experience matters. <strong>Dr. Arun Saroha</strong>, a neuro and spine surgeon with more than 26 years of experience, evaluates such cases to determine the safest path forward — whether that means close monitoring, medical treatment or surgery. This article is for education only and is not a substitute for a personal assessment by a qualified doctor; if in doubt, always seek professional medical advice.</p>
 
                                         <div class="blog-cta mt-4">
                                             <h3>Worried about blood pressure and a brain condition?</h3>
-                                            <p>If a scan has shown a brain tumour, aneurysm, bleed or pressure problem — or if very high blood pressure is coming with headaches, vision changes or weakness — do not delay. Consult Dr. Arun Saroha, one of India's leading neuro &amp; spine surgeons, for an expert assessment and a clear plan.</p>
+                                            <p>If a scan has shown a brain tumour, aneurysm, bleed or pressure problem — or if very high blood pressure is coming with headaches, vision changes or weakness — do not delay. Consult Dr. Arun Saroha, neuro &amp; spine surgeon, for an expert assessment and a clear plan.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -429,7 +422,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain health, memory and nutrition &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain health, memory and nutrition &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

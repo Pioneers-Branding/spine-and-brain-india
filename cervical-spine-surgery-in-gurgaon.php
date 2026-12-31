@@ -19,7 +19,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/cervical-spine-surgery-in-gurgaon" />
-<meta property="og:title" content="Dr. Arun Saroha: Best Neurosurgeon &amp; Spine Surgeon in India" />
+<meta property="og:title" content="Dr. Arun Saroha: Neurosurgeon &amp; Spine Surgeon for Patients in India" />
 <meta property="og:description" content="" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -30,15 +30,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Gurgaon",
@@ -55,11 +50,6 @@
         "addressLocality": "Gurgaon",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -70,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Cervical Spine Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -112,7 +102,7 @@
                                         
                                         
                                         <p class="mb-0">Cervical spine surgery is a complex medical procedure that requires expert care and attention. The cervical spine is the upper part of the spinal cord that consists of seven vertebrae, and any damage or injury to this area can cause severe pain and discomfort. If you are looking for the best cervical spine treatment in Gurgaon, then look no further than Dr. Arun Saroha.
-Dr. Saroha is a famous neurosurgeon who practices at Max Super Specialty Hospital, Saket. He has a vast experience of over 26 years in neurosurgery and spine surgery and has treated numerous patients suffering from cervical spine disorders. In this article, we will discuss cervical spine surgery in Gurgaon, cervical spine treatment in Gurgaon, cervical spine treatment cost in Gurgaon, and the best doctor for cervical spine surgery.
+Dr. Saroha is a famous neurosurgeon who practices at Max Super Specialty Hospital, Saket. He has a vast experience of over 26 years in neurosurgery and spine surgery and has treated numerous patients suffering from cervical spine disorders. In this article, we will discuss cervical spine surgery in Gurgaon, cervical spine treatment in Gurgaon, cervical spine treatment cost in Gurgaon, and a doctor for cervical spine surgery.
 </p>
 
                                         
@@ -156,9 +146,9 @@ Dr. Arun Saroha offers comprehensive care for all cervical spine problems, inclu
                                        
                                        
                                        
-                                       <h3>Best Doctor for Cervical Spine Surgery in Gurgaon: Dr. Arun Saroha
+                                       <h3>Doctor for Cervical Spine Surgery in Gurgaon: Dr. Arun Saroha
 </h3>
-                                      <p>Are you suffering from cervical spine problems and looking for the best doctor for cervical spine surgery in Gurgaon? Look no further than Dr. Arun Saroha, a renowned neurosurgeon practicing at Max Super Specialty Hospital, Saket.
+                                      <p>Are you suffering from cervical spine problems and looking for a doctor for cervical spine surgery in Gurgaon? Look no further than Dr. Arun Saroha, a renowned neurosurgeon practicing at Max Super Specialty Hospital, Saket.
 Dr. Saroha is a highly qualified and experienced neurosurgeon with expertise in various domains of Neurosurgery and Spine Surgery. He has a vast experience of 13 years of working with some Neurosurgical hospitals like VIMHANS, Paras Hospital, and Artemis Hospitals. He presently provides his services in Max Hospital, Gurgaon, and Saket.
 </p>
                                        
@@ -171,7 +161,7 @@ Dr. Saroha is a highly qualified and experienced neurosurgeon with expertise in 
                                         <h3 class="mb-0">Why Choose Dr. Arun Saroha for Cervical Spine Surgery?</h3>
                                         
                                         
-                                <p class="mb-0"> Dr. Saroha is a reputed name in the field of neurosurgery, and for a good reason. Here are some reasons why he is the best doctor for cervical spine surgery in Gurgaon:
+                                <p class="mb-0"> Dr. Saroha is a reputed name in the field of neurosurgery, and for a good reason. Here are some reasons why he is a doctor for cervical spine surgery in Gurgaon:
 Expertise: Dr. Saroha has more than 26 years of experience in neurosurgery and has expertise in treating brain & spine disorders like Degenerative Spine Disorders, Brain Tumors, Disc Replacements, Paediatric Neurosurgeries, and many more. He is well-versed in the latest techniques and technologies for cervical spine surgery.
 Qualifications: Dr. Saroha has graduated and post-graduated from Rabindranath Tagore Medical College, Udaipur, and has done his M.Ch in NeuroSurgery from Postgraduate Institute of Medical Education & Research (PGIMER), Chandigarh. He has also been honored with many prestigious awards in the field of neurosurgery, including the Spine Surgeon Award by Big Research Awards.
 Experience: Dr. Saroha has performed more than nine thousand surgeries successfully so far and has a large number of patients coming from across the world. He has a passion for improving the quality of life of patients who are suffering from brain & spine problems, and through his skills and knowledge, he provides them with the possible treatment.
@@ -217,7 +207,7 @@ Affordable Cost: Dr. Saroha provides affordable cervical spine treatment in Gurg
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Cervical Spine Surgery in Gurgaon: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on spine health and surgery for patients in Gurgaon and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on spine health and surgery for patients in Gurgaon and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">
@@ -225,12 +215,6 @@ Affordable Cost: Dr. Saroha provides affordable cervical spine treatment in Gurg
             <button type="button" class="sbi-vid-thumb" data-ytid="wJTbhjE8ol0" data-title="Top Spine Pain Relief Tips" style="background-image:url('https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg')" aria-label="Play video: Top Spine Pain Relief Tips"><span class="sbi-vid-play"></span></button>
           </div>
           <p class="sbi-vid-title">Top Spine Pain Relief Tips</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
         </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">

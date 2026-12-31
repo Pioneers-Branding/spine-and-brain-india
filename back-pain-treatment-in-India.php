@@ -5,11 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         
-<title>Back Pain Treatment in India | Best Spine Specialist Dr. Arun Saroha</title>
+<title>Back Pain Treatment in India | Spine Specialist Dr. Arun Saroha</title>
         
 <meta name="description" content="Suffering from chronic back pain? Dr. Arun Saroha offers advanced non-surgical and minimally invasive spine surgery in India. Book your consultation today." />
         
-<meta name="keywords" content="best back pain treatment in india, Back Pain Specialist in India, spine surgeon india, minimally invasive spine surgery india, lower back pain treatment" />
+<meta name="keywords" content="back pain treatment in india, Back Pain Specialist in India, spine surgeon india, minimally invasive spine surgery india, lower back pain treatment" />
 <link rel="canonical" href="https://spineandbrainindia.com/back-pain-treatment-in-India" />
 
         
@@ -501,14 +501,14 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/back-pain-treatment-in-India" />
-<meta property="og:title" content="Back Pain Treatment in India | Best Spine Specialist Dr. Arun Saroha" />
+<meta property="og:title" content="Back Pain Treatment in India | Spine Specialist Dr. Arun Saroha" />
 <meta property="og:description" content="Suffering from chronic back pain? Dr. Arun Saroha offers advanced non-surgical and minimally invasive spine surgery in India. Book your consultation today." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
 <meta property="og:locale" content="en_IN" />
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Back Pain Treatment in India | Best Spine Specialist Dr. Arun Saroha" />
+<meta name="twitter:title" content="Back Pain Treatment in India | Spine Specialist Dr. Arun Saroha" />
 <meta name="twitter:description" content="Suffering from chronic back pain? Dr. Arun Saroha offers advanced non-surgical and minimally invasive spine surgery in India. Book your consultation today." />
 <meta name="twitter:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
@@ -519,15 +519,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
       "description": "Dr. Arun Saroha is a premier neurosurgeon and spine specialist in India with 26+ years experience and 9,000+ successful spine surgeries.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -544,11 +539,6 @@
         "addressLocality": "India",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -561,7 +551,7 @@
       "procedureType": "Surgical and Non-Surgical",
       "description": "Comprehensive back pain treatment in India including physical therapy, medications, microdiscectomy, minimally invasive spinal fusion, and artificial disc replacement.",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     },
     {
@@ -812,10 +802,10 @@
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
                     <p class="lead mt-3 fs-6 fs-md-5">
-                        Dr. Arun Saroha is widely recognized as the Best Doctor for Back Pain Treatment in India, offering unparalleled expertise and compassionate care for patients suffering from various spine-related conditions. With over 26 years of experience in neurosurgery and spine surgery, Dr. Saroha has successfully treated thousands of patients with chronic back pain, providing them with long-lasting relief and improved quality of life.
+                        Dr. Arun Saroha, a neurosurgeon, treats patients from India for back pain and patients suffering from various spine-related conditions. With over 26 years of experience in neurosurgery and spine surgery, Dr. Saroha has successfully treated thousands of patients with chronic back pain, providing them with long-lasting relief and improved quality of life.
                     </p>    
                     <p class="lead fs-6 fs-md-5">
-                        Dr. Saroha's approach to back pain treatment is comprehensive, addressing both medical and surgical options. He specializes in treating complex spine conditions such as degenerative spine disorders, herniated discs, and spinal stenosis. His expertise in minimally invasive spine surgery ensures faster recovery times, less post-operative pain, and reduced scarring, making him a top choice for patients looking for advanced back pain treatment.
+                        Dr. Saroha's approach to back pain treatment is comprehensive, addressing both medical and surgical options. He specializes in treating complex spine conditions such as degenerative spine disorders, herniated discs, and spinal stenosis. His expertise in minimally invasive spine surgery ensures faster recovery times, less post-operative pain, and reduced scarring, making him an option for patients looking for advanced back pain treatment.
                     </p>
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -894,8 +884,8 @@
                         <div class="container">
                             
                             <!--<div class="team-detail-wrap">-->
-                            <!--   <h3 class="mb-0">Best Doctor for Cervical Spondylosis in India</h3>-->
-                            <!--   <p>Dr. Arun Saroha is a renowned neurosurgeon with expertise in treating cervical spondylosis. He has participated in various symposiums and workshops and has attended various national and international</p>-->
+                            <!--   <h3 class="mb-0">Doctor for Cervical Spondylosis in India</h3>-->
+                            <!--   <p>Dr. Arun Saroha is a neurosurgeon with expertise in treating cervical spondylosis. He has participated in various symposiums and workshops and has attended various national and international</p>-->
                                
                             <!--</div>-->
                             
@@ -1135,15 +1125,9 @@ document.getElementById("toggleLocations").addEventListener("click", function() 
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Back Pain Treatment in India: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on back pain relief and treatment for patients in India and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on back pain relief and treatment for patients in India and across India.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="KBrY8kbD0p4" data-title="Back Pain Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg')" aria-label="Play video: Back Pain Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Back Pain Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="wJTbhjE8ol0" data-title="Top Spine Pain Relief Tips" style="background-image:url('https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg')" aria-label="Play video: Top Spine Pain Relief Tips"><span class="sbi-vid-play"></span></button>

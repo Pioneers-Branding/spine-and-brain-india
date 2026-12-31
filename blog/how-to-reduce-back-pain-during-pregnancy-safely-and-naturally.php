@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/how-to-reduce-back-pain-during-pregnancy-safely-and-naturally/#article",
       "headline": "How to Reduce Back Pain During Pregnancy Safely and Naturally",
-      "description": "A neurosurgeon explains why back pain is common in pregnancy and how to relieve it safely and naturally with posture, gentle exercise, sleep positions, support belts, and warning signs to watch for.",
+      "description": "This guide explains why back pain is common in pregnancy and how to relieve it safely and naturally with posture, gentle exercise, sleep positions, support belts, and warning signs to watch for.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/how-to-reduce-back-pain-during-pregnancy-safely-and-naturally/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/back%20pain%201.webp",
       "about": { "@type": "MedicalCondition", "name": "Back Pain During Pregnancy (Pregnancy-Related Low Back Pain)" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/back pain 1.webp" alt="Pregnant woman holding her lower back to ease back pain during pregnancy">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Reviewed by: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>If you are expecting and your lower back has started to ache, you are far from alone. Back pain is one of the most common complaints in pregnancy — more than half of all expectant mothers experience it at some point, most often as the bump grows in the second and third trimesters. For many women it is simply an uncomfortable but expected part of the journey to motherhood.</p>
@@ -287,7 +279,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Struggling With Persistent or Severe Back Pain?</h3>
-                                            <p>If your back or leg pain in pregnancy is severe, radiating or accompanied by numbness, tingling or weakness, do not ignore it. After checking with your obstetrician, you can consult Dr. Arun Saroha, a leading neuro &amp; spine surgeon, for a safe and thorough evaluation and clear guidance on the next steps.</p>
+                                            <p>If your back or leg pain in pregnancy is severe, radiating or accompanied by numbness, tingling or weakness, do not ignore it. After checking with your obstetrician, you can consult Dr. Arun Saroha, a neuro &amp; spine surgeon, for a safe and thorough evaluation and clear guidance on the next steps.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -431,8 +424,8 @@ document.addEventListener('click', function (e) {
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/how-to-reduce-back-pain-after-c-section/">How to Reduce Back Pain After a C-Section: A Practical Guide</a></li>
                             <li><a href="/blog/back-pain-in-the-morning/">Back Pain in the Morning: Why It Happens and How to Fix It</a></li>
-                            <li><a href="/blog/easy-tips-to-avoid-back-pain-quickly/">Easy Tips to Avoid Back Pain Quickly: A Neurosurgeon&#039;s Guide</a></li>
-                            <li><a href="/blog/how-to-cure-back-pain-after-cesarean/">How to Cure Back Pain After a Cesarean: Causes, Relief and Prevention</a></li>
+                            <li><a href="/blog/easy-tips-to-avoid-back-pain-quickly/">Easy Tips to Avoid Back Pain Quickly: A Patient Guide</a></li>
+                            <li><a href="/blog/how-to-cure-back-pain-after-cesarean/">How to Relieve Back Pain After a Cesarean: Causes, Relief and Prevention</a></li>
                 </ul>
             </div>
         </div>
@@ -446,15 +439,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on back pain relief and treatment &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on back pain relief and treatment &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="KBrY8kbD0p4" data-title="Back Pain Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg')" aria-label="Play video: Back Pain Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Back Pain Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="wJTbhjE8ol0" data-title="Top Spine Pain Relief Tips" style="background-image:url('https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg')" aria-label="Play video: Top Spine Pain Relief Tips"><span class="sbi-vid-play"></span></button>
@@ -470,7 +457,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Back Pain Treatment \u2014 Patient Testimonial","description":"A patient shares their experience of successful back pain treatment with Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg","uploadDate":"2025-09-11","contentUrl":"https://www.youtube.com/watch?v=KBrY8kbD0p4","embedUrl":"https://www.youtube-nocookie.com/embed/KBrY8kbD0p4","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Spine Pain Relief Tips","description":"Dr. Arun Saroha shares expert tips for relieving spine and back pain.","thumbnailUrl":"https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg","uploadDate":"2024-08-09","contentUrl":"https://www.youtube.com/watch?v=wJTbhjE8ol0","embedUrl":"https://www.youtube-nocookie.com/embed/wJTbhjE8ol0","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Disc Problem & Herniated Disc Treatment","description":"Dr. Arun Saroha explains herniated (slipped) disc problems and treatment options.","thumbnailUrl":"https://i.ytimg.com/vi/ClE0JRMY1iE/hqdefault.jpg","uploadDate":"2025-07-23","contentUrl":"https://www.youtube.com/watch?v=ClE0JRMY1iE","embedUrl":"https://www.youtube-nocookie.com/embed/ClE0JRMY1iE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Top Spine Pain Relief Tips","description":"Dr. Arun Saroha shares expert tips for relieving spine and back pain.","thumbnailUrl":"https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg","uploadDate":"2024-08-09","contentUrl":"https://www.youtube.com/watch?v=wJTbhjE8ol0","embedUrl":"https://www.youtube-nocookie.com/embed/wJTbhjE8ol0","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Disc Problem & Herniated Disc Treatment","description":"Dr. Arun Saroha explains herniated (slipped) disc problems and treatment options.","thumbnailUrl":"https://i.ytimg.com/vi/ClE0JRMY1iE/hqdefault.jpg","uploadDate":"2025-07-23","contentUrl":"https://www.youtube.com/watch?v=ClE0JRMY1iE","embedUrl":"https://www.youtube-nocookie.com/embed/ClE0JRMY1iE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

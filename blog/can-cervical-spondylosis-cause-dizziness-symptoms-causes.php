@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Can cervical spondylosis cause dizziness? A neurosurgeon explains cervicogenic dizziness, its symptoms and causes, how it differs from vertigo, and when to see a doctor." />
+        <meta name="description" content="Can cervical spondylosis cause dizziness? This guide explains cervicogenic dizziness, its symptoms and causes, how it differs from vertigo, and when to see a doctor." />
         <meta name="keywords" content="can cervical spondylosis cause dizziness, cervicogenic dizziness, cervical vertigo, cervical spondylosis dizziness symptoms, cervical spondylosis causes, neck related dizziness, dizziness and neck pain, vertebrobasilar insufficiency, proprioception dizziness, cervical spondylosis treatment, neck spondylosis vertigo, Dr. Arun Saroha" />
 
         <title>Can Cervical Spondylosis Cause Dizziness? Symptoms & Causes | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_IN" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/can-cervical-spondylosis-cause-dizziness-symptoms-causes/" />
 <meta property="og:title" content="Can Cervical Spondylosis Cause Dizziness? Symptoms & Causes | Dr. Arun Saroha" />
-<meta property="og:description" content="Can cervical spondylosis cause dizziness? A neurosurgeon explains cervicogenic dizziness, its symptoms and causes, how it differs from vertigo, and when to see a doctor." />
+<meta property="og:description" content="Can cervical spondylosis cause dizziness? This guide explains cervicogenic dizziness, its symptoms and causes, how it differs from vertigo, and when to see a doctor." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Cervical%20Spine.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/can-cervical-spondylosis-cause-dizziness-symptoms-causes/#article",
       "headline": "Can Cervical Spondylosis Cause Dizziness? Symptoms and Causes Explained",
-      "description": "A neurosurgeon explains whether cervical spondylosis can cause dizziness, how cervicogenic dizziness happens, its symptoms and causes, how it is told apart from other vertigo, and when to seek help.",
+      "description": "This guide explains whether cervical spondylosis can cause dizziness, how cervicogenic dizziness happens, its symptoms and causes, how it is told apart from other vertigo, and when to seek help.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/can-cervical-spondylosis-cause-dizziness-symptoms-causes/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Cervical%20Spine.webp",
       "about": { "@type": "MedicalCondition", "name": "Cervical Spondylosis" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/about",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -74,13 +69,8 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Cervical Spine.webp" alt="Diagram of the cervical spine illustrating how neck spondylosis can be linked to dizziness and unsteadiness">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Reviewed by: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>If you live with a stiff, aching neck and also feel unsteady, light-headed or off balance, it is natural to wonder whether the two are connected. A very common question in the clinic is simple: <strong>can cervical spondylosis cause dizziness?</strong> The short answer is yes, it can contribute to a particular kind of dizziness doctors call <strong>cervicogenic dizziness</strong> — but it is one of several possible causes, and other, sometimes more common, reasons must be ruled out first.</p>
@@ -283,7 +275,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Struggling with dizziness and a stiff, aching neck?</h3>
-                                            <p>If your dizziness keeps returning, is linked to neck pain, or is affecting your daily life, do not simply put up with it. Consult Dr. Arun Saroha, a leading neuro and spine surgeon in India, for an assessment that looks at your neck, balance and other possible causes together — so you get the right diagnosis and a safe, effective plan.</p>
+                                            <p>If your dizziness keeps returning, is linked to neck pain, or is affecting your daily life, do not simply put up with it. Consult Dr. Arun Saroha, a neuro and spine surgeon, for an assessment that looks at your neck, balance and other possible causes together — so you get the right diagnosis and a safe, effective plan.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -444,7 +437,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on spine health and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on spine health and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

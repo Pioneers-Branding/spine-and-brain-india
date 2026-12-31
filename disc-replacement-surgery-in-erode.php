@@ -7,9 +7,9 @@
         
 <title>Artificial Disc Replacement Surgery in Erode | Dr. Arun Saroha</title>
         
-<meta name="description" content="Get artificial disc replacement surgery in Erode by Dr. Arun Saroha. Minimally invasive techniques for lasting pain relief and restored mobility. 9000+ surgeries. Consult today!" />
+<meta name="description" content="Get artificial disc replacement surgery in Erode by Dr. Arun Saroha. Minimally invasive techniques for lasting pain relief and restored mobility. Consult today!" />
         
-<meta name="keywords" content="Disc Replacement Surgery in Erode, Disc Replacement Surgeon, Best Disc Replacement Care" />
+<meta name="keywords" content="Disc Replacement Surgery in Erode, Disc Replacement Surgeon, Disc Replacement Care" />
 <link rel="canonical" href="https://spineandbrainindia.com/disc-replacement-surgery-in-tamil-nadu" />
         
         
@@ -80,7 +80,7 @@
       "name": "Why choose Dr. Arun Saroha for artificial disc replacement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is a veteran neurosurgeon with decades of spine surgery experience. His precision, success rate, and compassionate care make him a top choice."
+        "text": "Dr. Arun Saroha is a veteran neurosurgeon with decades of spine surgery experience. His precision, success rate, and compassionate care make him an option."
       }
     }
   ]
@@ -294,15 +294,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Erode",
@@ -319,11 +314,6 @@
         "addressLocality": "Erode",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -334,7 +324,7 @@
       "@type": "MedicalProcedure",
       "name": "Disc Replacement Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -407,7 +397,7 @@
                                         
                                         <!--<h2 class="mb-0 mt-5">Why Choose Dr. Arun Saroha for Disc Replacement Surgery in Erode?</h2><br><br>-->
                                         <!--<p>When it comes to Disc Replacement Surgery in Erode, Dr. Arun Saroha stands out as one of the most trusted and experienced spine surgeons. With over two decades of expertise in spine and brain surgeries, Dr. Saroha has performed numerous successful disc replacement procedures, helping patients regain their mobility and live pain-free lives. As the Director of Spine and Brain Erode, Dr. Saroha is renowned for his minimally invasive surgical techniques, ensuring quicker recovery times and fewer complications for his patients.</p>-->
-                                        <!--<p>Dr. Saroha uses the latest advancements in spinal surgery and state-of-the-art equipment to provide personalized care for each patient. His approach includes a thorough diagnosis, treatment plan, and follow-up to ensure long-lasting results. His proficiency in disc replacement surgery, combined with a patient-centric focus, makes him a top choice for patients seeking the best care for their spine health.</p>-->
+                                        <!--<p>Dr. Saroha uses the latest advancements in spinal surgery and state-of-the-art equipment to provide personalized care for each patient. His approach includes a thorough diagnosis, treatment plan, and follow-up to ensure long-lasting results. His proficiency in disc replacement surgery, combined with a patient-centric focus, makes him an option for patients seeking the best care for their spine health.</p>-->
                                         
                         <div class="service-header mt-4">
                 <h2>Why Choose Dr. Arun Saroha for Cervical Spine Surgery in Erode?</h2>
@@ -425,10 +415,10 @@
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
                     <p class="lead mt-3 fs-6 fs-md-5">
-                        Dr. Arun Saroha is widely recognized as the Best Doctor for Back Pain Treatment in Erode, offering unparalleled expertise and compassionate care for patients suffering from various spine-related conditions. With over 26 years of experience in neurosurgery and spine surgery, Dr. Saroha has successfully treated thousands of patients with chronic back pain, providing them with long-lasting relief and improved quality of life.
+                        Dr. Arun Saroha, a neurosurgeon, treats patients from Erode for back pain and patients suffering from various spine-related conditions. With over 26 years of experience in neurosurgery and spine surgery, Dr. Saroha has successfully treated thousands of patients with chronic back pain, providing them with long-lasting relief and improved quality of life.
                     </p>    
                     <p class="lead fs-6 fs-md-5">
-                        Dr. Saroha's approach to back pain treatment is comprehensive, addressing both medical and surgical options. He specializes in treating complex spine conditions such as degenerative spine disorders, herniated discs, and spinal stenosis. His expertise in minimally invasive spine surgery ensures faster recovery times, less post-operative pain, and reduced scarring, making him a top choice for patients looking for advanced back pain treatment.
+                        Dr. Saroha's approach to back pain treatment is comprehensive, addressing both medical and surgical options. He specializes in treating complex spine conditions such as degenerative spine disorders, herniated discs, and spinal stenosis. His expertise in minimally invasive spine surgery ensures faster recovery times, less post-operative pain, and reduced scarring, making him an option for patients looking for advanced back pain treatment.
                     </p>
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -594,7 +584,7 @@
                     <div class="container">
                         <div class="request-consult-wrap d-flex flex-wrap align-items-center position-relative w-100">
                             <div class="request-consult-title">
-                                <h3 class="mb-0"> Consult Dr. Arun Saroha, For The Best Disc Replacement Surgery in Erode</h3>
+                                <h3 class="mb-0"> Consult Dr. Arun Saroha, For The Disc Replacement Surgery in Erode</h3>
                                
                             </div>
                             <div class="request-consult-form">
@@ -668,7 +658,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Disc Replacement Surgery in Erode: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on artificial disc replacement surgery for patients in Erode and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on artificial disc replacement surgery for patients in Erode and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

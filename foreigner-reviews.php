@@ -30,15 +30,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -55,11 +50,6 @@
         "addressLocality": "India",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -70,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Foreigner Reviews",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -354,7 +344,7 @@
                                     <img class="img-fluid w-100" src="assets/images/resources/best-neurosurgeon-in-india.webp" alt="Gallery Image 4">
                                     <div class="gallery-info position-absolute">
                                         <h3 class="mb-0">Steps to Overcoming Teenage Anger hfjfjfh</h3>
-                                        <!--<iframe width="420" height="746" src="https://www.youtube.com/embed/W4OpehVrPcg" title="Dr Arun Saroha: Neurosurgery Expert | Best Neurosurgeon In India | Best Spine Surgeon in India" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>-->
+                                        <!--<iframe width="420" height="746" src="https://www.youtube.com/embed/W4OpehVrPcg" title="Dr Arun Saroha: Neurosurgery Expert | Neurosurgeon In India | Spine Surgeon in India" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>-->
                                         <a class="d-inline-block" href="https://youtu.be/W4OpehVrPcg" data-fancybox title=""><i class="flaticon-plus"></i></a>
                                     </div>
                                 </div>

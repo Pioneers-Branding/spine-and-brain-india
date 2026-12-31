@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/how-to-remove-brain-tumor-surgery/#article",
       "headline": "How Is a Brain Tumor Removed? Surgery Types, Steps and Recovery",
-      "description": "A neurosurgeon explains how a brain tumour is removed: craniotomy, endoscopic and transnasal surgery, awake craniotomy, biopsy, pre-op planning and recovery.",
+      "description": "This guide explains how a brain tumour is removed: craniotomy, endoscopic and transnasal surgery, awake craniotomy, biopsy, pre-op planning and recovery.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/how-to-remove-brain-tumor-surgery/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Brain%20Tumor%20Surgery.webp",
       "about": { "@type": "MedicalCondition", "name": "Brain Tumor" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -118,7 +108,7 @@
         {
           "@type": "Question",
           "name": "How long does recovery take after brain tumour surgery?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most people stay in hospital for a few days to about a week, often with a short period in a high-dependency or intensive care unit right after surgery. Simple daily activities usually resume within a couple of weeks, while returning to work, driving and full routine typically takes about four to eight weeks. Recovery varies with the tumour type, its location and whether further treatment such as radiation is needed. Your surgeon and rehabilitation team guide the pace." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Most people stay in hospital for a few days to about a week, often with a short period in a high-dependency or intensive care unit right after surgery. Simple daily activities usually resume within a couple of weeks, while returning to work and a full routine often takes about four to eight weeks. Driving is different: restart only when your neurosurgeon confirms it is safe, which can take many months if you have had a seizure. Recovery varies with the tumour type, its location and whether further treatment such as radiation is needed. Your surgeon and rehabilitation team guide the pace." }
         },
         {
           "@type": "Question",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,16 +176,17 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain Tumor Surgery.webp" alt="Neurosurgical team removing a brain tumour in an operating theatre using a microscope and computer-guided navigation">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expertise: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Few words are as frightening to hear as &ldquo;brain tumour.&rdquo; And almost every patient and family, once the shock settles, asks the same practical question: <strong>how is a brain tumour actually removed?</strong> The idea of an operation on the brain sounds overwhelming, and it is natural to imagine the worst. The reality of modern neurosurgery, however, is far more precise, controlled and reassuring than most people expect.</p>
                                             <p>Today, brain tumours are removed using a range of carefully chosen techniques &mdash; from traditional open surgery (craniotomy) to keyhole endoscopic approaches, through-the-nose surgery, and even &ldquo;awake&rdquo; operations where you talk to the surgeon while the tumour is being taken out. Which method is used depends entirely on where the tumour sits, how big it is, and what type it appears to be.</p>
-                                            <p>In this article, written from the perspective of a practising neurosurgeon, we will walk through the main ways a brain tumour is removed, what happens before, during and after the operation, and what recovery usually looks like. The aim is not to alarm you, but to replace fear with understanding, so that you can ask better questions and make confident decisions with your surgical team. Please treat this as general education, not a substitute for a personal consultation.</p>
+                                            <p>In this article, written for patients and families, we will walk through the main ways a brain tumour is removed, what happens before, during and after the operation, and what recovery usually looks like. The aim is not to alarm you, but to replace fear with understanding, so that you can ask better questions and make confident decisions with your surgical team. Please treat this as general education, not a substitute for a personal consultation.</p>
                                         </div>
 
                                         <h2>What &ldquo;removing a brain tumour&rdquo; really means</h2>
@@ -259,7 +251,7 @@
                                         <p>Recovery is not a single moment but a gradual journey, and its pace varies from person to person depending on the tumour type, its location and whether further treatment is planned. Understanding the usual stages helps set realistic expectations and reduces anxiety.</p>
                                         <p><strong>The first hours and days:</strong> Immediately after surgery, most patients spend time in a high-dependency or intensive care unit so that the team can monitor them closely. Nurses check your alertness, pupils, and strength frequently. Mild headache, tiredness and some swelling or bruising around the eye are common and expected. Many people are surprised by how quickly they are encouraged to sit up, drink and start moving.</p>
                                         <p><strong>In hospital:</strong> A typical stay is a few days to about a week, though this varies. You will gradually increase activity, and a physiotherapist, occupational therapist or speech therapist may begin working with you if needed. An MRI is often done in the early period to assess how much tumour was removed.</p>
-                                        <p><strong>The first weeks at home:</strong> Fatigue is the most common and underestimated symptom &mdash; the brain uses a lot of energy to heal, so plenty of rest is essential. Simple daily activities usually resume within a couple of weeks, while returning to work, driving and a full routine typically takes about four to eight weeks. Driving in particular should only restart when your doctor confirms it is safe, especially if you have had any seizures.</p>
+                                        <p><strong>The first weeks at home:</strong> Fatigue is the most common and underestimated symptom &mdash; the brain uses a lot of energy to heal, so plenty of rest is essential. Simple daily activities usually resume within a couple of weeks, while returning to work and a full routine often takes about four to eight weeks. Driving should only restart when your doctor confirms it is safe, which can take many months if you have had any seizures.</p>
                                         <p><strong>Longer-term care:</strong> The removed tissue is examined under the microscope, and this final report determines whether any further treatment &mdash; such as radiation or medicines &mdash; is advised. Regular follow-up scans then keep watch over the long term. Recovery is a partnership between you, your family and your medical team.</p>
 
                                         <h2>When to consult a specialist</h2>
@@ -269,7 +261,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Concerned about a brain tumour or planning surgery?</h3>
-                                            <p>If you have been diagnosed with a brain tumour or are living with worrying symptoms, do not face the uncertainty alone. Consult Dr. Arun Saroha, a leading neuro &amp; spine surgeon in India, for a clear assessment and honest guidance on the safest treatment options for you.</p>
+                                            <p>If you have been diagnosed with a brain tumour or are living with worrying symptoms, do not face the uncertainty alone. Consult Dr. Arun Saroha, a neuro &amp; spine surgeon, for a clear assessment and honest guidance on the safest treatment options for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -365,7 +358,7 @@
                                     <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                                 </button>
                                 <div class="accordion__content">
-                                    <p>Most people stay in hospital for a few days to about a week, often with a short period in a high-dependency or intensive care unit right after surgery. Simple daily activities usually resume within a couple of weeks, while returning to work, driving and full routine typically takes about four to eight weeks. Recovery varies with the tumour type, its location and whether further treatment such as radiation is needed. Your surgeon and rehabilitation team guide the pace.</p>
+                                    <p>Most people stay in hospital for a few days to about a week, often with a short period in a high-dependency or intensive care unit right after surgery. Simple daily activities usually resume within a couple of weeks, while returning to work and a full routine often takes about four to eight weeks. Driving is different: restart only when your neurosurgeon confirms it is safe, which can take many months if you have had a seizure. Recovery varies with the tumour type, its location and whether further treatment such as radiation is needed. Your surgeon and rehabilitation team guide the pace.</p>
                                 </div>
                             </div>
 
@@ -428,15 +421,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain tumour diagnosis and surgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain tumour diagnosis and surgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>
@@ -452,7 +439,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Brain Tumour Surgery Recovery \u2014 Patient Testimonial","description":"A patient shares their recovery journey after brain tumour surgery with neurosurgeon Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg","uploadDate":"2025-09-17","contentUrl":"https://www.youtube.com/watch?v=mOv1ZCC1UY8","embedUrl":"https://www.youtube-nocookie.com/embed/mOv1ZCC1UY8","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"How to Boost Your Memory","description":"Dr. Arun Saroha shares practical tips to improve memory and brain health.","thumbnailUrl":"https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg","uploadDate":"2025-07-16","contentUrl":"https://www.youtube.com/watch?v=N-CP6NHzaNQ","embedUrl":"https://www.youtube-nocookie.com/embed/N-CP6NHzaNQ","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Nutrition Tips for a Sharp Mind","description":"Dr. Arun Saroha's nutrition tips to keep your brain sharp and healthy.","thumbnailUrl":"https://i.ytimg.com/vi/--B0mtbHavg/hqdefault.jpg","uploadDate":"2024-08-21","contentUrl":"https://www.youtube.com/watch?v=--B0mtbHavg","embedUrl":"https://www.youtube-nocookie.com/embed/--B0mtbHavg","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

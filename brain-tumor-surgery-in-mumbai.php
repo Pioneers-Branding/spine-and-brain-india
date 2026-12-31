@@ -266,7 +266,7 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
@@ -283,12 +283,6 @@
         "addressLocality": "Gurgaon",
         "addressRegion": "Haryana",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
       },
       "geo": {
         "@type": "GeoCoordinates",
@@ -443,7 +437,7 @@
                                         <h2 class="mb-0">Why Mumbai Patients Choose Dr. Arun Saroha for Brain Tumor Surgery</h2>
                                         <p class="mb-0">If you or a loved one in Mumbai has been diagnosed with a brain tumor, finding the right neurosurgeon is one of the most critical decisions you will face. While Mumbai is home to several reputed hospitals, an increasing number of patients from the city are choosing to travel to Delhi NCR for <strong>brain tumor surgery</strong> under the expert care of <strong>Dr. Arun Saroha</strong> at <strong>Max Super Speciality Hospital</strong>. The reason is simple: Dr. Saroha offers a rare combination of exceptional surgical expertise, cutting-edge technology, proven outcomes, and significantly lower treatment costs compared to premium Mumbai hospitals.</p>
 
-                                        <p class="mb-0">With over <strong>26 years of neurosurgical experience</strong> and more than <strong>1,000 successful brain tumor surgeries</strong>, Dr. Arun Saroha is one of India's most trusted neurosurgeons. He specializes in all types of brain tumors &mdash; from common meningiomas and pituitary adenomas to complex glioblastomas and skull base tumors. His approach combines advanced microsurgical techniques with state-of-the-art technology including neuronavigation, intraoperative monitoring, and fluorescence-guided surgery to achieve the best possible outcomes for every patient.</p>
+                                        <p class="mb-0">With over <strong>26 years of neurosurgical experience</strong> and more than <strong>1,000 successful brain tumor surgeries</strong>, Dr. Arun Saroha is one of India's neurosurgeons. He specializes in all types of brain tumors &mdash; from common meningiomas and pituitary adenomas to complex glioblastomas and skull base tumors. His approach combines advanced microsurgical techniques with state-of-the-art technology including neuronavigation, intraoperative monitoring, and fluorescence-guided surgery to achieve the best possible outcomes for every patient.</p>
 
                                         <p class="mb-0">For <strong>Mumbai patients seeking brain tumor treatment</strong>, the journey to Max Hospital Delhi NCR is straightforward. A short 1.5-2 hour flight connects Mumbai to Delhi, and Dr. Saroha's dedicated patient coordination team handles everything from airport pickup to hospital admission, making the process seamless and stress-free. Many Mumbai patients have found that the combination of superior surgical outcomes and substantial cost savings more than justifies the short trip to Delhi NCR.</p>
 
@@ -578,7 +572,7 @@
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive guide to brain tumor treatment across India</li>
                                             <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; complete neurosurgical services for all brain conditions</li>
-                                            <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; why patients trust Dr. Arun Saroha</li>
+                                            <li><a href="best-neurosurgeon-in-delhi" title="Neurosurgeon in Delhi">Neurosurgeon in Delhi</a> &mdash; why patients trust Dr. Arun Saroha</li>
                                             <li><a href="brain-aneurysm-treatment-in-India" title="Brain Aneurysm Treatment in India">Brain Aneurysm Treatment</a> &mdash; microsurgical clipping and endovascular coiling</li>
                                         </ul>
 
@@ -764,15 +758,9 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Brain Tumor Surgery in Mumbai: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on brain tumour diagnosis and surgery for patients in Mumbai and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on brain tumour diagnosis and surgery for patients in Mumbai and across India.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>

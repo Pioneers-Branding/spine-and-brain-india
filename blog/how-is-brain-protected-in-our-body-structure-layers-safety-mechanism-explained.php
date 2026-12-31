@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="A neurosurgeon explains how the brain is protected in our body: the scalp, skull, meninges, cerebrospinal fluid and blood-brain barrier, and what happens when they fail." />
+        <meta name="description" content="This guide explains how the brain is protected in our body: the scalp, skull, meninges, cerebrospinal fluid and blood-brain barrier, and what happens when they fail." />
         <meta name="keywords" content="how is the brain protected, brain protection layers, meninges, dura mater, arachnoid mater, pia mater, cerebrospinal fluid, CSF, blood-brain barrier, cranium, skull bones, ventricular system, falx cerebri, tentorium cerebelli, brain anatomy, neurosurgeon, Dr. Arun Saroha" />
 
         <title>How Is the Brain Protected in Our Body? Structure, Layers & Safety Mechanisms | Dr. Arun Saroha</title>
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/how-is-brain-protected-in-our-body-structure-layers-safety-mechanism-explained/#article",
       "headline": "How Is the Brain Protected in Our Body? Structure, Layers and Safety Mechanisms Explained",
-      "description": "A neurosurgeon's detailed, layer-by-layer explanation of how the human brain is protected — the scalp, skull, meninges, cerebrospinal fluid, ventricular system and blood-brain barrier — and the conditions that arise when each defence is breached.",
+      "description": "A detailed, layer-by-layer explanation of how the human brain is protected — the scalp, skull, meninges, cerebrospinal fluid, ventricular system and blood-brain barrier — and the conditions that arise when each defence is breached.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/how-is-brain-protected-in-our-body-structure-layers-safety-mechanism-explained/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Brain%20Surgery11.webp",
       "about": { "@type": "Thing", "name": "Brain Protection and Anatomy" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/about",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -74,13 +69,8 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain Surgery11.webp" alt="Layers that protect the human brain — the scalp, skull, meninges and cerebrospinal fluid shown around brain tissue">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Reviewed by: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>The human brain weighs only around 1.3 to 1.4 kilograms and has the soft, delicate consistency of firm jelly, yet it directs everything you think, feel and do. An organ this precious and this fragile needs extraordinary protection — and the body provides it through a beautifully engineered series of layers, each with a specific job. From the skin on your head to a microscopic chemical filter around your blood vessels, the brain sits behind several lines of defence at once.</p>
@@ -264,7 +256,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Worried about a head injury or a persistent neurological symptom?</h3>
-                                            <p>If you or a loved one has had a significant head injury, or is troubled by a severe headache, persistent vomiting, weakness or changes in alertness, do not wait. Consult Dr. Arun Saroha, a leading neuro and spine surgeon in India, for an accurate assessment and clear, reassuring guidance on what to do next.</p>
+                                            <p>If you or a loved one has had a significant head injury, or is troubled by a severe headache, persistent vomiting, weakness or changes in alertness, do not wait. Consult Dr. Arun Saroha, a neuro and spine surgeon, for an accurate assessment and clear, reassuring guidance on what to do next.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -410,7 +403,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/how-are-brain-and-spinal-cord-protected-complete-guide-to-protection-function/">How Are the Brain and Spinal Cord Protected? A Complete Guide</a></li>
                             <li><a href="/blog/how-is-the-brain-protected/">How Is the Brain Protected? The Body&#039;s Natural Defense System</a></li>
                             <li><a href="/blog/are-all-brain-tumors-cancerous/">Are All Brain Tumors Cancerous? Benign vs. Malignant Explained</a></li>
-                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon</a></li>
+                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon</a></li>
                 </ul>
             </div>
         </div>
@@ -424,7 +417,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain health, memory and nutrition &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain health, memory and nutrition &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

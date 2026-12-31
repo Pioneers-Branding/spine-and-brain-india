@@ -54,12 +54,7 @@
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Brain%20Surgery11.webp",
       "about": { "@type": "MedicalCondition", "name": "Intracranial Complications of Sinusitis" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,14 +176,15 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain Surgery11.webp" alt="Illustration of the sinuses and brain highlighting how a sinus infection can rarely spread toward the brain and its coverings">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expertise: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
-                                            <p>If you have been battling a stubborn sinus infection and a nagging worry has crept in — <strong>&ldquo;What if this has reached my brain?&rdquo;</strong> — let me reassure you right at the start. In more than twenty years of neurosurgical practice, I can tell you that a sinus infection spreading to the brain is <strong>genuinely rare</strong>. The overwhelming majority of sinus infections stay exactly where they start and settle down with simple care.</p>
+                                            <p>If you have been battling a stubborn sinus infection and a nagging worry has crept in — <strong>&ldquo;What if this has reached my brain?&rdquo;</strong> — let me reassure you right at the start. A sinus infection spreading to the brain is <strong>genuinely rare</strong>. The overwhelming majority of sinus infections stay exactly where they start and settle down with simple care.</p>
                                             <p>That said, the sinuses sit remarkably close to the eyes, the large veins of the head and the brain itself. So while it is uncommon, an infection <em>can</em> occasionally spread beyond the sinuses — and when it does, it can become serious very quickly. The good news is that the body usually gives clear warning signs before things get dangerous. Learning to recognise those signs is the single most useful thing you can do.</p>
                                             <p>In this article I will explain, in plain language, how a sinus infection can spread, what the serious complications look like, and the specific red-flag symptoms that mean you should seek emergency care without delay. The aim here is not to frighten you, but to give you the knowledge to act calmly and quickly if it ever matters.</p>
                                         </div>
@@ -244,6 +236,7 @@
                                                 <li><strong>Weakness, numbness or drooping on one side</strong> of the face or body, or difficulty speaking.</li>
                                                 <li><strong>Spreading swelling of the forehead or face</strong>, particularly with a very high fever.</li>
                                                 <li>Any of these symptoms in a person with <strong>diabetes, a weakened immune system, or on immunosuppressive medicines</strong> — do not delay.</li>
+                                                <li><strong>Black crusts or discharge in the nose, facial pain, numbness or swelling, or a dark patch on the roof of the mouth</strong>, especially in someone with diabetes or on steroids: these can be signs of mucormycosis ("black fungus"), a fast-spreading fungal infection that needs emergency treatment.</li>
                                             </ul>
                                         </div>
 
@@ -266,7 +259,7 @@
                                             <li><strong>Blood tests:</strong> To measure markers of infection and inflammation and to identify the organism where possible, helping guide antibiotic choice.</li>
                                             <li><strong>Lumbar puncture (spinal tap):</strong> In selected cases where meningitis is suspected and it is safe to do so, a sample of the fluid around the spinal cord is tested. Doctors usually do brain imaging first.</li>
                                         </ul>
-                                        <p>Because these situations are time-sensitive, this work-up is generally arranged rapidly in a hospital setting, often with an ENT surgeon, a neurosurgeon and a physician working together. As a neurosurgeon, my priority in these cases is to confirm the diagnosis fast and relieve any dangerous pressure or pus as early as possible.</p>
+                                        <p>Because these situations are time-sensitive, this work-up is generally arranged rapidly in a hospital setting, often with an ENT surgeon, a neurosurgeon and a physician working together. In these cases the priority is to confirm the diagnosis fast and relieve any dangerous pressure or pus as early as possible.</p>
 
                                         <h2>How These Complications Are Treated</h2>
                                         <p>Here is another piece of reassurance: even when a sinus infection has spread, the situation is often treatable, and outcomes are far better when it is caught early. Treatment is tailored to exactly what has happened, but the general principles are consistent.</p>
@@ -291,7 +284,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Worried a Sinus Infection Might Be Spreading?</h3>
-                                            <p>If you or a loved one has a severe or worsening sinus infection with any warning signs like a splitting headache, high fever, a stiff neck, vision changes or a swollen eye, do not wait. Seek urgent care, and for expert guidance on brain-related complications, consult Dr. Arun Saroha, a leading neuro &amp; spine surgeon in India.</p>
+                                            <p>If you or a loved one has a severe or worsening sinus infection with any warning signs like a splitting headache, high fever, a stiff neck, vision changes or a swollen eye, do not wait. Seek urgent care, and for expert guidance on brain-related complications, consult Dr. Arun Saroha, a neuro &amp; spine surgeon.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -434,7 +428,7 @@ document.addEventListener('click', function (e) {
                 <h2 style="font-size:24px; color:#16243e; margin-bottom:16px;">Related Articles</h2>
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/are-all-brain-tumors-cancerous/">Are All Brain Tumors Cancerous? Benign vs. Malignant Explained</a></li>
-                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon</a></li>
+                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon</a></li>
                             <li><a href="/blog/brain-stroke-symptoms/">Brain Stroke Symptoms: How to Recognise a Stroke Fast (BE-FAST)</a></li>
                             <li><a href="/blog/brain-tumor-symptoms-most-patients-miss-until-its-too-late-early-warning-guide/">Brain Tumor Symptoms Most Patients Miss Until It&#039;s Too Late: An Early Warning Guide</a></li>
                             <li><a href="/blog/monsoon-fever-with-headache-and-stiff-neck/">Monsoon Fever With Headache and Stiff Neck: Is It Dengue, Flu or Meningitis?</a></li>
@@ -451,7 +445,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on headaches and migraine &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on headaches and migraine &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

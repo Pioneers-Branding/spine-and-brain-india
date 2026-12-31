@@ -30,15 +30,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Gurgaon",
@@ -55,11 +50,6 @@
         "addressLocality": "Gurgaon",
         "addressCountry": "IN"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "850"
-      },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "20.5937",
@@ -70,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Best Treatment Cervical Spondylosis",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -113,7 +103,7 @@
                                         
                                         
                                         <p class="mb-0">If so, you're not alone. Cervical spondylosis is a common condition that affects the cervical spine or the neck. It's caused by wear and tear on the bones and cartilage of the cervical spine, which can lead to pain, stiffness, and other symptoms.</p>
-                                        <p class="mb-0">If you're looking for cervical spondylosis treatment in Gurgaon, you've come to the right place. In this article, we'll tell you all about Dr. Arun Saroha, the best doctor for cervical spondylosis in Gurgaon, and the cost of cervical spondylosis surgery in Gurgaon. So, let's get started.</p>
+                                        <p class="mb-0">If you're looking for cervical spondylosis treatment in Gurgaon, you've come to the right place. In this article, we'll tell you all about Dr. Arun Saroha, a doctor for cervical spondylosis in Gurgaon, and the cost of cervical spondylosis surgery in Gurgaon. So, let's get started.</p>
                                         
                                         
                                         <!--<blockquote class="blockquote text-center thm-bg brd-rd10">-->
@@ -122,7 +112,7 @@
                                         <!--</blockquote>-->
                                         
                                         
-                                        <h3 class="mb-0">BDr. Arun Saroha: The Best Doctor for Cervical Spondylosis in Gurgaon</h3>
+                                        <h3 class="mb-0">BDr. Arun Saroha: The Doctor for Cervical Spondylosis in Gurgaon</h3>
                                         <p class="mb-0">Dr. Arun Saroha is a famous neurosurgeon who practices at Max Super Specialty Hospital in Saket, Delhi. He has an impressive academic background, having graduated and post-graduated from Rabindranath Tagore Medical College in Udaipur and completing his M.Ch in NeuroSurgery from the prestigious Post-graduatePost-graduate Institute of Medical Education & Research (PGIMER) in Chandigarh.</p>
                                         <p  class="mb-0">Dr. Saroha has received many awards and accolades for his work in the field of neurosurgery, including the Spine Surgeon Award from the Big Research Awards. He has also participated in various symposiums and workshops and has attended numerous national and international conferences. Dr. Saroha is a member of many prestigious organizations in the field of neurology and spine surgery across India and the USA.</p>
                                        
@@ -199,7 +189,7 @@ Dr. Saroha has performed more than 9,000 surgeries successfully, and he has the 
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Best Treatment Cervical Spondylosis in Gurgaon: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on spine health and surgery for patients in Gurgaon and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on spine health and surgery for patients in Gurgaon and across India.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">
@@ -207,12 +197,6 @@ Dr. Saroha has performed more than 9,000 surgeries successfully, and he has the 
             <button type="button" class="sbi-vid-thumb" data-ytid="wJTbhjE8ol0" data-title="Top Spine Pain Relief Tips" style="background-image:url('https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg')" aria-label="Play video: Top Spine Pain Relief Tips"><span class="sbi-vid-play"></span></button>
           </div>
           <p class="sbi-vid-title">Top Spine Pain Relief Tips</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
         </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">

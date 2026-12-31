@@ -1,3 +1,27 @@
+<!-- Consent defaults (DPDP): non-essential storage is denied until the visitor opts in via the
+     consent banner in footer.php. Must run BEFORE Google Tag Manager loads. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.sbiConsent = (function () {
+    var c = null;
+    try { c = JSON.parse(localStorage.getItem('sbi_consent') || 'null'); } catch (e) {}
+    return (c && c.v === 1) ? c : null;
+})();
+gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', functionality_storage: 'granted', security_storage: 'granted',
+    wait_for_update: 500
+});
+if (window.sbiConsent) {
+    gtag('consent', 'update', {
+        analytics_storage: window.sbiConsent.analytics ? 'granted' : 'denied',
+        ad_storage: window.sbiConsent.ads ? 'granted' : 'denied',
+        ad_user_data: window.sbiConsent.ads ? 'granted' : 'denied',
+        ad_personalization: window.sbiConsent.ads ? 'granted' : 'denied'
+    });
+}
+</script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -59,23 +83,36 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-    <!-- Usermaven analytics -->
+    <!-- Consent-gated third-party scripts. Usermaven (analytics) and AdSense (advertising) load only
+         after the visitor opts in to that category; sbiLoadConsented() is called again by the banner. -->
     <script type="text/javascript">
-        (function () {
-            window.usermaven = window.usermaven || (function () { (window.usermavenQ = window.usermavenQ || []).push(arguments); })
-            var t = document.createElement('script'),
-                s = document.getElementsByTagName('script')[0];
-            t.defer = true;
-            t.id = 'um-tracker';
-            t.setAttribute('data-tracking-host', "https://events.usermaven.com")
-            t.setAttribute('data-key', 'UMnoGgM3G7');
-            t.setAttribute('data-autocapture', 'true');
-            t.setAttribute('data-form-tracking', 'all');
-            t.src = 'https://t.usermaven.com/lib.js';
-            s.parentNode.insertBefore(t, s);
-        })();
+        window.sbiLoadConsented = function () {
+            var c = window.sbiConsent || {};
+            if (c.analytics && !document.getElementById('um-tracker')) {
+                window.usermaven = window.usermaven || (function () { (window.usermavenQ = window.usermavenQ || []).push(arguments); })
+                var t = document.createElement('script'),
+                    s = document.getElementsByTagName('script')[0];
+                t.defer = true;
+                t.id = 'um-tracker';
+                t.setAttribute('data-tracking-host', "https://events.usermaven.com")
+                t.setAttribute('data-key', 'UMnoGgM3G7');
+                t.setAttribute('data-autocapture', 'true');
+                // Never capture form field values: forms collect contact and health details.
+                t.setAttribute('data-form-tracking', 'none');
+                t.src = 'https://t.usermaven.com/lib.js';
+                s.parentNode.insertBefore(t, s);
+            }
+            if (c.ads && !document.getElementById('sbi-adsense')) {
+                var a = document.createElement('script');
+                a.id = 'sbi-adsense';
+                a.async = true;
+                a.crossOrigin = 'anonymous';
+                a.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4910239000711715';
+                document.head.appendChild(a);
+            }
+        };
+        window.sbiLoadConsented();
     </script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4910239000711715" crossorigin="anonymous"></script>
     </head>
     <body>
 <!-- Google Tag Manager (noscript) -->

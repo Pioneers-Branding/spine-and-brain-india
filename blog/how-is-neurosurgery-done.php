@@ -10,7 +10,7 @@
              absolute (start with /). Root-relative base => works on localhost AND prod. -->
         <base href="https://spineandbrainindia.com/">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="How is neurosurgery done? A senior neurosurgeon explains the pre-op work-up, brain and spine surgery steps, the safety technology used, and recovery." />
+        <meta name="description" content="How is neurosurgery done? This guide explains the pre-op work-up, brain and spine surgery steps, the safety technology used, and recovery." />
         <meta name="keywords" content="how is neurosurgery done, neurosurgery procedure, brain surgery steps, craniotomy, minimally invasive spine surgery, awake craniotomy, microsurgery, neuronavigation, intraoperative neuromonitoring, endoscopic brain surgery, neurosurgeon in India, Dr. Arun Saroha, brain and spine surgery, what to expect neurosurgery" />
 
         <title>How Is Neurosurgery Done? Steps Explained | Dr. Arun Saroha</title>
@@ -26,7 +26,7 @@
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://spineandbrainindia.com/blog/how-is-neurosurgery-done/" />
 <meta property="og:title" content="How Is Neurosurgery Done? Steps Explained | Dr. Arun Saroha" />
-<meta property="og:description" content="How is neurosurgery done? A senior neurosurgeon explains the pre-op work-up, brain and spine surgery steps, the safety technology used, and recovery." />
+<meta property="og:description" content="How is neurosurgery done? This guide explains the pre-op work-up, brain and spine surgery steps, the safety technology used, and recovery." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Brain%20Surgery11.webp" />
 <meta property="article:published_time" content="2026-07-10" />
 <meta property="article:modified_time" content="2026-07-10" />
@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/how-is-neurosurgery-done/#article",
       "headline": "How Is Neurosurgery Done? Procedure, Steps and What to Expect",
-      "description": "A neurosurgeon's step-by-step guide to how brain and spine surgery is done, from the pre-operative work-up and core techniques to the technology that keeps it safe and what recovery looks like.",
+      "description": "A step-by-step guide to how brain and spine surgery is done, from the pre-operative work-up and core techniques to the technology that keeps it safe and what recovery looks like.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/how-is-neurosurgery-done/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/Brain%20Surgery11.webp",
       "about": { "@type": "MedicalCondition", "name": "Neurosurgical Conditions of the Brain and Spine" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,16 +176,17 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain Surgery11.webp" alt="Neurosurgery team performing brain surgery using an operating microscope and neuronavigation in a modern operating theatre">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expertise: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>For most people, the words &ldquo;brain surgery&rdquo; or &ldquo;spine surgery&rdquo; bring a wave of fear and a hundred questions. What actually happens in that operating theatre? Will I feel anything? How does a surgeon reach the brain or spinal cord without causing harm? These are completely natural worries, and the truth is far more reassuring than the pictures our imagination paints.</p>
                                             <p>Modern neurosurgery is not the frightening, high-drama event many of us imagine. It is a carefully planned, step-by-step process built around one goal: solving the problem while protecting the healthy brain, nerves and spinal cord around it. Today it is supported by remarkable technology &mdash; a &ldquo;GPS&rdquo; for the brain, powerful microscopes and continuous nerve monitoring &mdash; that has made these operations far safer and far more precise than ever before.</p>
-                                            <p>In this article, written from the perspective of a practising neuro and spine surgeon, we will walk through exactly how neurosurgery is done &mdash; from the pre-operative work-up and the core surgical techniques, to the technology that keeps it safe and what you can expect on the day of surgery and during recovery. The aim is not to alarm you, but to replace fear with understanding so you can face treatment with confidence.</p>
+                                            <p>In this article, written for patients and families, we will walk through exactly how neurosurgery is done &mdash; from the pre-operative work-up and the core surgical techniques, to the technology that keeps it safe and what you can expect on the day of surgery and during recovery. The aim is not to alarm you, but to replace fear with understanding so you can face treatment with confidence.</p>
                                         </div>
 
                                         <h2>What Is Neurosurgery and What Does It Treat?</h2>
@@ -264,7 +256,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Facing a possible brain or spine surgery?</h3>
-                                            <p>If you have been advised neurosurgery, or you are living with worrying symptoms and want a clear, honest opinion, do not navigate it alone. Consult Dr. Arun Saroha, a leading neuro and spine surgeon in India, to understand your diagnosis, your options and the safest path forward.</p>
+                                            <p>If you have been advised neurosurgery, or you are living with worrying symptoms and want a clear, honest opinion, do not navigate it alone. Consult Dr. Arun Saroha, a neuro and spine surgeon, to understand your diagnosis, your options and the safest path forward.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -421,21 +414,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain and spine neurosurgery &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain and spine neurosurgery &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="X2yWKJKHs2A" data-title="Scoliosis Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg')" aria-label="Play video: Scoliosis Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Scoliosis Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="YaqEacpw-kE" data-title="Understanding a Complex Neurological Condition" style="background-image:url('https://i.ytimg.com/vi/YaqEacpw-kE/hqdefault.jpg')" aria-label="Play video: Understanding a Complex Neurological Condition"><span class="sbi-vid-play"></span></button>
@@ -445,7 +426,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Brain Tumour Surgery Recovery \u2014 Patient Testimonial","description":"A patient shares their recovery journey after brain tumour surgery with neurosurgeon Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg","uploadDate":"2025-09-17","contentUrl":"https://www.youtube.com/watch?v=mOv1ZCC1UY8","embedUrl":"https://www.youtube-nocookie.com/embed/mOv1ZCC1UY8","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Scoliosis Treatment \u2014 Patient Testimonial","description":"A scoliosis patient shares their treatment journey with Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/X2yWKJKHs2A/hqdefault.jpg","uploadDate":"2025-07-29","contentUrl":"https://www.youtube.com/watch?v=X2yWKJKHs2A","embedUrl":"https://www.youtube-nocookie.com/embed/X2yWKJKHs2A","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Understanding a Complex Neurological Condition","description":"Dr. Arun Saroha explains the intricacies of a complex neurological condition.","thumbnailUrl":"https://i.ytimg.com/vi/YaqEacpw-kE/hqdefault.jpg","uploadDate":"2024-02-19","contentUrl":"https://www.youtube.com/watch?v=YaqEacpw-kE","embedUrl":"https://www.youtube-nocookie.com/embed/YaqEacpw-kE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Understanding a Complex Neurological Condition","description":"Dr. Arun Saroha explains the intricacies of a complex neurological condition.","thumbnailUrl":"https://i.ytimg.com/vi/YaqEacpw-kE/hqdefault.jpg","uploadDate":"2024-02-19","contentUrl":"https://www.youtube.com/watch?v=YaqEacpw-kE","embedUrl":"https://www.youtube-nocookie.com/embed/YaqEacpw-kE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

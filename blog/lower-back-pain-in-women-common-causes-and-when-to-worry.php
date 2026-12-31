@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/lower-back-pain-in-women-common-causes-and-when-to-worry/#article",
       "headline": "Lower Back Pain in Women: Common Causes and When to Worry",
-      "description": "A neurosurgeon explains the common and female-specific causes of lower back pain, how to tell spinal pain from gynaecological pain, self-care and the red flags that need urgent attention.",
+      "description": "This guide explains the common and female-specific causes of lower back pain, how to tell spinal pain from gynaecological pain, self-care and the red flags that need urgent attention.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/lower-back-pain-in-women-common-causes-and-when-to-worry/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/shutterstock_133427678_11zon.webp",
       "about": { "@type": "MedicalCondition", "name": "Lower Back Pain in Women" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -72,15 +67,10 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,11 +176,12 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/shutterstock_133427678_11zon.webp" alt="Woman holding her lower back in discomfort, illustrating the common causes of lower back pain in women">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expertise: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Lower back pain is one of the most common complaints women bring to a clinic, and for good reason. A woman&rsquo;s back has to cope with everything a man&rsquo;s does &mdash; long hours of sitting, lifting, poor posture and the natural wear of age &mdash; but it also carries a set of pressures that are uniquely female. Monthly periods, pregnancy and childbirth, the day-to-day lifting of babies and toddlers, and the bone changes that follow menopause all leave their mark on the lower spine.</p>
@@ -272,7 +264,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Struggling with persistent lower back pain?</h3>
-                                            <p>If your lower back pain is not settling, keeps returning, or is spreading into your legs with tingling, numbness or weakness, do not put it off. Consult Dr. Arun Saroha, a leading neuro and spine surgeon in India, for an accurate diagnosis and a clear, personalised plan for relief.</p>
+                                            <p>If your lower back pain is not settling, keeps returning, or is spreading into your legs with tingling, numbness or weakness, do not put it off. Consult Dr. Arun Saroha, a neuro and spine surgeon, for an accurate diagnosis and a clear, personalised plan for relief.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -416,7 +409,7 @@ document.addEventListener('click', function (e) {
                 <ul style="list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:8px 28px;">
                             <li><a href="/blog/uncovering-what-causes-upper-back-pain-in-women/">Uncovering What Causes Upper Back Pain in Women</a></li>
                             <li><a href="/blog/can-cold-cause-headache-causes-symptoms-when-to-worry/">Can a Cold Cause Headache? Causes, Symptoms &amp;amp; When to Worry</a></li>
-                            <li><a href="/blog/what-causes-chronic-back-pain/">What Causes Chronic Back Pain? A Neurosurgeon Explains</a></li>
+                            <li><a href="/blog/what-causes-chronic-back-pain/">What Causes Chronic Back Pain? A Patient Guide</a></li>
                             <li><a href="/blog/what-is-better-for-lower-back-pain/">What Is Better for Lower Back Pain? A Practical Comparison Guide</a></li>
                             <li><a href="/blog/vitamin-d-deficiency-back-pain-in-winter/">Vitamin D Deficiency and Back Pain in Winter: Signs, Tests and Safe Steps</a></li>
                 </ul>
@@ -432,15 +425,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on back pain relief and treatment &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on back pain relief and treatment &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="KBrY8kbD0p4" data-title="Back Pain Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg')" aria-label="Play video: Back Pain Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Back Pain Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="wJTbhjE8ol0" data-title="Top Spine Pain Relief Tips" style="background-image:url('https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg')" aria-label="Play video: Top Spine Pain Relief Tips"><span class="sbi-vid-play"></span></button>
@@ -456,7 +443,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Back Pain Treatment \u2014 Patient Testimonial","description":"A patient shares their experience of successful back pain treatment with Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg","uploadDate":"2025-09-11","contentUrl":"https://www.youtube.com/watch?v=KBrY8kbD0p4","embedUrl":"https://www.youtube-nocookie.com/embed/KBrY8kbD0p4","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Spine Pain Relief Tips","description":"Dr. Arun Saroha shares expert tips for relieving spine and back pain.","thumbnailUrl":"https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg","uploadDate":"2024-08-09","contentUrl":"https://www.youtube.com/watch?v=wJTbhjE8ol0","embedUrl":"https://www.youtube-nocookie.com/embed/wJTbhjE8ol0","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Disc Problem & Herniated Disc Treatment","description":"Dr. Arun Saroha explains herniated (slipped) disc problems and treatment options.","thumbnailUrl":"https://i.ytimg.com/vi/ClE0JRMY1iE/hqdefault.jpg","uploadDate":"2025-07-23","contentUrl":"https://www.youtube.com/watch?v=ClE0JRMY1iE","embedUrl":"https://www.youtube-nocookie.com/embed/ClE0JRMY1iE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Top Spine Pain Relief Tips","description":"Dr. Arun Saroha shares expert tips for relieving spine and back pain.","thumbnailUrl":"https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg","uploadDate":"2024-08-09","contentUrl":"https://www.youtube.com/watch?v=wJTbhjE8ol0","embedUrl":"https://www.youtube-nocookie.com/embed/wJTbhjE8ol0","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Disc Problem & Herniated Disc Treatment","description":"Dr. Arun Saroha explains herniated (slipped) disc problems and treatment options.","thumbnailUrl":"https://i.ytimg.com/vi/ClE0JRMY1iE/hqdefault.jpg","uploadDate":"2025-07-23","contentUrl":"https://www.youtube.com/watch?v=ClE0JRMY1iE","embedUrl":"https://www.youtube-nocookie.com/embed/ClE0JRMY1iE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

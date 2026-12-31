@@ -65,12 +65,7 @@
             "datePublished": "2026-07-10",
             "dateModified": "2026-07-10",
             "image": "https://spineandbrainindia.com/assets/img/services/Brain%20surgery_11zon.webp",
-            "author": {
-                "@type": "Physician",
-                "name": "Dr. Arun Saroha",
-                "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
-                "medicalSpecialty": "Neurosurgery"
-            },
+            "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
             "publisher": {
                 "@type": "MedicalClinic",
                 "name": "Spine and Brain India",
@@ -83,15 +78,10 @@
         {
             "@type": "Physician",
             "name": "Dr. Arun Saroha",
-            "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+            "url": "https://spineandbrainindia.com/about",
             "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-            "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+            "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
             "medicalSpecialty": "Neurosurgery",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "1045"
-            },
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "India",
@@ -184,6 +174,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; margin-top: 30px; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -219,16 +210,17 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/Brain surgery_11zon.webp" alt="Simple diagram of a reflex arc showing a hand pulling back from a hot object, with the sensory nerve, spinal cord and motor nerve highlighted">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Expert insight: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>Touch something hot by mistake, and your hand snaps back before you even feel the pain. A doctor taps just below your knee, and your leg kicks out on its own. Dust flies toward your eye, and your eyelid slams shut in an instant. These lightning-fast movements are called <strong>reflex actions</strong>, and they happen so quickly that it feels like your body is thinking for itself.</p>
                                             <p>So what is the role of the brain in all of this? Here is the surprising part: for most of these rapid, protective reflexes, the star of the show is not the brain at all, but the <strong>spinal cord</strong>. The signal loops through the spinal cord and back to your muscles first, and your brain only becomes fully aware of what happened a moment <em>after</em> the movement is already done. That tiny head start is exactly what keeps you safe.</p>
-                                            <p>This easy guide, written from a neurosurgeon's perspective, explains what a reflex action really is, walks step by step through the <strong>reflex arc</strong>, and clears up a common confusion by showing what the brain actually does. As you will see, the brain is far from useless here. It processes, modulates, can sometimes override, and runs a special family of its own reflexes.</p>
+                                            <p>This easy guide, written for patients and families, explains what a reflex action really is, walks step by step through the <strong>reflex arc</strong>, and clears up a common confusion by showing what the brain actually does. As you will see, the brain is far from useless here. It processes, modulates, can sometimes override, and runs a special family of its own reflexes.</p>
                                         </div>
 
                                         <h2>What is a reflex action?</h2>
@@ -300,11 +292,12 @@
                                         <h2>When to consult a specialist like Dr. Arun Saroha</h2>
                                         <p>A single brisk or sluggish reflex on its own is usually nothing to worry about. But when changes in reflexes come together with <strong>weakness, numbness, coordination problems, persistent neck or back pain, or symptoms that are new and worsening</strong>, it is wise to have a specialist assessment rather than wait and hope.</p>
                                         <p>A neuro and spine surgeon can examine your reflexes and nervous system in detail, arrange the right scans if needed, and pinpoint whether the problem lies in a nerve, the spinal cord or the brain. Getting an accurate diagnosis early often means simpler, more conservative treatment, and a better outcome.</p>
-                                        <p><strong>Dr. Arun Saroha</strong> is a leading neurosurgeon and spine surgeon in India with more than 26 years of experience, practising at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, Delhi. If you or a loved one has worrying neurological symptoms, an expert opinion can bring both clarity and peace of mind. Care almost always begins with the least invasive options, with surgery considered only when it is truly the best choice.</p>
+                                        <p><strong>Dr. Arun Saroha</strong> is a neurosurgeon and spine surgeon with more than 26 years of experience, practising at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka, Delhi. If you or a loved one has worrying neurological symptoms, an expert opinion can bring both clarity and peace of mind. Care almost always begins with the least invasive options, with surgery considered only when it is truly the best choice.</p>
 
                                         <div class="blog-cta">
                                             <h3>Have a concern that needs expert advice?</h3>
-                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, one of India's leading neuro and spine surgeons, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p>If your symptoms are persistent, worsening, or worrying you, do not wait. Consult Dr. Arun Saroha, neuro and spine surgeon, for an accurate diagnosis and the right treatment plan for you.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a consultation">Book a Consultation</a>
                                         </div>
 
@@ -449,7 +442,7 @@ document.addEventListener('click', function (e) {
                             <li><a href="/blog/role-of-brain-in-reflex-action-complete-explanation/">Role of the Brain in Reflex Action: A Complete Explanation</a></li>
                             <li><a href="/blog/which-part-of-the-brain-controls-voluntary-action-the-science-of-movement/">Which Part of the Brain Controls Voluntary Action? The Science of Movement</a></li>
                             <li><a href="/blog/are-all-brain-tumors-cancerous/">Are All Brain Tumors Cancerous? Benign vs. Malignant Explained</a></li>
-                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi: How to Choose the Right Neurosurgeon</a></li>
+                            <li><a href="/blog/best-doctor-for-complex-brain-tumor-in-delhi/">Best Doctor for a Complex Brain Tumor in Delhi? How to Choose the Right Neurosurgeon</a></li>
                 </ul>
             </div>
         </div>
@@ -463,7 +456,7 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on brain health, memory and nutrition &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on brain health, memory and nutrition &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

@@ -47,19 +47,14 @@
       "@type": "MedicalWebPage",
       "@id": "https://spineandbrainindia.com/blog/quick-relief-how-to-relieve-upper-back-pain-fast-at-home/#article",
       "headline": "Quick Relief: How to Relieve Upper Back Pain Fast at Home",
-      "description": "A neurosurgeon explains how to relieve upper back pain fast and safely at home with heat, cold, gentle stretches and posture correction, plus the warning signs that need a doctor.",
+      "description": "This guide explains how to relieve upper back pain fast and safely at home with heat, cold, gentle stretches and posture correction, plus the warning signs that need a doctor.",
       "inLanguage": "en",
       "url": "https://spineandbrainindia.com/blog/quick-relief-how-to-relieve-upper-back-pain-fast-at-home/",
       "datePublished": "2026-07-10",
       "dateModified": "2026-07-10",
       "image": "https://spineandbrainindia.com/assets/img/services/back%20pain%201.webp",
       "about": { "@type": "MedicalCondition", "name": "Upper Back Pain (Thoracic Back Pain)" },
-      "author": {
-        "@type": "Physician",
-        "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/about",
-        "medicalSpecialty": "Neurosurgery"
-      },
+      "author": { "@type": "Organization", "name": "Spine and Brain India", "url": "https://spineandbrainindia.com/" },
       "publisher": {
         "@type": "MedicalClinic",
         "name": "Spine and Brain India",
@@ -74,13 +69,8 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon and spine surgeon at Max Hospital, Gurugram and Max Super Speciality Hospital, Dwarka.",
       "medicalSpecialty": "Neurosurgery",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "1045"
-      },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "India",
@@ -150,6 +140,7 @@
     .blog-cta { background: #16243e; border-radius: 12px; padding: 30px; color: #fff; }
     .blog-cta h3 { color: #fff; margin-bottom: 10px; }
     .blog-cta p { color: #e2e8f0; margin-bottom: 18px; }
+    .blog-cta .blog-cta-emergency { color: #fff; background: rgba(185,28,28,.85); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
     .blog-sidebar .widget-box2 { background: #f6f8fb; border-radius: 10px; padding: 24px; margin-bottom: 26px; }
     .blog-sidebar .widget-box2 h4 { margin-bottom: 14px; font-size: 19px; color: #16243e; }
     .blog-sidebar .widget-box2 ul li { margin-bottom: 9px; }
@@ -185,16 +176,17 @@
                             <div class="row mrg30">
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail blog-article w-100">
+                                        <?php include __DIR__ . '/../blog-medical-disclaimer.php';?>
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
                                             <img class="img-fluid w-100" src="assets/img/services/back pain 1.webp" alt="Person holding the upper back and shoulder area in discomfort from thoracic upper back pain at a desk">
                                         </div>
 
-                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Reviewed by: Dr. Arun Saroha (Neuro &amp; Spine Surgeon) &nbsp;|&nbsp; Spine and Brain India</p>
+                                        <p class="post-byline">Published: 10 July 2026 &nbsp;|&nbsp; Written by: Spine and Brain India editorial team (AI-assisted) &nbsp;|&nbsp; Medical review: pending</p>
 
                                         <div class="lead">
                                             <p>That tight, nagging ache between your shoulder blades has a way of arriving at the worst moment — mid-workday, after a long drive, or the instant you sit down at your desk. <strong>Upper back pain</strong>, also called <strong>thoracic back pain</strong>, is one of the most common complaints in an age of phones, laptops and long hours of sitting, and the question almost everyone asks is the same: how do I make it stop, fast?</p>
                                             <p>The reassuring news is that the great majority of upper back pain is muscular — the result of posture, overuse and tension — and it responds quickly to simple, safe steps you can take at home today. You do not need special equipment to feel meaningfully better; you need the right movements, a little heat or cold, and a few small changes to how you sit and hold yourself.</p>
-                                            <p>In this guide, written from a neurosurgeon's perspective, you will find fast-acting relief you can start right now, the easy stretches and habits that keep the pain from returning, and — just as importantly — the warning signs that mean upper back pain is <strong>not</strong> just a muscle problem and needs a doctor. The aim is not to alarm you, but to help you act sensibly and get comfortable again.</p>
+                                            <p>In this guide, written for patients and families, you will find fast-acting relief you can start right now, the easy stretches and habits that keep the pain from returning, and — just as importantly — the warning signs that mean upper back pain is <strong>not</strong> just a muscle problem and needs a doctor. The aim is not to alarm you, but to help you act sensibly and get comfortable again.</p>
                                         </div>
 
                                         <h2>What Is Upper Back Pain and Why Does It Happen?</h2>
@@ -223,7 +215,7 @@
                                             <li><strong>Correct your posture and screen setup:</strong> Sit tall with your back supported, drop and relax your shoulders, and raise your screen so the top is near eye level. Simply un-hunching often eases the ache straight away.</li>
                                             <li><strong>Self-massage or foam rolling:</strong> Gently massage the tender area, or lie back over a foam roller placed across the upper back and roll slowly to loosen tight knots, avoiding the bony spine itself.</li>
                                             <li><strong>Take a short walk:</strong> A brisk five to ten-minute walk mobilises the whole spine, relaxes the shoulders and is one of the simplest ways to reset a stiff upper back.</li>
-                                            <li><strong>Consider over-the-counter pain relief:</strong> A short course of a simple painkiller or anti-inflammatory can take the edge off. Follow the label, do not exceed the stated dose, and ask a pharmacist or doctor if you are pregnant, have other health conditions or take other medicines.</li>
+                                            <li><strong>Consider over-the-counter pain relief:</strong> A short course of a simple painkiller or anti-inflammatory can take the edge off. Follow the label, do not exceed the stated dose, and ask a pharmacist or doctor if you are pregnant, have other health conditions or take other medicines. Anti-inflammatories such as ibuprofen are not suitable for everyone, including people with kidney disease, stomach ulcers or heart disease, or those taking blood thinners.</li>
                                             <li><strong>Lower your stress and breathe:</strong> Slow, deep breathing and consciously dropping your shoulders reduce the muscle tension that quietly drives a lot of upper back pain.</li>
                                         </ul>
 
@@ -249,6 +241,7 @@
                                             <ul class="blog-list">
                                                 <li><strong>Pain that wraps around the chest like a tight band</strong>, or pain that clearly worsens when you breathe in.</li>
                                                 <li><strong>Chest tightness or pain with breathlessness, sweating, nausea or pain spreading to the arm or jaw</strong> — this may be a heart problem and needs emergency care immediately.</li>
+                                                <li><strong>Sudden, severe, tearing or ripping pain between the shoulder blades</strong> — this can be a sign of a tear in the main artery (aortic dissection). Call 112 or 108 immediately.</li>
                                                 <li><strong>Fever, chills or feeling generally unwell</strong> along with the back pain, which can point to an infection.</li>
                                                 <li><strong>Unexplained weight loss</strong>, or a history of cancer with new, persistent upper back pain.</li>
                                                 <li><strong>Numbness, tingling or weakness in the legs</strong>, or an unsteady, clumsy walk.</li>
@@ -278,7 +271,8 @@
 
                                         <div class="blog-cta mt-4">
                                             <h3>Is your upper back pain not easing with home care?</h3>
-                                            <p>If your upper back pain is severe, lingering beyond a couple of weeks, or spreading with numbness, tingling or weakness, do not simply push through it. Consult Dr. Arun Saroha, a leading neuro and spine surgeon in India, for an accurate assessment and a safe, effective plan to get you comfortable again.</p>
+                                            <p>If your upper back pain is severe, lingering beyond a couple of weeks, or spreading with numbness, tingling or weakness, do not simply push through it. Consult Dr. Arun Saroha, a neuro and spine surgeon, for an accurate assessment and a safe, effective plan to get you comfortable again.</p>
+                                            <p class="blog-cta-emergency"><strong>Emergency?</strong> For sudden weakness or numbness, difficulty speaking, a seizure, a sudden severe headache, a head or spine injury, or loss of bladder or bowel control, call <strong>112</strong> or <strong>108</strong> and go to the nearest emergency department. Do not wait for an appointment.</p>
                                             <a class="thm-btn scndry-bg brd-rd5 d-inline-block position-relative overflow-hidden" href="/contact" title="Book a Consultation">Book a Consultation</a>
                                         </div>
 
@@ -439,15 +433,9 @@ document.addEventListener('click', function (e) {
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Related Videos by Dr. Arun Saroha</h2>
-      <p>Watch Dr. Arun Saroha, one of India&rsquo;s leading brain &amp; spine surgeons, share expert insights on back pain relief and treatment &mdash; related to this article.</p>
+      <p>Watch Dr. Arun Saroha, brain &amp; spine surgeon, share insights on back pain relief and treatment &mdash; related to this article.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="KBrY8kbD0p4" data-title="Back Pain Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg')" aria-label="Play video: Back Pain Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Back Pain Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="wJTbhjE8ol0" data-title="Top Spine Pain Relief Tips" style="background-image:url('https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg')" aria-label="Play video: Top Spine Pain Relief Tips"><span class="sbi-vid-play"></span></button>
@@ -463,7 +451,7 @@ document.addEventListener('click', function (e) {
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Back Pain Treatment \u2014 Patient Testimonial","description":"A patient shares their experience of successful back pain treatment with Dr. Arun Saroha.","thumbnailUrl":"https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg","uploadDate":"2025-09-11","contentUrl":"https://www.youtube.com/watch?v=KBrY8kbD0p4","embedUrl":"https://www.youtube-nocookie.com/embed/KBrY8kbD0p4","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Top Spine Pain Relief Tips","description":"Dr. Arun Saroha shares expert tips for relieving spine and back pain.","thumbnailUrl":"https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg","uploadDate":"2024-08-09","contentUrl":"https://www.youtube.com/watch?v=wJTbhjE8ol0","embedUrl":"https://www.youtube-nocookie.com/embed/wJTbhjE8ol0","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Disc Problem & Herniated Disc Treatment","description":"Dr. Arun Saroha explains herniated (slipped) disc problems and treatment options.","thumbnailUrl":"https://i.ytimg.com/vi/ClE0JRMY1iE/hqdefault.jpg","uploadDate":"2025-07-23","contentUrl":"https://www.youtube.com/watch?v=ClE0JRMY1iE","embedUrl":"https://www.youtube-nocookie.com/embed/ClE0JRMY1iE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoObject","name":"Top Spine Pain Relief Tips","description":"Dr. Arun Saroha shares expert tips for relieving spine and back pain.","thumbnailUrl":"https://i.ytimg.com/vi/wJTbhjE8ol0/hqdefault.jpg","uploadDate":"2024-08-09","contentUrl":"https://www.youtube.com/watch?v=wJTbhjE8ol0","embedUrl":"https://www.youtube-nocookie.com/embed/wJTbhjE8ol0","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}},{"@type":"VideoObject","name":"Disc Problem & Herniated Disc Treatment","description":"Dr. Arun Saroha explains herniated (slipped) disc problems and treatment options.","thumbnailUrl":"https://i.ytimg.com/vi/ClE0JRMY1iE/hqdefault.jpg","uploadDate":"2025-07-23","contentUrl":"https://www.youtube.com/watch?v=ClE0JRMY1iE","embedUrl":"https://www.youtube-nocookie.com/embed/ClE0JRMY1iE","publisher":{"@type":"Organization","name":"Spine and Brain India","logo":{"@type":"ImageObject","url":"https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp"}}}]}</script>
 <!-- End SBI YouTube Videos Section -->
 
 <?php include __DIR__ . '/../footer.php';?>

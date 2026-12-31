@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<title>Brain Tumor Surgery in Delhi | Best Neurosurgeon Dr. Arun Saroha | Max Hospital</title>
+<title>Brain Tumor Surgery in Delhi | Neurosurgeon Dr. Arun Saroha | Max Hospital</title>
 
 <meta name="description" content="Need expert brain tumor surgery in Delhi? Dr. Arun Saroha has performed 1000+ successful brain tumor surgeries with 85-95% success rate. Get advanced care. Consult today!" />
 
@@ -243,7 +243,7 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/brain-tumor-surgery-in-delhi" />
-<meta property="og:title" content="Brain Tumor Surgery in Delhi | Best Neurosurgeon Dr. Arun Saroha | Max Hospital" />
+<meta property="og:title" content="Brain Tumor Surgery in Delhi | Neurosurgeon Dr. Arun Saroha | Max Hospital" />
 <meta property="og:description" content="Expert brain tumor surgery in Delhi by Dr. Arun Saroha at Max Hospital. 1000+ successful surgeries. 85-95% success rate. Affordable treatment options available." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 <meta property="og:site_name" content="Spine and Brain India" />
@@ -268,7 +268,7 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
@@ -285,12 +285,6 @@
         "addressLocality": "Delhi",
         "addressRegion": "Delhi",
         "addressCountry": "IN"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "reviewCount": "1045"
       },
       "geo": {
         "@type": "GeoCoordinates",
@@ -328,10 +322,10 @@
         },
         {
           "@type": "Question",
-          "name": "Who is the best neurosurgeon for brain tumors in Delhi?",
+          "name": "Who is a neurosurgeon for brain tumors in Delhi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dr. Arun Saroha is one of the best neurosurgeons for brain tumor surgery in Delhi with over 26 years of experience and 1000+ successful brain surgeries. He specializes in microsurgery, neuronavigation-guided surgery, endoscopic brain surgery, and awake craniotomy at Max Hospital."
+            "text": "Dr. Arun Saroha is a neurosurgeon for brain tumor surgery in Delhi with over 26 years of experience and 1000+ successful brain surgeries. He specializes in microsurgery, neuronavigation-guided surgery, endoscopic brain surgery, and awake craniotomy at Max Hospital."
           }
         },
         {
@@ -540,7 +534,7 @@
                                         <ul class="mb-0">
                                             <li><a href="brain-tumor-surgery-in-India" title="Brain Tumor Surgery in India">Brain Tumor Surgery in India</a> &mdash; comprehensive guide to brain tumor treatment options across India</li>
                                             <li><a href="brain-surgery-in-India" title="Brain Surgery in India">Brain Surgery in India</a> &mdash; full range of neurosurgical services for all brain conditions</li>
-                                            <li><a href="best-neurosurgeon-in-delhi" title="Best Neurosurgeon in Delhi">Best Neurosurgeon in Delhi</a> &mdash; learn why patients trust Dr. Arun Saroha for complex neurosurgery</li>
+                                            <li><a href="best-neurosurgeon-in-delhi" title="Neurosurgeon in Delhi">Neurosurgeon in Delhi</a> &mdash; learn why patients trust Dr. Arun Saroha for complex neurosurgery</li>
                                         </ul>
 
                                         <blockquote class="blockquote text-center thm-bg brd-rd10" style="margin-top:20px;">
@@ -594,7 +588,7 @@
 
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>Who is the best neurosurgeon for brain tumors in Delhi?</span>
+                <span>Who is a neurosurgeon for brain tumors in Delhi?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
@@ -754,21 +748,9 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Brain Tumor Surgery in Delhi: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on brain tumour diagnosis and surgery for patients in Delhi and across India.</p>
+      <p>Dr. Arun Saroha shares guidance on brain tumour diagnosis and surgery for patients in Delhi and across India.</p>
     </div>
     <div class="sbi-vid-grid">
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="mOv1ZCC1UY8" data-title="Brain Tumour Surgery Recovery — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/mOv1ZCC1UY8/hqdefault.jpg')" aria-label="Play video: Brain Tumour Surgery Recovery — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Brain Tumour Surgery Recovery — Patient Testimonial</p>
-        </div>
-        <div class="sbi-vid-card">
-          <div class="sbi-vid-frame">
-            <button type="button" class="sbi-vid-thumb" data-ytid="KBrY8kbD0p4" data-title="Back Pain Treatment — Patient Testimonial" style="background-image:url('https://i.ytimg.com/vi/KBrY8kbD0p4/hqdefault.jpg')" aria-label="Play video: Back Pain Treatment — Patient Testimonial"><span class="sbi-vid-play"></span></button>
-          </div>
-          <p class="sbi-vid-title">Back Pain Treatment — Patient Testimonial</p>
-        </div>
         <div class="sbi-vid-card">
           <div class="sbi-vid-frame">
             <button type="button" class="sbi-vid-thumb" data-ytid="N-CP6NHzaNQ" data-title="How to Boost Your Memory" style="background-image:url('https://i.ytimg.com/vi/N-CP6NHzaNQ/hqdefault.jpg')" aria-label="Play video: How to Boost Your Memory"><span class="sbi-vid-play"></span></button>

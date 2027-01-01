@@ -26,7 +26,7 @@
 <meta property="og:description" content="See a general physician first for neck stiffness. See a neurosurgeon or spine surgeon if you have arm numbness, weakness or balance trouble. Full guide." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Cervical%20Spine.webp" />
 <meta property="article:published_time" content="2026-07-10" />
-<meta property="article:modified_time" content="2026-12-22" />
+<meta property="article:modified_time" content="2027-01-02" />
 
 <script type="application/ld+json">
 {
@@ -63,12 +63,12 @@
             "inLanguage": "en",
             "url": "https://spineandbrainindia.com/blog/which-doctor-to-consult-for-cervical-spondylosis/",
             "datePublished": "2026-07-10",
-            "dateModified": "2026-12-22",
+            "dateModified": "2027-01-02",
             "image": "https://spineandbrainindia.com/assets/img/services/Cervical%20Spine.webp",
             "author": {
                 "@type": "Physician",
                 "name": "Dr. Arun Saroha",
-                "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+                "url": "https://spineandbrainindia.com/about",
                 "medicalSpecialty": "Neurosurgery"
             },
             "publisher": {
@@ -83,9 +83,9 @@
         {
             "@type": "Physician",
             "name": "Dr. Arun Saroha",
-            "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+            "url": "https://spineandbrainindia.com/about",
             "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-            "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+            "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
             "medicalSpecialty": "Neurosurgery",
             "address": {
                 "@type": "PostalAddress",
@@ -234,7 +234,8 @@
                                             <p>The reassuring news is that most cervical spondylosis is a gradual, age-related wear-and-tear change in the neck bones, discs and joints, and the majority of people improve with simple, non-surgical care. But a smaller number develop nerve-root or spinal-cord involvement, and for them, seeing the right specialist early can protect long-term function. This guide explains, in plain language, what each type of doctor does, the order in which to consult them, and the <strong>red-flag symptoms</strong> that mean you should go straight to a spine specialist or neurosurgeon.</p>
                                         </div>
 
-                                        <h2>First, what is cervical spondylosis (in simple terms)?</h2>
+                                        <figure style="margin:22px 0;max-width:640px"><img src="/assets/img/guides/neck-symptoms-which-doctor-to-see.webp" alt="Chart of a person showing neck pain, pain down one arm, and clumsy hands or unsteady legs, with the doctor to see for each" width="1080" height="1210" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption style="font-size:14px;color:#56657a;margin-top:8px">A guide for choosing the first visit. Your doctor may send you to someone else after the examination.</figcaption></figure>
+<h2>First, what is cervical spondylosis (in simple terms)?</h2>
                                         <p>Cervical spondylosis is the medical name for age-related wear and tear of the cervical spine, which is the part of your backbone in the neck. Over the years, the cushioning discs between the neck bones lose water and height, small bony spurs (osteophytes) may form, and the joints and ligaments stiffen. This is so common that a large proportion of adults over 40 show some of these changes on scans, often without any symptoms at all.</p>
                                         <p>When symptoms do appear, they usually fall into three broad patterns, and understanding which one you have helps decide which doctor is most useful for you.</p>
                                         <ul class="blog-list">

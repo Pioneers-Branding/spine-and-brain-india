@@ -499,7 +499,7 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26 years of experience specializing in migraine and headache treatment, including Botox, CGRP inhibitors, and neuromodulation.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with over 26 years of experience specializing in migraine and headache treatment, including Botox, CGRP inhibitors, and neuromodulation.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",

@@ -369,9 +369,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in Purnia with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon for patients from Purnia with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -399,7 +399,7 @@
       "@type": "MedicalProcedure",
       "name": "Blood Clot Brain Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -602,7 +602,7 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>Dr. Arun Saroha is a renowned neurosurgeon with over 26 years of experience, making him one of the top choices for Blood Clot Brain Surgery in Purnia. His expertise in treating complex neurological conditions, including brain clots, has earned him a reputation for delivering successful outcomes with precision and care. 
+                    <p>Dr. Arun Saroha is a neurosurgeon with over 26 years of experience. His expertise in treating complex neurological conditions, including brain clots, has earned him a reputation for delivering successful outcomes with precision and care. 
                     </p>
                     <p>Dr. Saroha's extensive experience includes performing over 9,000 surgeries, including minimally invasive techniques such as thrombectomy and more complex procedures like craniotomy, ensuring that patients receive the most appropriate treatment based on their specific condition. His patient-centered approach ensures that each individual is thoroughly evaluated, and surgery is only recommended when necessary, providing the best possible outcome. His commitment to delivering exceptional results and his dedication to improving the quality of life for his patients make him a top choice for Blood Clot Brain Treatment in Purnia.</p>
                     

@@ -48,9 +48,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -78,7 +78,7 @@
       "@type": "MedicalProcedure",
       "name": "Neurosurgeon",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -343,7 +343,7 @@
                   /></i>   
          <div class="special-box-inner">
                     <h4 class="mb-0">Emergency Call</h4>
-                    <p><a href="tel:+91 9810778811">+91 9810778811</a></p>
+                    <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
 
                   </div>
                 </div>
@@ -357,7 +357,7 @@
                   /></i>
                   <div class="special-box-inner">
                     <h4 class="mb-0">Online Consultation</h4>
-                    <p><a href="tel:+91 9990778811">+91 9990778811</a></p>
+                    <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
 
                   </div>
                 </div>

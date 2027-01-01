@@ -365,9 +365,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in Jharkhand with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon for patients from Jharkhand with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -395,7 +395,7 @@
       "@type": "MedicalProcedure",
       "name": "Headache Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]

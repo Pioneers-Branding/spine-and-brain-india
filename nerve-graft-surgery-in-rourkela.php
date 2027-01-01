@@ -430,9 +430,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -460,7 +460,7 @@
       "@type": "MedicalProcedure",
       "name": "Nerve Graft Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -595,7 +595,7 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>When it comes to nerve graft surgery in Rourkela, Dr. Arun Saroha is one of the leading neurosurgeons you can trust. With over two decades of experience in neurosurgery, Dr. Saroha specializes in complex nerve graft and nerve transfer surgeries, providing life-changing solutions for patients with spinal cord injuries. His expertise, especially in restoring function to paralyzed limbs due to spinal cord injuries, has transformed the lives of many patients.
+                    <p>When it comes to nerve graft surgery in Rourkela, Dr. Arun Saroha is an experienced neurosurgeon. With over two decades of experience in neurosurgery, Dr. Saroha specializes in complex nerve graft and nerve transfer surgeries, providing life-changing solutions for patients with spinal cord injuries. His expertise, especially in restoring function to paralyzed limbs due to spinal cord injuries, has transformed the lives of many patients.
                     </p>
                     <p>Dr. Saroha’s state-of-the-art techniques, coupled with his deep understanding of spinal cord and nerve anatomy, make him a top choice for those seeking the best possible outcomes from nerve graft surgery in Rourkela. His approach is patient-centered, ensuring that every individual receives a customized treatment plan designed to maximize recovery and improve quality of life.</p>
                     
@@ -691,7 +691,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    Dr. Arun Saroha is a top neurosurgeon specializing in nerve repair. His experience with microsurgical grafting, personalized treatment plans, and consistent outcomes make him a trusted choice for complex nerve injuries in Rourkela.
+                    Dr. Arun Saroha is a neurosurgeon specializing in nerve repair. His experience with microsurgical grafting, personalized treatment plans, and consistent outcomes make him a trusted choice for complex nerve injuries in Rourkela.
                 </div>
             </div>
         </div>

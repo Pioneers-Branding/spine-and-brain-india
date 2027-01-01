@@ -81,7 +81,7 @@
       "name": "Why choose Dr. Arun Saroha for MVD surgery in Brahmapur?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "He is a leading neurosurgeon in Brahmapur with vast experience in MVD. Patients trust him for precision, care, and excellent outcomes."
+        "text": "He is a neurosurgeon for patients from Brahmapur with vast experience in MVD. Patients trust him for precision, care, and excellent outcomes."
       }
     }
   ]
@@ -299,9 +299,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -329,7 +329,7 @@
       "@type": "MedicalProcedure",
       "name": "Microvascular Decompression Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]

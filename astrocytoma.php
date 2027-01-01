@@ -4,7 +4,7 @@
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="Expert astrocytoma brain tumor treatment by Dr. Arun Saroha. Advanced neurosurgical techniques with 1000+ successful brain surgeries. Get expert care. Consult now!" />
+        <meta name="description" content="Expert astrocytoma brain tumor treatment by Dr. Arun Saroha. Advanced neurosurgical techniques with 1000+ brain surgeries. Get expert care. Consult now!" />
         <meta name="keywords" content="" />
 
         <title>Astrocytoma Treatment | Dr. Arun Saroha</title>
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/astrocytoma" />
 <meta property="og:title" content="Astrocytoma Treatment | Dr. Arun Saroha" />
-<meta property="og:description" content="Expert astrocytoma brain tumor treatment by Dr. Arun Saroha. Advanced neurosurgical techniques with 1000+ successful brain surgeries. Get expert care. Consult now!" />
+<meta property="og:description" content="Expert astrocytoma brain tumor treatment by Dr. Arun Saroha. Advanced neurosurgical techniques with 1000+ brain surgeries. Get expert care. Consult now!" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
 
 <script type="application/ld+json">
@@ -30,9 +30,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -60,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Astrocytoma",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]

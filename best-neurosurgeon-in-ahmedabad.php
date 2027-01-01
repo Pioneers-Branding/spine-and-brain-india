@@ -9,7 +9,7 @@
     content="Patients from Ahmedabad can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://spineandbrainindia.com/best-neurosurgeon-in-ahmedabad" />
-<meta property="og:title" content="Best Neurosurgeon in Ahmedabad Dr. Arun Saroha | Top Spine Expert" />
+<meta property="og:title" content="Dr. Arun Saroha, Neurosurgeon for Patients from Ahmedabad" />
 <meta property="og:description" content="Patients from Ahmedabad can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/images/pag-top-bg_11zon.webp" />
   <meta name="keywords"
@@ -42,29 +42,19 @@
 
   <!--Twitter Tags-->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Best Neurosurgeon in Ahmedabad – Dr. Arun Saroha | Top Spine Expert" />
+  <meta name="twitter:title" content="Dr. Arun Saroha, Neurosurgeon for Patients from Ahmedabad" />
   <meta name="twitter:description"
-    content="Consult Dr. Arun Saroha, one of the best neurosurgeons in Ahmedabad with 26+ years of expertise in brain & spine surgery. Book your appointment today!" />
+    content="Consult Dr. Arun Saroha, a neurosurgeon for patients from Ahmedabad, with 26+ years of expertise in brain & spine surgery. Book your appointment today!" />
 
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org/",
-  "@type": "Product",
-  "name": "Best Neurosurgeon in Ahmedabad – Dr. Arun Saroha | Top Spine Expert",
-  "image": "https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp",
-  "description": "Consult Dr. Arun Saroha, one of the best neurosurgeons in Ahmedabad with 26+ years of expertise in brain & spine surgery. Book your appointment today!",
-  "brand": "Dr. Arun Saroha"
-}
-</script>
-
+  
   
   <script type="application/ld+json">
         {
           "@context": "http://schema.org",
           "@type": "MedicalBusiness",
           "name": "Spine and Brain India",
-          "description": "Best Neurosurgeon in Ahmedabad - Leading neurosurgery services in Ahmedabad by Dr. Arun Saroha. Specializing in spine and brain surgery with over 26 years of experience.",
-          "url": "https://spineandbrainindia.com/best-neurosurgeon-in-uttar-pradesh.php",
+          "description": "Neurosurgery for patients from Ahmedabad by Dr. Arun Saroha. Specializing in spine and brain surgery with over 26 years of experience.",
+          "url": "https://spineandbrainindia.com/best-neurosurgeon-in-uttar-pradesh",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Max Hospital Gurugram, Sushant Lok Phase I, Sector 43",
@@ -75,7 +65,7 @@
            },
            "contactPoint": {
                "@type": "ContactPoint",
-               "telephone": "098917 78811",
+               "telephone": "078600 00705",
                "contactType": "Customer Service"
             }
         }
@@ -476,9 +466,8 @@
                   Expert Brain and Spine Surgery by Dr. Arun Saroha
                 </h2>
 
-                <p class="mb-0" style="text-align: justify;">Dr. Arun Saroha is the best neurosurgeon in Ahmedabad and
-                  specializes in treating complex brain and spine disorders, with a focus on delivering effective and
-                  long-term treatment outcomes for his patients. Dr. Saroha has successfully performed more than 9,000
+                <p class="mb-0" style="text-align: justify;">Dr. Arun Saroha is a neurosurgeon who sees patients from Ahmedabad and specializes in treating complex brain and spine disorders, with a focus on delivering effective and
+                  long-term treatment outcomes for his patients. Dr. Saroha has performed more than 9,000
                   surgeries on patients with various neurological conditions, including degenerative spine disorders,
                   brain tumors, disc replacements, and complex spine fixations.
                 </p>
@@ -500,14 +489,14 @@
             expert for both routine and complex procedures.</p>
 
 
-          <p>In addition to his surgical expertise, Dr. Arun Saroha, widely recognized as the <a
-              href="https://spineandbrainindia.com/best-neurosurgeon-in-uttar-pradesh.php" target="_blank">best neurosurgeon in Ahmedabad</a>, is actively
+          <p>In addition to his surgical expertise, Dr. Arun Saroha, a <a
+              href="https://spineandbrainindia.com/best-neurosurgeon-in-uttar-pradesh.php" target="_blank">neurosurgeon for patients from Ahmedabad</a>, is actively
             involved in academic training, research, and international conferences, where he shares his knowledge with
             fellow professionals. His commitment to advancing neurosurgical techniques keeps him at the forefront of
             innovation in brain and spine care.</p>
 
-          <p>Patients from across Ahmedabad and around the world seek treatment under the <a
-              href="https://spineandbrainindia.com/best-neurosurgeon-in-uttar-pradesh.php" target="_blank">best neurosurgeon in Ahmedabad</a>, drawn by his
+          <p>Patients from across Ahmedabad and around the world seek treatment with this <a
+              href="https://spineandbrainindia.com/best-neurosurgeon-in-uttar-pradesh.php" target="_blank">neurosurgeon for patients from Ahmedabad</a>, drawn by his
             reputation for brain and spine care. Whether you're dealing with
             chronic back pain, spine deformities, or neurological trauma, Dr. Arun Saroha offers comprehensive solutions
             tailored to each individual case.</p>
@@ -550,7 +539,7 @@
 
         <div class="col-lg-4 col-md-6 mb-4">
           <div class="service-front text-center">
-            <img loading="lazy" src="assets/img/degenerative disc-01-01.svg" alt="best neurosurgeon in delhi"
+            <img loading="lazy" src="assets/img/degenerative disc-01-01.svg" alt=""
               style="width:100px; height:100px">
             <h3>Degenerative Disc</h3>
             <p>Degenerative disc disease occurs when the cushioning discs between the vertebrae in the spine begin to
@@ -578,7 +567,7 @@
 
         <div class="col-lg-4 col-md-6 mb-4">
           <div class="service-front text-center">
-            <img loading="lazy" src="assets/img/brain surgery-01.svg" alt="best neurosurgeon in delhi"
+            <img loading="lazy" src="assets/img/brain surgery-01.svg" alt=""
               style="width:100px; height:100px">
             <h3>Brain Aneurysm</h3>
             <p>A brain aneurysm, also known as a cerebral aneurysm, is a weak or thin spot on a blood vessel in the
@@ -617,7 +606,7 @@
                   <div class="quote-box-inner thm-bg w-100">
                     <i class="flaticon-quotation scndry-bg brd-rd5 position-absolute"></i>
                     <p class="mb-0" style="text-align: justify;">
-                      Dr. Arun Saroha- best neurosurgeon in Ahmedabad provides the best treatment and care
+                      Dr. Arun Saroha provides treatment and care
                       for any brain and spine concerns.
                     </p>
                   </div>
@@ -784,8 +773,8 @@
                       <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                     </button>
                     <div class="accordion__content">
-                      <p>Dr. Arun Saroha is one of the top neurosurgeons in Ahmedabad, with over 26 years of experience and
-                        more than 9,000 successful surgeries to his credit. Renowned for his expertise in neurosurgery
+                      <p>Dr. Arun Saroha is a neurosurgeon who sees patients from Ahmedabad, with over 26 years of experience and
+                        more than 9,000 surgeries to his credit. Renowned for his expertise in neurosurgery
                         and spine surgery, he specializes in treating complex brain and spine conditions using advanced
                         surgical techniques.</p>
                     </div>
@@ -864,7 +853,7 @@
                     </button>
                     <div class="accordion__content">
                       <p>Yes, Dr. Arun Saroha offers appointment bookings to patients worldwide. You can easily schedule
-                        a consultation through his official website spineandbrainindia.com or by calling +91 9818778811.
+                        a consultation through his official website spineandbrainindia.com or by calling +91 7860000705.
                         For international patients, teleconsultation options are often available, making it convenient
                         to access expert neurosurgical advice regardless of your location.</p>
                     </div>
@@ -948,9 +937,9 @@ document.getElementById('toggleLocations').addEventListener('click', function() 
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -976,9 +965,9 @@ document.getElementById('toggleLocations').addEventListener('click', function() 
     },
     {
       "@type": "MedicalProcedure",
-      "name": "Best Neurosurgeon",
+      "name": "Neurosurgery consultation",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]

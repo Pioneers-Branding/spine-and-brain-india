@@ -25,7 +25,7 @@
             "@type": "MedicalBusiness",
             "name": "Spine and Brain India - International Patients",
             "description": "Spine and Brain India welcomes international patients seeking world-class neurosurgery in India. Discover our international patients' services, medical tourism assistance, and how to obtain a medical visa.",
-            "url": "https://spineandbrainindia.com/international.php",
+            "url": "https://spineandbrainindia.com/international",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Max Hospital Gurugram, Sushant Lok Phase I, Sector 43",
@@ -36,7 +36,7 @@
             },
             "contactPoint": {
                 "@type": "ContactPoint",
-                "telephone": "098917 78811",
+                "telephone": "078600 00705",
                 "contactType": "Customer Service"
             }
         }
@@ -317,9 +317,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -347,7 +347,7 @@
       "@type": "MedicalProcedure",
       "name": "International",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]

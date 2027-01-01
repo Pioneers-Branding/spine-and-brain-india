@@ -29,7 +29,7 @@
 <meta property="og:description" content="सर्वाइकल दर्द के लक्षण जैसे गर्दन में अकड़न, कंधे-बांह में दर्द, झनझनाहट व सुन्नपन को पहचानें। जानें कारण, चेतावनी संकेत, निदान और इलाज के भरोसेमंद विकल्प।" />
 <meta property="og:image" content="https://spineandbrainindia.com/assets/img/services/Cervical Spine.webp" />
 <meta property="article:published_time" content="2026-07-10" />
-<meta property="article:modified_time" content="2026-07-10" />
+<meta property="article:modified_time" content="2027-01-02" />
 
 <script type="application/ld+json">
 {
@@ -51,13 +51,13 @@
       "inLanguage": "hi",
       "url": "https://spineandbrainindia.com/blog/cervical-pain-symptoms-in-hindi/",
       "datePublished": "2026-07-10",
-      "dateModified": "2026-07-10",
+      "dateModified": "2027-01-02",
       "image": "https://spineandbrainindia.com/assets/img/services/Cervical Spine.webp",
       "about": { "@type": "MedicalCondition", "name": "Cervical Pain (Neck Pain)" },
       "author": {
         "@type": "Physician",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "medicalSpecialty": "Neurosurgery"
       },
       "publisher": {
@@ -72,9 +72,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -192,6 +192,10 @@
                                         <p class="post-byline">प्रकाशित: 10 जुलाई 2026 &nbsp;|&nbsp; विशेषज्ञता: डॉ. अरुण सरोहा (न्यूरो एवं स्पाइन सर्जन) &nbsp;|&nbsp; स्पाइन एंड ब्रेन इंडिया</p>
 
                                         <div class="lead">
+                                            <p><strong>सीधा जवाब:</strong> सर्वाइकल के आम लक्षण हैं गर्दन में दर्द और अकड़न, सिर के पीछे दर्द, और कंधे या बांह तक जाने वाला दर्द। उंगलियों में झनझनाहट या सुन्नपन नस दबने का इशारा हो सकता है। हाथों की पकड़ ढीली पड़े, चलने में लड़खड़ाहट हो, या पेशाब या मल पर काबू न रहे, तो उसी दिन अस्पताल जाएं।</p>
+                                            <p><strong>सर्वाइकल क्यों होता है?</strong> उम्र के साथ गर्दन की हड्डियां और डिस्क घिसती हैं। 40 के बाद यह आम बात है और कई लोगों को कोई तकलीफ नहीं होती। पुरानी चोट या परिवार में यह समस्या होने से भी संभावना बढ़ती है। स्रोत: <a href="https://www.nhs.uk/conditions/cervical-spondylosis/" target="_blank" rel="noopener">NHS</a></p>
+<figure style="margin:22px 0;max-width:640px"><img src="/assets/img/guides/cervical-ke-lakshan-hindi.webp" alt="सर्वाइकल के लक्षण का चित्र: गर्दन का दर्द, बांह में झनझनाहट और चलने में लड़खड़ाहट, और किसे दिखाएं" width="1080" height="1210" loading="lazy" style="width:100%;height:auto;border-radius:12px"></figure>
+
                                             <p>आज की भागदौड़ भरी जिंदगी में घंटों लैपटॉप, मोबाइल या कंप्यूटर के सामने झुककर बैठना आम बात हो गई है। यही वजह है कि गर्दन का दर्द, जिसे आम भाषा में <strong>सर्वाइकल दर्द (Cervical Pain)</strong> कहा जाता है, अब सिर्फ बुज़ुर्गों तक सीमित नहीं रहा — यह नौजवानों को भी तेज़ी से अपनी चपेट में ले रहा है। बहुत से लोग शुरुआती लक्षणों को मामूली थकान समझकर नज़रअंदाज़ कर देते हैं, और बाद में यही दर्द कंधे, बांह और हाथ तक फैल जाता है।</p>
                                             <p>अच्छी खबर यह है कि ज़्यादातर मामलों में सर्वाइकल दर्द गंभीर नहीं होता और सही देखभाल, फिज़ियोथेरेपी तथा जीवनशैली में बदलाव से ठीक हो जाता है। लेकिन कुछ लक्षण ऐसे भी होते हैं जो गर्दन की नस या रीढ़ की नस (spinal cord) पर बढ़ते दबाव की ओर इशारा करते हैं, और इन्हें अनदेखा करना नुकसानदेह हो सकता है।</p>
                                             <p>इस लेख में हम एक न्यूरोसर्जन की नज़र से समझेंगे कि सर्वाइकल दर्द असल में क्या है, इसके पूरे लक्षण क्या-क्या हो सकते हैं, कौन-से संकेत खतरनाक (<strong>Red Flags</strong>) माने जाते हैं, यह कैसे होता है, इसका निदान कैसे किया जाता है और इलाज व बचाव के कौन-कौन से विकल्प मौजूद हैं। हमारा मकसद आपको डराना नहीं, बल्कि सही जानकारी देकर सही समय पर सही कदम उठाने में मदद करना है।</p>

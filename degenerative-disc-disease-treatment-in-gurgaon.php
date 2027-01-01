@@ -30,9 +30,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -60,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Degenerative Disc Disease Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -120,7 +120,7 @@
                                        
                                        
                                         <h3 class="mb-0">Degenerative Disc Treatment in Gurgaon</h3>
-                                        <p  class="mb-0">Dr. Arun Saroha is a renowned neurosurgeon with expertise in treating back pain. He has graduated and is post-graduated from Rabindranath Tagore Medical College, Udaipur, and has done his M.Ch in Neuro Surgery from Postgraduate Institute of Medical Education & Research (PGIMER), Chandigarh. Dr. Saroha has been honored with many prestigious awards in the field of neurosurgery, including the Spine Surgeon Award by Big Research Awards.</p>
+                                        <p  class="mb-0">Dr. Arun Saroha is a neurosurgeon with expertise in treating back pain. He has graduated and is post-graduated from Rabindranath Tagore Medical College, Udaipur, and has done his M.Ch in Neuro Surgery from Postgraduate Institute of Medical Education & Research (PGIMER), Chandigarh. Dr. Saroha has been honored with many prestigious awards in the field of neurosurgery, including the Spine Surgeon Award by Big Research Awards.</p>
                                         <p  class="mb-0">Dr. Saroha has a vast experience of 13 years of working with some of the Neurosurgical hospitals like VIMHANS, Paras Hospital, and Artemis Hospitals. Presently, he provides his services in Max Hospital, Gurgaon, and Saket. He and his team offer comprehensive care for all types of neurological problems.</p>
                                        
                                        <h3> Back Pain Treatment Cost in India</h3>

@@ -428,9 +428,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -458,7 +458,7 @@
       "@type": "MedicalProcedure",
       "name": "Scoliosis Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -610,7 +610,7 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>When considering Scoliosis Treatment in Navi Mumbai, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With over two decades of experience in treating complex spinal conditions, Dr. Saroha has successfully performed numerous scoliosis surgeries, helping patients regain their quality of life. He is known for his patient-centric approach, taking the time to understand each case individually and developing personalized treatment plans that prioritize safety, comfort, and long-term outcomes.
+                    <p>When considering Scoliosis Treatment in Navi Mumbai, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With over two decades of experience in treating complex spinal conditions, Dr. Saroha has performed numerous scoliosis surgeries, helping patients regain their quality of life. He is known for his patient-centric approach, taking the time to understand each case individually and developing personalized treatment plans that prioritize safety, comfort, and long-term outcomes.
                     </p>
                     <p>Dr. Saroha's expertise in minimally invasive spine surgeries ensures that patients experience less pain, quicker recovery times, and reduced risks of complications. His advanced surgical techniques, coupled with cutting-edge technology, make him a top choice for patients seeking the best possible care for scoliosis. Whether you're in need of bracing, physical therapy, or spinal fusion surgery, Dr. Saroha provides comprehensive care throughout every stage of the treatment process.</p>
                     
@@ -705,7 +705,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                     Dr. Arun Saroha is a leading neurosurgeon with vast experience in spinal deformity correction. He combines clinical precision with advanced techniques, making him a trusted name for scoliosis care in Navi Mumbai.
+                     Dr. Arun Saroha is a neurosurgeon with vast experience in spinal deformity correction. He combines clinical precision with advanced techniques, making him a trusted name for scoliosis care in Navi Mumbai.
                 </div>
             </div>
         </div>

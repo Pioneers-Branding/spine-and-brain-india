@@ -25,8 +25,8 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="About Dr. Arun Saroha | Best Neurosurgeon & Spine Surgeon in India" />
-<meta name="twitter:description" content="India&#39;s leading neurosurgeon with 26+ years of experience & 9000+ successful surgeries at Max Hospital." />
+<meta name="twitter:title" content="About Dr. Arun Saroha | Neurosurgeon and Spine Surgeon" />
+<meta name="twitter:description" content="Neurosurgeon with 26+ years of experience & 9000+ surgeries at Max Hospital." />
 <meta name="twitter:image" content="https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp" />
 
 <!-- Geo Tags -->
@@ -43,7 +43,7 @@
   "name": "Dr. Arun Saroha",
   "url": "https://spineandbrainindia.com/about",
   "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-  "description": "Dr. Arun Saroha is a Senior Director & Unit Head of Spine and Neurosurgery at Max Hospital with 26+ years of experience and 9000+ successful surgeries.",
+  "description": "Dr. Arun Saroha is a Senior Director & Unit Head of Spine and Neurosurgery at Max Hospital with 26+ years of experience and 9000+ surgeries.",
   "jobTitle": "Senior Director & Unit Head - Spine and Neurosurgery",
   "medicalSpecialty": ["Neurosurgery", "Spine Surgery"],
   "knowsAbout": ["Minimally Invasive Spine Surgery", "Brain Tumor Surgery", "Complex Spine Fixations", "Disc Replacement Surgery", "Spinal Stenosis Treatment", "Scoliosis Correction", "Pediatric Neurosurgery", "Endoscopic Spine Surgery", "Microvascular Decompression", "Brachial Plexus Surgery"],
@@ -112,7 +112,7 @@
   "name": "Spine and Brain India",
   "url": "https://spineandbrainindia.com",
   "image": "https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp",
-  "description": "Spine and Brain India, led by Dr. Arun Saroha, is a leading neurosurgery and spine surgery practice at Max Hospital offering advanced treatment for brain and spine disorders.",
+  "description": "Spine and Brain India, led by Dr. Arun Saroha, is a neurosurgery and spine surgery practice at Max Hospital offering advanced treatment for brain and spine disorders.",
   "medicalSpecialty": ["Neurosurgery", "Orthopedic Spine Surgery"],
   "founder": {"@type": "Person", "name": "Dr. Arun Saroha"},
   "address": [
@@ -162,10 +162,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Who is the best neurosurgeon in India?",
+      "name": "Who is Dr. Arun Saroha?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is widely recognized as one of the best neurosurgeons in India. With over 26 years of experience, 9000+ successful surgeries, and advanced training from PGIMER Chandigarh, he serves as Senior Director & Unit Head of Spine and Neurosurgery at Max Hospital."
+        "text": "Dr. Arun Saroha is a neurosurgeon and spine surgeon. With over 26 years of experience, 9000+ surgeries, and advanced training from PGIMER Chandigarh, he serves as Senior Director & Unit Head of Spine and Neurosurgery at Max Hospital."
       }
     },
     {
@@ -197,7 +197,7 @@
       "name": "How many surgeries has Dr. Arun Saroha performed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha has successfully performed over 9,000 spine and brain surgeries throughout his 26+ year career."
+        "text": "Dr. Arun Saroha has performed over 9,000 spine and brain surgeries throughout his 26+ year career."
       }
     },
     {
@@ -993,7 +993,7 @@
     <div class="container">
         <div class="hero-doctor-card">
             <div class="hero-doctor-img">
-                <img src="assets/images/resources2/drarundef_11zon.webp" alt="Dr. Arun Saroha - Best Neurosurgeon and Spine Surgeon in India" width="280" height="350" loading="eager">
+                <img src="assets/images/resources2/drarundef_11zon.webp" alt="Dr. Arun Saroha, neurosurgeon and spine surgeon" width="280" height="350" loading="eager">
             </div>
             <div class="hero-doctor-info">
                 <span class="badge-tag">26+ Years of Excellence</span>
@@ -1046,12 +1046,12 @@
             <div class="col-lg-6">
                 <div class="section-title">
                     <span class="sub-label">About Dr. Arun Saroha</span>
-                    <h2>India's Leading Neurosurgeon with a Legacy of Healing Lives</h2>
+                    <h2>Brain and spine surgeon at Max Hospital, Gurugram and Dwarka</h2>
                 </div>
                 <div class="bio-content">
-                    <p>Dr. Arun Saroha is widely regarded as one of the <strong>best neurosurgeons and spine surgeons in India</strong>. His extraordinary journey in neurosurgery spans over <strong>26 years of dedicated clinical practice</strong>, during which he has performed more than <strong>9,000 successful brain and spine surgeries</strong> — transforming the lives of patients across India and around the world.</p>
+                    <p>Dr. Arun Saroha is a <strong>neurosurgeon and spine surgeon</strong>. His work in neurosurgery spans over <strong>26 years of dedicated clinical practice</strong>, during which he has performed more than <strong>9,000 brain and spine surgeries</strong> — transforming the lives of patients across India and around the world.</p>
                     <p>After completing his medical education at <strong>Rabindranath Tagore Medical College, Udaipur</strong>, Dr. Saroha pursued advanced surgical training at the prestigious <strong>Postgraduate Institute of Medical Education & Research (PGIMER), Chandigarh</strong>, where he earned both his MS in General Surgery and MCh in Neurosurgery — setting the foundation for a distinguished career built on clinical excellence and compassionate care.</p>
-                    <p>As <strong>Senior Director & Unit Head of Spine and Neurosurgery at Max Hospital</strong>, Dr. Saroha leads a multidisciplinary team that provides world-class treatment for the most complex brain and spine conditions. His approach combines cutting-edge surgical techniques — including <strong>minimally invasive surgery, intraoperative neuromonitoring, and navigation-guided procedures</strong> — with a deep commitment to personalized patient care.</p>
+                    <p>As <strong>Senior Director & Unit Head of Spine and Neurosurgery at Max Hospital</strong>, Dr. Saroha leads a multidisciplinary team that treats complex brain and spine conditions. His approach combines cutting-edge surgical techniques — including <strong>minimally invasive surgery, intraoperative neuromonitoring, and navigation-guided procedures</strong> — with a deep commitment to personalized patient care.</p>
                 </div>
             </div>
             <div class="col-lg-6">
@@ -1062,7 +1062,7 @@
                 <div class="bio-highlights">
                     <div class="bio-highlight-item">
                         <i class="fas fa-check-circle"></i>
-                        <span>Pioneer in Minimally Invasive Spine Surgery in India</span>
+                        <span>Minimally Invasive Spine Surgery</span>
                     </div>
                     <div class="bio-highlight-item">
                         <i class="fas fa-check-circle"></i>
@@ -1095,7 +1095,7 @@
     <div class="container">
         <div class="section-title text-center">
             <span class="sub-label" style="padding-left:0;">Education & Training</span>
-            <h2>World-Class Medical Education from India's Premier Institutions</h2>
+            <h2>Medical training</h2>
         </div>
         <div class="timeline-grid">
             <div class="timeline-card">
@@ -1232,13 +1232,13 @@
                 <div class="why-icon"><i class="fas fa-user-md"></i></div>
                 <div>
                     <h4>26+ Years of Surgical Experience</h4>
-                    <p>Over two decades of hands-on neurosurgical experience treating the most complex brain and spine conditions with consistently outstanding outcomes.</p>
+                    <p>Over two decades of hands-on neurosurgical experience treating the most complex brain and spine conditions.</p>
                 </div>
             </div>
             <div class="why-card">
                 <div class="why-icon"><i class="fas fa-hospital"></i></div>
                 <div>
-                    <h4>Max Hospital — World-Class Infrastructure</h4>
+                    <h4>Max Hospital facilities</h4>
                     <p>Operating at Max Super Speciality Hospitals equipped with state-of-the-art technology, advanced neuro-navigation systems, and dedicated neuro-ICU facilities.</p>
                 </div>
             </div>
@@ -1366,11 +1366,11 @@
         <div class="faq-container">
             <div class="faq-item active">
                 <button class="faq-question">
-                    <span>Who is the best neurosurgeon in India?</span>
+                    <span>Who is Dr. Arun Saroha?</span>
                     <span class="faq-toggle"><i class="fas fa-plus"></i></span>
                 </button>
                 <div class="faq-answer">
-                    <p>Dr. Arun Saroha is widely recognized as one of the best neurosurgeons in India. With over 26 years of experience, 9,000+ successful surgeries, and advanced training from PGIMER Chandigarh, he serves as Senior Director & Unit Head of Spine and Neurosurgery at Max Hospital, specializing in complex spine and brain surgeries.</p>
+                    <p>Dr. Arun Saroha is a neurosurgeon and spine surgeon. With over 26 years of experience, 9,000+ surgeries, and advanced training from PGIMER Chandigarh, he serves as Senior Director & Unit Head of Spine and Neurosurgery at Max Hospital, specializing in complex spine and brain surgeries.</p>
                 </div>
             </div>
             <div class="faq-item">
@@ -1406,7 +1406,7 @@
                     <span class="faq-toggle"><i class="fas fa-plus"></i></span>
                 </button>
                 <div class="faq-answer">
-                    <p>Dr. Arun Saroha has successfully performed over 9,000 spine and brain surgeries throughout his 26+ year career, and has a 4.9/5 rating based on 1,045+ patient reviews.</p>
+                    <p>Dr. Arun Saroha has performed over 9,000 spine and brain surgeries throughout his 26+ year career, and has a 4.9/5 rating based on 1,045+ patient reviews.</p>
                 </div>
             </div>
             <div class="faq-item">

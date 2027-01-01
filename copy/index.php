@@ -39,7 +39,7 @@
            },
            "contactPoint": {
                "@type": "ContactPoint",
-               "telephone": "098917 78811",
+               "telephone": "078600 00705",
                "contactType": "Customer Service"
             }
         }
@@ -185,7 +185,7 @@
                   /></i>
                   <div class="special-box-inner">
                     <h4 class="mb-0">Emergency Call</h4>
-                    <p><a href="tel:+91 9810778811">+91 9810778811</a></p>
+                    <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
 
                   </div>
                 </div>
@@ -199,7 +199,7 @@
                   /></i>
                   <div class="special-box-inner">
                     <h4 class="mb-0">Online Consultation</h4>
-                    <p><a href="tel:+91 9990778811">+91 9990778811</a></p>
+                    <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
 
                   </div>
                 </div>

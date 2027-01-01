@@ -30,9 +30,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -60,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Cervical Spine Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -117,7 +117,7 @@ Dr. Saroha is a famous neurosurgeon who practices at Max Super Specialty Hospita
                                         <p class="mb-0">Cervical spine surgery is a medical procedure that aims to correct or alleviate cervical spine disorders such as herniated discs, spinal stenosis, degenerative disc disease, and other spinal conditions. This surgery is performed by a neurosurgeon who has expertise in cervical spine surgery..</p>
                                        
                                        
-                                        <p  class="mb-0">Dr. Arun Saroha is a renowned neurosurgeon who offers comprehensive care for all types of cervical spine problems. He has expertise in various domains of neurosurgery and spine surgery, including degenerative spine disorders, brain tumors, disc replacements, and complex spine fixation. He has a vast experience of 13 years of working with some of the best neurosurgical hospitals like VIMHANS, Paras Hospital, and Artemis Hospitals. Presently, he provides his services in Max Hospital, Gurgaon, and Saket.<p>
+                                        <p  class="mb-0">Dr. Arun Saroha is a neurosurgeon who offers comprehensive care for all types of cervical spine problems. He has expertise in various domains of neurosurgery and spine surgery, including degenerative spine disorders, brain tumors, disc replacements, and complex spine fixation. He has a vast experience of 13 years of working with some of the best neurosurgical hospitals like VIMHANS, Paras Hospital, and Artemis Hospitals. Presently, he provides his services in Max Hospital, Gurgaon, and Saket.<p>
                                        
                                        
                                         

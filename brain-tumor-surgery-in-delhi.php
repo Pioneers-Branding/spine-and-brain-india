@@ -268,7 +268,7 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
@@ -325,7 +325,7 @@
           "name": "Who is the best neurosurgeon for brain tumors in Delhi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dr. Arun Saroha is one of the best neurosurgeons for brain tumor surgery in Delhi with over 26 years of experience and 1000+ successful brain surgeries. He specializes in microsurgery, neuronavigation-guided surgery, endoscopic brain surgery, and awake craniotomy at Max Hospital."
+            "text": "Dr. Arun Saroha is one of the best neurosurgeons for brain tumor surgery in Delhi with over 26 years of experience and 1000+ brain surgeries. He specializes in microsurgery, neuronavigation-guided surgery, endoscopic brain surgery, and awake craniotomy at Max Hospital."
           }
         },
         {
@@ -399,7 +399,7 @@
                                         <h2 class="mb-0">Brain Tumor Surgery in Delhi &mdash; World-Class Neurosurgical Care</h2>
                                         <p class="mb-0">Delhi, the capital city of India, has established itself as one of the foremost destinations for advanced neurosurgical care, including <strong>brain tumor surgery</strong>. With a concentration of leading hospitals, highly experienced neurosurgeons, and cutting-edge medical technology, Delhi offers patients access to treatment standards that rival the best centres in the world. Thousands of patients from across India and abroad travel to Delhi each year seeking expert brain tumor treatment, drawn by the combination of medical excellence, affordability, and comprehensive post-operative care.</p>
 
-                                        <p class="mb-0"><strong>Dr. Arun Saroha</strong>, Chief Neurosurgeon at Max Super Speciality Hospital, is an experienced brain tumor surgeon. With over <strong>26 years of neurosurgical experience</strong> and <strong>1,000+ successful brain surgeries</strong>, Dr. Saroha provides patients with personalised treatment plans that leverage the latest surgical techniques and technology. Whether you are dealing with a benign meningioma or an aggressive glioblastoma, <strong>brain tumor surgery in Delhi</strong> under Dr. Saroha's care ensures the best possible outcomes with a compassionate, patient-first approach.</p>
+                                        <p class="mb-0"><strong>Dr. Arun Saroha</strong>, Chief Neurosurgeon at Max Super Speciality Hospital, is an experienced brain tumor surgeon. With over <strong>26 years of neurosurgical experience</strong> and <strong>1,000+ brain surgeries</strong>, Dr. Saroha provides patients with personalised treatment plans that leverage the latest surgical techniques and technology. Whether you are dealing with a benign meningioma or an aggressive glioblastoma, <strong>brain tumor surgery in Delhi</strong> under Dr. Saroha's care ensures the best possible outcomes with a compassionate, patient-first approach.</p>
 
                                         <p class="mb-0">Delhi's healthcare infrastructure is supported by NABH and JCI accredited hospitals, state-of-the-art imaging facilities, dedicated neuro-ICUs, and multidisciplinary tumor boards that bring together neurosurgeons, oncologists, radiation specialists, and rehabilitation experts. This collaborative ecosystem ensures every patient receives a comprehensive, evidence-based treatment plan tailored to their specific condition.</p>
 
@@ -593,7 +593,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    <span class="keyword-highlight">Dr. Arun Saroha</span> is an experienced neurosurgeon for brain tumor surgery in Delhi. With over 26 years of specialised neurosurgical experience and more than 1,000 successful brain surgeries, he brings unmatched expertise to the treatment of all brain tumor types. Dr. Saroha is proficient in advanced surgical techniques including microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, awake craniotomy, and stereotactic radiosurgery. His patient-first approach, combined with state-of-the-art facilities at Max Hospital, ensures the best possible outcomes. To book a consultation, call <strong>+91-7860000705</strong>.
+                    <span class="keyword-highlight">Dr. Arun Saroha</span> is an experienced neurosurgeon for brain tumor surgery in Delhi. With over 26 years of specialised neurosurgical experience and more than 1,000 brain surgeries, he brings unmatched expertise to the treatment of all brain tumor types. Dr. Saroha is proficient in advanced surgical techniques including microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, awake craniotomy, and stereotactic radiosurgery. His patient-first approach, combined with state-of-the-art facilities at Max Hospital, ensures the best possible outcomes. To book a consultation, call <strong>+91-7860000705</strong>.
                 </div>
             </div>
         </div>

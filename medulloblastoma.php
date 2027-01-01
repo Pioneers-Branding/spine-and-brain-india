@@ -30,9 +30,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -60,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Medulloblastoma",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -126,7 +126,7 @@
                                             <h3 class="mb-0">Why choose Dr Arun Saroha?</h3>
                                             <ul class="mb-0 list-unstyled">
                                                 <li>Dr. Arun Saroha is a highly experienced neurosurgeon with expertise in the treatment of medulloblastoma and other brain tumors.</li>
-                                                <li>He has successfully treated many patients with medulloblastoma, and has a strong track record of successful outcomes.</li>
+                                                <li>He has successfully treated many patients with medulloblastoma, and has a strong track record of outcomes.</li>
                                                 <li>Dr. Saroha uses state-of-the-art surgical techniques and technology to remove medulloblastomas, and has access to the latest clinical trials and treatments.</li>
                                                 <li>He is a compassionate and caring doctor who is dedicated to providing the best possible care for his patients.</li>
                                                 <li>Dr. Saroha is committed to staying up-to-date on the latest developments in the treatment of medulloblastoma, and regularly attends conferences and workshops to stay at the forefront of his field.</li>

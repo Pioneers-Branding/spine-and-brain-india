@@ -82,7 +82,7 @@
       "name": "Why choose Dr. Arun Saroha for spine treatment in Vasant Kunj?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is an experienced neurosurgeon known for advanced spinal care, patient-focused treatment, and a strong record of successful surgeries."
+        "text": "Dr. Arun Saroha is an experienced neurosurgeon known for advanced spinal care, patient-focused treatment, and a strong record of surgeries."
       }
     }
   ]
@@ -433,9 +433,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -463,7 +463,7 @@
       "@type": "MedicalProcedure",
       "name": "Degenerative Disc Disease Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -572,7 +572,7 @@
                                
                                
                                
-                               <p>Dr. Arun Saroha is widely regarded as one of the best doctors for degenerative discs in Vasant Kunj. His vast experience, skills, and expertise in the field of neurosurgery and spine surgery make him a sought-after specialist for the treatment of degenerative disc disease. He is known for his compassionate approach toward patients and his commitment to providing the best possible care and treatment.</p>
+                               <p>Dr. Arun Saroha treats degenerative disc disease in patients from Vasant Kunj. His vast experience, skills, and expertise in the field of neurosurgery and spine surgery make him a sought-after specialist for the treatment of degenerative disc disease. He is known for his compassionate approach toward patients and his commitment to providing the best possible care and treatment.</p>
                                
                             </div>
                             
@@ -704,7 +704,7 @@
                                
 
                                             <p><ol>
-                                                <li>Vast Experience: Dr. Saroha has over 26 years of experience in the field of neurosurgery, having worked with some of the top neurosurgical hospitals in Vasant Kunj, including VIMHANS, Paras Hospital, Artemis Hospital, and Max Hospital. He has performed over nine thousand successful surgeries, making him a highly skilled and experienced surgeon.</li></p>
+                                                <li>Vast Experience: Dr. Saroha has over 26 years of experience in the field of neurosurgery, having worked with some of the top neurosurgical hospitals in Vasant Kunj, including VIMHANS, Paras Hospital, Artemis Hospital, and Max Hospital. He has performed over nine thousand surgeries, making him a highly skilled and experienced surgeon.</li></p>
                                                
                                                <li>Specialization in Spine Disorders: Dr. Saroha has a particular interest in treating spine disorders and is an expert in degenerative spine disorders, disc replacements, and complex spine fixation. He offers comprehensive care for all types of neurological problems, and his team provides the best possible treatment options for patients.
 </li>

@@ -1,5 +1,16 @@
 # BP 11 Dec 2026: send http:// to https:// (one 301, path kept)
 RewriteEngine On
+
+# /about.php/anything/ is not a page: send it to /about (stops crawlers looping for ever)
+RewriteCond %{THE_REQUEST} ^[A-Z]+\ /index\.php/ [NC]
+RewriteRule ^ https://spineandbrainindia.com/ [R=301,L]
+RewriteCond %{THE_REQUEST} ^[A-Z]+\ /([^\ ?]*?)\.php/ [NC]
+RewriteRule ^ https://spineandbrainindia.com/%1 [R=301,L]
+
+# Page generator and test scripts are not pages
+RewriteRule ^(scratch|docs)(/|$) - [R=404,L]
+RewriteRule ^(generate[-_][^/]*|add_[^/]*|update_locations_design|test(_cleaning|_output)?)(\.php)?$ - [R=404,L]
+
 RewriteCond %{HTTPS} !on
 RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
 # BP 14 Dec 2026: template demos, a site copy and one-off scripts are not pages

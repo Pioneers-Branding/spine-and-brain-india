@@ -30,9 +30,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -60,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Spinal Tumor",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -114,7 +114,7 @@
                                 <div class="post-detail">
                                                  <ul class="mb-0 list-unstyled">
                                                     <li>Dr. Arun Saroha is a highly experienced and skilled neurosurgeon with expertise in treating spinal tumors.</li>
-                                                    <li>He has a proven track record of successful spinal tumor surgeries, with a focus on minimizing risks and maximizing outcomes.</li>
+                                                    <li>He has a proven track record of spinal tumor surgeries, with a focus on minimizing risks and maximizing outcomes.</li>
                                                     <li>Dr. Saroha uses state-of-the-art technology and techniques to ensure the best possible results for his patients.</li>
                                                     <li>He is committed to providing personalized, compassionate care to each and every one of his patients.</li>
                                                     <li>He offers a comprehensive range of treatments for spinal tumors, including surgical, radiation, and chemotherapy options.</li>

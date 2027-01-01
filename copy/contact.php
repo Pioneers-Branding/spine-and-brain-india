@@ -32,7 +32,7 @@
            },
            "contactPoint": {
                "@type": "ContactPoint",
-               "telephone": "098917 78811",
+               "telephone": "078600 00705",
                "contactType": "Customer Service"
            }
        }
@@ -121,8 +121,8 @@
                                 <div class="col-md-4 col-sm-6 col-lg-3">
                                     <div class="contact-info-box position-relative w-100">
                                         <i class="fas fa-phone-alt brd-rd10 d-inline-block scndry-clr"></i>
-                                        <span class="d-block">+91 9818778811</span>
-                                        <span class="d-block">+91 9990778811</span>
+                                        <span class="d-block">+91 7860000705</span>
+                                        <span class="d-block">+91 7860000705</span>
                                     </div>
                                 </div>
                             </div>

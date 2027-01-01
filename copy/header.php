@@ -36,7 +36,7 @@
                 <div class="topbar bg-color11 w-100">
                     <div class="container">
                         <div class="topbar-inner d-flex flex-wrap align-items-center justify-content-between w-100">
-                            <div class="header-contact position-relative"><i class="flaticon-telephone position-absolute"></i>+91 9990778811,&nbsp;&nbsp; +91 9818778811</div>
+                            <div class="header-contact position-relative"><i class="flaticon-telephone position-absolute"></i>+91 7860000705,&nbsp;&nbsp; +91 7860000705</div>
                             <div class="topbar-right d-inline-flex align-items-center flex-wrap">
                                 <!--<ul class="top-links mb-0 list-unstyled d-inline-flex align-items-center flex-wrap">-->
                                 <!--    <li><a href="blog3.html" title="">News</a></li>-->
@@ -49,7 +49,7 @@
                                     <a href="https://www.instagram.com/spineandbrainindia/?igshid=YmMyMTA2M2Y%3D" title="instagram" target="_blank"><i class="fab fa-instagram"></i></a>
                                     <a href="https://in.linkedin.com/in/arunsaroha" title="Linkedin" target="_blank"><i class="fab fa-linkedin-in"></i></a>
                                 </div>
-                                <!--<a class="search-btn d-inline-block position-relative" href="tel:9810778811" title="">-->
+                                <!--<a class="search-btn d-inline-block position-relative" href="tel:7860000705" title="">-->
                                 <!--    <i class="flaticon-magnifying-glass"></i>-->
                                 <!--    <img src="assets/img/icons/ambica.png">-->
                                 <!--</a>-->

@@ -81,7 +81,7 @@
       "name": "Why choose Dr. Arun Saroha for endoscopic spine tumor surgery in Belagavi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "He’s a top neurosurgeon known for expertise in endoscopic techniques, advanced tools, and excellent patient outcomes."
+        "text": "He’s a neurosurgeon known for expertise in endoscopic techniques, advanced tools, and excellent patient outcomes."
       }
     }
   ]
@@ -430,9 +430,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -460,7 +460,7 @@
       "@type": "MedicalProcedure",
       "name": "Endoscopic Spine Tumor Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -715,7 +715,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                     Dr. Arun Saroha is among India’s top neurosurgeons, known for his minimally invasive spine surgeries. His skill in endoscopic tumor removal, patient-centric care, and access to advanced surgical technology make him a leading choice for spinal tumor patients.
+                     Dr. Arun Saroha is a neurosurgeon known for his minimally invasive spine surgeries. His skill in endoscopic tumor removal, patient-centric care, and access to advanced surgical technology make him a leading choice for spinal tumor patients.
                 </div>
             </div>
         </div>

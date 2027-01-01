@@ -10,9 +10,9 @@
                                             <img class="footer-logoicon" src="assets/img/SBI-4_11zon.webp" alt="A Human Spinal Cord">
                                         </i>Contact Us</h4>
                                         <ul class="contact-info-list mb-0 list-unstyled w-100">
-                                            <li><span>Phone:</span><a href="tel:+91 9990778811">+91 9990778811</a></li>
+                                            <li><span>Phone:</span><a href="tel:+91 7860000705">+91 7860000705</a></li>
                                                                                           <span><p style="padding-left:40%; color:white;">Saket</p> </span>
-                                            <li><span>Phone:</span><a href="tel:+91 9818778811">+91 9818778811</a></li>
+                                            <li><span>Phone:</span><a href="tel:+91 7860000705">+91 7860000705</a></li>
                                                                                              <span><p style="padding-left:40%; color:white;">Gurgaon</p> </span>
                                             <li><span>Mail Id:</span><a href="mailto:drarunsaroha@gmail.com" title="">drarunsaroha@gmail.com</a></li>
 

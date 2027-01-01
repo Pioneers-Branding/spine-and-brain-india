@@ -266,7 +266,7 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
@@ -428,7 +428,7 @@
                                         <!-- INTRODUCTION -->
                                         <h2 class="mb-0" style="margin-top:30px;">Why Bangalore Patients Choose Dr. Arun Saroha for Brain Tumor Surgery</h2>
 
-                                        <p class="mb-0">Bangalore, India's Silicon Valley and a leading healthcare hub, is home to several renowned hospitals and medical institutions. However, when it comes to complex <strong>brain tumor surgery</strong>, many Bangalore patients seek out Dr. Arun Saroha at Max Super Speciality Hospital in Delhi NCR for his unmatched expertise, advanced surgical technology, and consistently superior outcomes. With over <strong>1,000 successful brain surgeries</strong> and more than 26 years of neurosurgical experience, Dr. Saroha has earned the trust of patients from across Karnataka and throughout India.</p>
+                                        <p class="mb-0">Bangalore, India's Silicon Valley and a leading healthcare hub, is home to several renowned hospitals and medical institutions. However, when it comes to complex <strong>brain tumor surgery</strong>, many Bangalore patients seek out Dr. Arun Saroha at Max Super Speciality Hospital in Delhi NCR for his unmatched expertise, advanced surgical technology, and consistently superior outcomes. With over <strong>1,000 brain surgeries</strong> and more than 26 years of neurosurgical experience, Dr. Saroha has earned the trust of patients from across Karnataka and throughout India.</p>
 
                                         <p class="mb-0">Patients from Bangalore increasingly travel to Delhi NCR for <strong>brain tumor treatment</strong> because of the significant advantages Dr. Saroha offers. His specialization in complex and high-risk tumor cases, combined with the world-class infrastructure at Max Hospital, ensures that patients receive treatment outcomes that meet or exceed international standards. The seamless travel connectivity between Bangalore and Delhi &mdash; with direct flights taking just 2.5 hours &mdash; makes this an accessible and practical choice for Bangalore residents and their families.</p>
 

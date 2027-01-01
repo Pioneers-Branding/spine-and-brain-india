@@ -266,7 +266,7 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },

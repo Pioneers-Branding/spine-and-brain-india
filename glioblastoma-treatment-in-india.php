@@ -268,17 +268,17 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
     {
       "@type": "Physician",
-      "@id": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "@id": "https://spineandbrainindia.com/about",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in glioblastoma surgery, complex brain tumor removal, and neuro-oncology.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience specializing in glioblastoma surgery, complex brain tumor removal, and neuro-oncology.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Glioblastoma Surgery", "Brain Tumor Surgery", "Craniotomy", "Fluorescence-Guided Surgery", "Awake Craniotomy", "Neuronavigation Surgery", "Neuro-Oncology", "Stupp Protocol"],
       "address": {

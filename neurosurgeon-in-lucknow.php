@@ -48,9 +48,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -78,7 +78,7 @@
       "@type": "MedicalProcedure",
       "name": "Neurosurgeon",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -113,7 +113,7 @@
                   /></i>   
          <div class="special-box-inner">
                     <h4 class="mb-0">Emergency Call</h4>
-                    <p><a href="tel:+91 9810778811">+91 9810778811</a></p>
+                    <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
 
                   </div>
                 </div>
@@ -127,7 +127,7 @@
                   /></i>
                   <div class="special-box-inner">
                     <h4 class="mb-0">Online Consultation</h4>
-                    <p><a href="tel:+91 9990778811">+91 9990778811</a></p>
+                    <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
 
                   </div>
                 </div>
@@ -202,7 +202,7 @@
                       ><h2>About Doctor</h2></span>
                     
                     <!--<strong>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis.</strong>-->
-                    <p class="mb-0">Dr. Arun Saroha is the best neurosurgeon in Lucknow, specializing in the treatment of complex brain and spine disorders. With a focus on delivering effective and long-term outcomes, Dr. Saroha has successfully performed over 9,000 surgeries, addressing conditions such as degenerative spine disorders, brain tumors, disc replacements, and complex spine fixations.</p>
+                    <p class="mb-0">Dr. Arun Saroha is the best neurosurgeon in Lucknow, specializing in the treatment of complex brain and spine disorders. With a focus on delivering effective and long-term outcomes, Dr. Saroha has performed over 9,000 surgeries, addressing conditions such as degenerative spine disorders, brain tumors, disc replacements, and complex spine fixations.</p>
                      <p class="mb-0">
                      Dr. Saroha’s patient-centered approach sets him apart from others in the field. He carefully evaluates each case, recommending surgery only when it promises the best long-term benefits for the patient. His expertise in minimally invasive spine surgery ensures quicker recovery and reduced post-surgical discomfort, making his treatment both effective and comfortable. This compassionate approach has earned him the trust of patients, both locally and internationally.
                     </p>

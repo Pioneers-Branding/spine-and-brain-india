@@ -31,7 +31,7 @@
             },
             "contactPoint": {
                 "@type": "ContactPoint",
-                "telephone": "098917 78811",
+                "telephone": "078600 00705",
                 "contactType": "Customer Service"
             }
         }

@@ -364,9 +364,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in Bhagalpur with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon for patients from Bhagalpur with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -394,7 +394,7 @@
       "@type": "MedicalProcedure",
       "name": "Brachial Plexus Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -500,7 +500,7 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>Dr. Arun Saroha is a renowned neurosurgeon with over two decades of experience in treating complex neurological conditions, including brachial plexus injuries. Known for his expertise in performing advanced, minimally invasive surgeries, Dr. Saroha provides comprehensive Brachial Plexus Treatment in Bhagalpur to patients from across the globe. His approach combines cutting-edge technology, personalized care, and meticulous attention to detail, ensuring the best possible outcomes for his patients.
+                    <p>Dr. Arun Saroha is a neurosurgeon with over two decades of experience in treating complex neurological conditions, including brachial plexus injuries. Known for his expertise in performing advanced, minimally invasive surgeries, Dr. Saroha provides comprehensive Brachial Plexus Treatment in Bhagalpur to patients from across the globe. His approach combines cutting-edge technology, personalized care, and meticulous attention to detail, ensuring the best possible outcomes for his patients.
                     </p>
                     <p>Dr. Saroha's extensive experience in both spine and nerve surgeries makes him a leader in addressing brachial plexus injuries, which often involve intricate nerve repair. He and his specialized team provide end-to-end care, from accurate diagnosis and personalized treatment plans to post-operative rehabilitation.</p>
                     

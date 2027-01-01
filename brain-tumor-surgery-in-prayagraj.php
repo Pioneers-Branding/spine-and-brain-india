@@ -230,9 +230,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in Prayagraj with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon for patients from Prayagraj with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -260,7 +260,7 @@
       "@type": "MedicalProcedure",
       "name": "Brain Tumor Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -343,9 +343,9 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>When considering brain tumor treatment in Prayagraj, Dr. Arun Saroha stands out as one of the top neurosurgeons, renowned for his expertise and successful outcomes. Dr. Saroha has extensive experience in diagnosing and treating complex brain tumors, using advanced surgical techniques and state-of-the-art technology. Here are several reasons why patients choose Dr. Arun Saroha for brain tumor treatment:
+                    <p>When considering brain tumor treatment in Prayagraj, Dr. Arun Saroha is a neurosurgeon with long experience of this surgery. Dr. Saroha has extensive experience in diagnosing and treating complex brain tumors, using advanced surgical techniques and state-of-the-art technology. Here are several reasons why patients choose Dr. Arun Saroha for brain tumor treatment:
                     </p>
-                    <p>Dr. Saroha has performed numerous successful brain tumor surgeries, including complex cases involving hard-to-reach tumors. His expertise in minimally invasive and microsurgical techniques helps reduce risks and improve recovery times. From diagnosis to post-surgical recovery, Dr. Saroha’s patient-centric approach ensures that each individual receives personalized care and the most appropriate treatment plan.</p>
+                    <p>Dr. Saroha has performed numerous brain tumor surgeries, including complex cases involving hard-to-reach tumors. His expertise in minimally invasive and microsurgical techniques helps reduce risks and improve recovery times. From diagnosis to post-surgical recovery, Dr. Saroha’s patient-centric approach ensures that each individual receives personalized care and the most appropriate treatment plan.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->

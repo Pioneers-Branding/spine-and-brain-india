@@ -196,7 +196,7 @@
       "name": "Who is the best epilepsy doctor in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is one of the best epilepsy specialists and neurosurgeons in India. With 26+ years of experience, 9000+ successful brain and spine surgeries, and advanced training from PGIMER Chandigarh, he specializes in both medical and surgical management of epilepsy. He practices at Max Hospital Gurugram and Max Hospital Dwarka, Delhi. He has been awarded the 'Best Spine Surgeon' by BIG RESEARCH AWARDS and is a member of the Neurological Society of India."
+        "text": "Dr. Arun Saroha is one of the best epilepsy specialists and neurosurgeons in India. With 26+ years of experience, 9000+ brain and spine surgeries, and advanced training from PGIMER Chandigarh, he specializes in both medical and surgical management of epilepsy. He practices at Max Hospital Gurugram and Max Hospital Dwarka, Delhi. He has been awarded the 'Best Spine Surgeon' by BIG RESEARCH AWARDS and is a member of the Neurological Society of India."
       }
     },
     {
@@ -1655,7 +1655,7 @@
                     <span class="faq-icon"><i class="fas fa-plus"></i></span>
                 </button>
                 <div class="faq-a">
-                    <p>Dr. Arun Saroha is one of the best epilepsy specialists and neurosurgeons in India. With 26+ years of experience, 9000+ successful brain and spine surgeries, and advanced training from PGIMER Chandigarh, he specializes in both medical and surgical management of epilepsy at Max Hospital, Gurugram and Delhi.</p>
+                    <p>Dr. Arun Saroha is one of the best epilepsy specialists and neurosurgeons in India. With 26+ years of experience, 9000+ brain and spine surgeries, and advanced training from PGIMER Chandigarh, he specializes in both medical and surgical management of epilepsy at Max Hospital, Gurugram and Delhi.</p>
                 </div>
             </div>
             <div class="faq-item">

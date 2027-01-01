@@ -31,7 +31,7 @@
 
   <!--OG Graph Tags-->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php" />
+  <meta property="og:url" content="https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon" />
   <meta property="og:title" content="Dr. Arun Saroha | Best Neurosurgeon in Gurgaon" />
   <meta property="og:description" content="Patients from Gurgaon can consult Dr. Arun Saroha, neurosurgeon with 26+ years of experience, for brain and spine conditions at Max Hospital." />
   <meta property="og:image" content="https://spineandbrainindia.com/assets/img/drimg.webp" />
@@ -53,9 +53,9 @@
   "name": "Dr. Arun Saroha",
   "image": "https://spineandbrainindia.com/assets/img/drimg.webp",
   "jobTitle": "Senior Consultant Neurosurgeon & Spine Surgeon",
-  "description": "Dr. Arun Saroha is one of the best neurosurgeons in Gurgaon with 26+ years of experience and 9,000+ successful brain and spine surgeries at Max Super Speciality Hospital, Gurgaon.",
+  "description": "Dr. Arun Saroha is a neurosurgeon who sees patients from Gurgaon, with 26+ years of experience and 9,000+ brain and spine surgeries at Max Super Speciality Hospital, Gurgaon.",
   "medicalSpecialty": "Neurosurgery",
-  "url": "https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php",
+  "url": "https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon",
   "telephone": "+917860000705",
   "email": "drarunsaroha@gmail.com",
   "address": {
@@ -92,7 +92,7 @@
   "@context": "https://schema.org",
   "@type": "MedicalClinic",
   "name": "Spine and Brain India -  Dr. Arun Saroha, Best Neurosurgeon in Gurgaon",
-  "url": "https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php",
+  "url": "https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon",
   "logo": "https://spineandbrainindia.com/assets/img/logo/logoSSB%207777777_11zon.webp",
   "telephone": "+917860000705",
   "email": "drarunsaroha@gmail.com",
@@ -121,7 +121,7 @@
       "name": "Who is Dr. Arun Saroha, neurosurgeon for patients in Gurgaon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is considered one of the top neurosurgeons in Delhi, with over 26 years of experience and more than 9,000 successful brain and spine surgeries. He is the Director and Unit Head of Spine & Neurosurgery at Max Super Speciality Hospital, Gurgaon and Dwarka, Delhi."
+        "text": "Dr. Arun Saroha is considered one of the top neurosurgeons in Delhi, with over 26 years of experience and more than 9,000 brain and spine surgeries. He is the Director and Unit Head of Spine & Neurosurgery at Max Super Speciality Hospital, Gurgaon and Dwarka, Delhi."
       }
     },
     {
@@ -191,7 +191,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "Best Neurosurgeon in Gurgaon",
-      "item": "https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php"
+      "item": "https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon"
     }
   ]
 }
@@ -203,8 +203,8 @@
           "@context": "https://schema.org",
           "@type": "MedicalBusiness",
           "name": "Spine and Brain India – Best Neurosurgeon in Gurgaon",
-          "description": "Best Neurosurgeon in Gurgaon - Leading neurosurgery services in Gurgaon by Dr. Arun Saroha. Specializing in spine and brain surgery with over 26 years of experience.",
-          "url": "https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php",
+          "description": "Neurosurgery for patients from Gurgaon by Dr. Arun Saroha. Specializing in spine and brain surgery with over 26 years of experience.",
+          "url": "https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Max Hospital, B Block, Sushant Lok Phase I, Sector 43",
@@ -515,7 +515,7 @@
       <div class="hero-content">
         <span class="hero-badge">Senior Director – Neurosurgery, Max Hospital Gurugram</span>
         <h1>Best Neurosurgeon in Gurgaon – <span>Dr. Arun Saroha</span></h1>
-        <p class="hero-subtitle">26+ years of neurosurgical excellence with 9,000+ successful brain &amp; spine surgeries at Max Hospital Gurugram. Fellowship-trained, internationally recognized, trusted by patients from 50+ countries.</p>
+        <p class="hero-subtitle">26+ years of neurosurgical excellence with 9,000+ brain &amp; spine surgeries at Max Hospital Gurugram. Fellowship-trained, internationally recognized, trusted by patients from 50+ countries.</p>
         <div class="hero-cta-group">
           <a href="contact.php" class="hero-cta hero-cta-primary">
             <i class="fas fa-calendar-check"></i> Book Consultation
@@ -660,7 +660,7 @@
                   Why Dr. Arun Saroha is the Best Neurosurgeon in Gurgaon
                 </h2>
 
-                <p class="mb-0" style="text-align: justify;">Dr. Arun Saroha is the best neurosurgeon in Gurgaon, specializing in complex brain and spine disorders with a focus on delivering effective and long-term treatment outcomes. With over <strong>26 years of neurosurgical excellence</strong> and more than <strong>9,000 successful surgeries</strong>, he is an experienced neurosurgeon.
+                <p class="mb-0" style="text-align: justify;">Dr. Arun Saroha is the best neurosurgeon in Gurgaon, specializing in complex brain and spine disorders with a focus on delivering effective and long-term treatment outcomes. With over <strong>26 years of neurosurgical excellence</strong> and more than <strong>9,000 surgeries</strong>, he is an experienced neurosurgeon.
                 </p>
                 <p class="mb-0" style="text-align: justify;">
                   Dr. Saroha’s patient-centered approach sets him apart from others in the field. He carefully evaluates each case and recommends surgery only when it offers the best long-term benefits. His expertise in <a href="https://spineandbrainindia.com/back-pain-treatment-in-India">minimally invasive spine surgery</a> ensures that patients experience faster recovery times and minimal post-surgical discomfort.
@@ -682,9 +682,9 @@
           </div>
           <p style="text-align: justify;">With over two decades of experience, Dr. Arun Saroha serves as Senior Director &amp; Unit Head of Spine and Neurosurgery at <strong>Max Super Speciality Hospital</strong> in Gurugram and Dwarka, where he leads a team of skilled neurosurgeons and spine specialists. His consistent success in handling high-risk neurological surgeries — including <a href="https://spineandbrainindia.com/brain-tumor-surgery-in-India">brain tumor removal</a>, <a href="https://spineandbrainindia.com/disc-replacement-surgery-in-india">disc replacement</a>, and complex spinal fixations — has made him a sought-after expert for both routine and complex procedures.</p>
 
-          <p style="text-align: justify;">In addition to his surgical expertise, Dr. Arun Saroha, widely recognized as the <a href="https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php">best neurosurgeon in Gurgaon</a>, is actively involved in academic training, research, and international conferences. His commitment to advancing neurosurgical techniques — including navigation-guided surgery, intraoperative neuromonitoring, and endoscopic procedures — keeps him at the forefront of innovation in brain and spine care.</p>
+          <p style="text-align: justify;">In addition to his surgical expertise, Dr. Arun Saroha, a <a href="https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php">neurosurgeon for patients from Gurgaon</a>, is actively involved in academic training, research, and international conferences. His commitment to advancing neurosurgical techniques — including navigation-guided surgery, intraoperative neuromonitoring, and endoscopic procedures — keeps him at the forefront of innovation in brain and spine care.</p>
 
-          <p style="text-align: justify;">Patients from across Gurgaon and around the world seek treatment under the <a href="https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php">best neurosurgeon in Gurgaon</a>, drawn by his reputation for brain and spine care. Whether you're dealing with chronic <a href="https://spineandbrainindia.com/back-pain-treatment-in-India">back pain</a>, <a href="https://spineandbrainindia.com/scoliosis-treatment-in-India">spine deformities</a>, <a href="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India">brain aneurysms</a>, or neurological trauma, Dr. Arun Saroha offers comprehensive solutions tailored to each individual case.</p>
+          <p style="text-align: justify;">Patients from across Gurgaon and around the world seek treatment with this <a href="https://spineandbrainindia.com/best-neurosurgeon-in-gurgaon.php">neurosurgeon for patients from Gurgaon</a>, drawn by his reputation for brain and spine care. Whether you're dealing with chronic <a href="https://spineandbrainindia.com/back-pain-treatment-in-India">back pain</a>, <a href="https://spineandbrainindia.com/scoliosis-treatment-in-India">spine deformities</a>, <a href="https://spineandbrainindia.com/brain-aneurysm-treatment-in-India">brain aneurysms</a>, or neurological trauma, Dr. Arun Saroha offers comprehensive solutions tailored to each individual case.</p>
 
           <div class="mt-3 mb-3 p-3" style="background: #f0f7ff; border-left: 4px solid #2f94e1; border-radius: 5px;">
             <p class="mb-0" style="font-size: 14px;"><strong>Medically Reviewed By:</strong> Dr. Arun Saroha, MCh Neurosurgery (PGIMER Chandigarh) | Senior Director – Neurosurgery, Max Hospital | Last Reviewed: March 2026</p>
@@ -789,7 +789,7 @@
                   <div class="quote-box-inner thm-bg w-100">
                     <i class="flaticon-quotation scndry-bg brd-rd5 position-absolute"></i>
                     <p class="mb-0" style="text-align: justify;">
-                      Dr. Arun Saroha- best neurosurgeon in Gurgaon provides the best treatment and care
+                      Dr. Arun Saroha provides treatment and care
                       for any brain and spine concerns.
                     </p>
                   </div>
@@ -897,7 +897,7 @@
         <!-- Expanded Why Choose Us Content -->
         <div class="row mt-4">
           <div class="col-lg-12">
-            <p style="text-align: justify;">When it comes to neurosurgery, choosing the right surgeon can mean the difference between a successful recovery and prolonged suffering. Dr. Arun Saroha's track record of <strong>9,000+ successful surgeries</strong> reflects his long experience. His expertise spans the full spectrum of neurosurgical conditions — from routine disc herniations to the most complex brain tumors and spinal deformity corrections.</p>
+            <p style="text-align: justify;">When it comes to neurosurgery, choosing the right surgeon can mean the difference between a successful recovery and prolonged suffering. Dr. Arun Saroha's track record of <strong>9,000+ surgeries</strong> reflects his long experience. His expertise spans the full spectrum of neurosurgical conditions — from routine disc herniations to the most complex brain tumors and spinal deformity corrections.</p>
             <p style="text-align: justify;">What truly distinguishes Dr. Saroha is his conservative-first approach: he exhausts all non-surgical options before recommending an operation. When surgery is necessary, he prioritizes minimally invasive techniques that result in smaller incisions, less blood loss, shorter hospital stays, and faster return to normal life. This philosophy, combined with cutting-edge technology like intraoperative neuromonitoring and navigation-guided surgery, ensures the highest standards of patient safety.</p>
           </div>
         </div>
@@ -1292,7 +1292,7 @@
                       <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                     </button>
                     <div class="accordion__content">
-                      <p>Dr. Arun Saroha is one of the top neurosurgeons in Gurgaon, with over 26 years of experience and more than 9,000 successful surgeries to his credit. As Senior Director &amp; Unit Head of Neurosurgery at Max Super Speciality Hospital, Gurugram, he specializes in treating complex brain and spine conditions using advanced surgical techniques.</p>
+                      <p>Dr. Arun Saroha is a neurosurgeon who sees patients from Gurgaon, with over 26 years of experience and more than 9,000 surgeries to his credit. As Senior Director &amp; Unit Head of Neurosurgery at Max Super Speciality Hospital, Gurugram, he specializes in treating complex brain and spine conditions using advanced surgical techniques.</p>
                     </div>
                   </div>
 

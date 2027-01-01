@@ -493,7 +493,7 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26 years of experience specializing in headache and migraine treatment.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with over 26 years of experience specializing in headache and migraine treatment.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -585,7 +585,7 @@
       "name": "Which doctor is best for headache treatment in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is widely regarded as one of the best headache specialists in India. As a senior neurosurgeon with over 26 years of experience and more than 1,000 successful patient outcomes, Dr. Saroha specializes in diagnosing and treating complex headache conditions including chronic migraines, tension headaches, cluster headaches, and headaches secondary to neurological disorders."
+        "text": "Dr. Arun Saroha is widely regarded as one of the best headache specialists in India. As a senior neurosurgeon with over 26 years of experience and more than 1,000 patient outcomes, Dr. Saroha specializes in diagnosing and treating complex headache conditions including chronic migraines, tension headaches, cluster headaches, and headaches secondary to neurological disorders."
       }
     },
     {
@@ -979,7 +979,7 @@
                                                         <ul class="mb-3">
                                                             <li><strong>26+ years of neurosurgical experience</strong> with specialized expertise in headache diagnosis and treatment</li>
                                                             <li><strong>Dual expertise:</strong> As both a neurosurgeon and headache specialist, Dr. Saroha can identify and treat both primary headaches and headaches caused by serious neurological conditions</li>
-                                                            <li><strong>1,000+ successful patient outcomes</strong> with a 4.9/5 patient satisfaction rating</li>
+                                                            <li><strong>1,000+ patient outcomes</strong> with a 4.9/5 patient satisfaction rating</li>
                                                             <li><strong>Access to the latest treatments</strong> including CGRP inhibitors, Botox for chronic migraines, nerve blocks, and neuromodulation</li>
                                                             <li><strong>Comprehensive diagnostic approach</strong> using MRI, CT, MRA, and advanced neurological testing</li>
                                                             <li><strong>Personalized treatment plans</strong> tailored to each patient's headache type, triggers, and lifestyle</li>

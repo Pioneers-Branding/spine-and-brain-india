@@ -165,7 +165,7 @@ h4 {
                                     <i><img class="icon-img" src="assets/img/icons/icon1.png"></i>
                                     <div class="special-box-inner">
                                         <h4 class="mb-0">Emergency Call</h4>
-                                        <p><a href="tel:+91 9810778811">+91 9810778811</a></p>
+                                        <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
                                         <!--<p class="mb-0">Adipisicing elit sed dole there eiusmod tempor aliqua denim ads minim venia nostrud.</p>-->
                                     </div>
                                 </div>
@@ -175,7 +175,7 @@ h4 {
                                     <i><img class="icon-img" src="assets/img/icons/icon2.png"></i>
                                     <div class="special-box-inner">
                                         <h4 class="mb-0">Online Consultation</h4>
-                                        <p><a href="tel:+91 9990778811">+91 9990778811</a></p>
+                                        <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
                                         <!--<p class="mb-0">Adipisicing elit sed dole there eiusmod tempor aliqua denim ads minim venia nostrud.</p>-->
                                     </div>
                                 </div>

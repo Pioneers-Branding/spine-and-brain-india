@@ -266,7 +266,7 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
@@ -437,7 +437,7 @@
                                         <h2 class="mb-0">Why Mumbai Patients Choose Dr. Arun Saroha for Brain Tumor Surgery</h2>
                                         <p class="mb-0">If you or a loved one in Mumbai has been diagnosed with a brain tumor, finding the right neurosurgeon is one of the most critical decisions you will face. While Mumbai is home to several reputed hospitals, an increasing number of patients from the city are choosing to travel to Delhi NCR for <strong>brain tumor surgery</strong> under the expert care of <strong>Dr. Arun Saroha</strong> at <strong>Max Super Speciality Hospital</strong>. The reason is simple: Dr. Saroha offers a rare combination of exceptional surgical expertise, cutting-edge technology, proven outcomes, and significantly lower treatment costs compared to premium Mumbai hospitals.</p>
 
-                                        <p class="mb-0">With over <strong>26 years of neurosurgical experience</strong> and more than <strong>1,000 successful brain tumor surgeries</strong>, Dr. Arun Saroha is an experienced neurosurgeon. He specializes in all types of brain tumors &mdash; from common meningiomas and pituitary adenomas to complex glioblastomas and skull base tumors. His approach combines advanced microsurgical techniques with state-of-the-art technology including neuronavigation, intraoperative monitoring, and fluorescence-guided surgery to achieve the best possible outcomes for every patient.</p>
+                                        <p class="mb-0">With over <strong>26 years of neurosurgical experience</strong> and more than <strong>1,000 brain tumor surgeries</strong>, Dr. Arun Saroha is an experienced neurosurgeon. He specializes in all types of brain tumors &mdash; from common meningiomas and pituitary adenomas to complex glioblastomas and skull base tumors. His approach combines advanced microsurgical techniques with state-of-the-art technology including neuronavigation, intraoperative monitoring, and fluorescence-guided surgery to achieve the best possible outcomes for every patient.</p>
 
                                         <p class="mb-0">For <strong>Mumbai patients seeking brain tumor treatment</strong>, the journey to Max Hospital Delhi NCR is straightforward. A short 1.5-2 hour flight connects Mumbai to Delhi, and Dr. Saroha's dedicated patient coordination team handles everything from airport pickup to hospital admission, making the process seamless and stress-free. Many Mumbai patients have found that the combination of superior surgical outcomes and substantial cost savings more than justifies the short trip to Delhi NCR.</p>
 

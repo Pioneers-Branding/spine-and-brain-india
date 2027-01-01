@@ -268,17 +268,17 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
     {
       "@type": "Physician",
-      "@id": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "@id": "https://spineandbrainindia.com/about",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in meningioma surgery, skull base surgery, and minimally invasive neurosurgery.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience specializing in meningioma surgery, skull base surgery, and minimally invasive neurosurgery.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Meningioma Surgery", "Skull Base Meningioma Removal", "Convexity Meningioma", "Parasagittal Meningioma", "Sphenoid Wing Meningioma", "Craniotomy", "Minimally Invasive Neurosurgery", "Neuronavigation Surgery"],
       "address": {

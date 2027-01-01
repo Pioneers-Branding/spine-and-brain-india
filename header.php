@@ -24,6 +24,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
     <script defer src="https://app.wacrs.com/install-widget/bundle.js?key=183b7c9c-f8d7-49ed-ba86-410e4f4b5676"></script>
+<script>
+// On phones the chat box opens by itself and covers the page. Close it once; a tap on the green button opens it.
+(function () {
+  if (!window.matchMedia('(max-width: 767px)').matches) return;
+  var seen = new MutationObserver(function () {
+    var button = document.querySelector('.chatwith-mainbutton');
+    if (button && document.querySelector('.chatwith-content-container')) { stop(); button.click(); }
+  });
+  function stop() { seen.disconnect(); document.removeEventListener('pointerdown', tapped, true); }
+  function tapped(e) { if (e.target.closest && e.target.closest('.chatwith')) stop(); }
+  seen.observe(document.documentElement, { childList: true, subtree: true });
+  document.addEventListener('pointerdown', tapped, true);
+})();
+</script>
         
         
         <!--<script defer src="https://widget.tochat.be/bundle.js?key=7061bd08-4ee3-4563-ad6c-0620ec738b3e"></script>-->

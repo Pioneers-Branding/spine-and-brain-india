@@ -264,17 +264,17 @@
       "author": {
         "@type": "Person",
         "name": "Dr. Arun Saroha",
-        "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+        "url": "https://spineandbrainindia.com/about",
         "jobTitle": "Chief Neurosurgeon"
       }
     },
     {
       "@type": "Physician",
-      "@id": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "@id": "https://spineandbrainindia.com/about",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience specializing in brain tumor surgery, minimally invasive neurosurgery, and neuro-oncology.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Brain Tumor Surgery", "Craniotomy", "Minimally Invasive Neurosurgery", "Meningioma Removal", "Glioblastoma Treatment", "Pituitary Adenoma Surgery", "Neuronavigation Surgery", "Endoscopic Brain Surgery"],
       "address": {
@@ -1034,7 +1034,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    <span class="keyword-highlight">Dr. Arun Saroha</span> has performed over 1,000 successful brain surgeries, including complex brain tumor cases involving glioblastoma, meningioma, pituitary adenoma, acoustic neuroma, and brain metastases. With more than 26 years of neurosurgical experience, he is an experienced brain tumor surgeon in India. His expertise spans all surgical techniques including open craniotomy, microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, and awake craniotomy.
+                    <span class="keyword-highlight">Dr. Arun Saroha</span> has performed over 1,000 brain surgeries, including complex brain tumor cases involving glioblastoma, meningioma, pituitary adenoma, acoustic neuroma, and brain metastases. With more than 26 years of neurosurgical experience, he is an experienced brain tumor surgeon in India. His expertise spans all surgical techniques including open craniotomy, microsurgery, neuronavigation-guided surgery, endoscopic transsphenoidal surgery, and awake craniotomy.
                 </div>
             </div>
         </div>

@@ -369,9 +369,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -399,7 +399,7 @@
       "@type": "MedicalProcedure",
       "name": "Blood Clot Brain Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -602,9 +602,9 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>Dr. Arun Saroha is a renowned neurosurgeon with over 26 years of experience, making him one of the top choices for Blood Clot Brain Surgery in India. His expertise in treating complex neurological conditions, including brain clots, has earned him a reputation for delivering successful outcomes with precision and care. 
+                    <p>Dr. Arun Saroha is a neurosurgeon with over 26 years of experience. His expertise in treating complex neurological conditions, including brain clots, covers both planned and emergency care. 
                     </p>
-                    <p>Dr. Saroha's extensive experience includes performing over 9,000 surgeries, including minimally invasive techniques such as thrombectomy and more complex procedures like craniotomy, ensuring that patients receive the most appropriate treatment based on their specific condition. His patient-centered approach ensures that each individual is thoroughly evaluated, and surgery is only recommended when necessary, providing the best possible outcome. His commitment to delivering exceptional results and his dedication to improving the quality of life for his patients make him a top choice for Blood Clot Brain Treatment in India.</p>
+                    <p>Dr. Saroha's extensive experience includes performing over 9,000 surgeries, including minimally invasive techniques such as thrombectomy and more complex procedures like craniotomy, ensuring that patients receive the most appropriate treatment based on their specific condition. His patient-centered approach ensures that each individual is thoroughly evaluated, and surgery is only recommended when necessary, providing the best possible outcome. His commitment to delivering exceptional results and his dedication to improving the quality of life for his patients are part of how he works with each patient.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -617,52 +617,57 @@
     
  <div class="faq-container">
         <h2>Frequently Asked Questions</h2>
-        
-        <div class="faq-item mt-4">
-            <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>How much does cervical spine surgery cost in India?</span>
-                <div class="plus-icon"></div>
-            </div>
-            <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Cervical Spine Surgery in India</span> offers affordable treatment options with costs varying based on procedure complexity, hospital facilities, implants used, and recovery duration. <span class="keyword-highlight">Cervical disc replacement surgery india</span> and other procedures are significantly more cost-effective compared to Western countries while maintaining international quality standards. Contact specialists for detailed cost assessment based on individual medical requirements.
-                </div>
-            </div>
-        </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>Which surgery is best for cervical spine?</span>
+                <span>Is a blood clot in the brain an emergency?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    The <span class="keyword-highlight">best cervical spine surgeons</span> recommend surgery based on individual conditions. ACDF is ideal for herniated discs with nerve compression. Cervical disc replacement suits younger patients wanting mobility preservation. <span class="keyword-highlight">Top cervical spine surgeons</span> like Dr. Arun Saroha evaluate each case using advanced imaging to determine the optimal surgical approach for long-term success.
-                </div>
+                <div class="faq-answer-content">Yes. A clot that blocks a brain artery causes a stroke. If the face droops on one side, an arm or leg goes weak, or speech is slurred, call 112 or 108 at once, even if it passes. Note the time it started and tell the doctors.</div>
             </div>
         </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>What is the success rate of cervical spine surgery in India?</span>
+                <span>Can a brain clot be treated without opening the skull?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
+                <div class="faq-answer-content">Often, yes. Doctors may give a medicine through a vein that dissolves the clot, or pull the clot out through a thin tube passed up an artery. This is called thrombectomy. Not everyone can have these treatments. Source: <a href="https://medlineplus.gov/ency/article/000726.htm" target="_blank" rel="noopener">MedlinePlus</a>.</div>
             </div>
         </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>How to book treatment with Dr. Arun Saroha?</span>
+                <span>How soon must clot-dissolving medicine be given?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    Dr. Arun Saroha specializes in <span class="keyword-highlight">Cervical Spine Surgery in India</span> with 26+ years experience. Book consultation by contacting his clinic directly. Provide medical reports and imaging studies. International patients can arrange online consultations. His team assists with treatment planning, cost estimates, and complete care from consultation to recovery.
-                </div>
+                <div class="faq-answer-content">Within 4.5 hours of the first symptom, and the sooner the better. That is why reaching a hospital quickly matters more than anything you do at home.</div>
             </div>
         </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <span>When is open surgery needed?</span>
+                <div class="plus-icon"></div>
+            </div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">Open surgery may be used when blood has collected and is pressing on the brain, or when swelling after a large stroke is dangerous. This depends on the scan and on how awake the person is. Read more about <a href="/blog/non-surgical-options-how-to-remove-a-blood-clot-in-the-brain/">removing a brain clot without surgery</a>.</div>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <span>How do I book a visit with Dr. Arun Saroha?</span>
+                <div class="plus-icon"></div>
+            </div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">Call +91 78600 00705 or use the form on the <a href="/contact">contact page</a>. He sees patients at Max Hospital, Gurugram and Max Hospital, Dwarka. Bring your scans on a CD, your reports and a list of your medicines.</div>
+            </div>
+        </div>
+
     </div>
     
 

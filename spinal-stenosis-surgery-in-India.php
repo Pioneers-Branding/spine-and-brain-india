@@ -29,58 +29,58 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is scoliosis and how is it treated in India?",
+      "name": "When is surgery considered for spinal stenosis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Scoliosis is a sideways curve in the spine. In India, treatments include bracing, physiotherapy, or surgery. Dr. Arun Saroha offers both non-surgical and surgical options based on the curve's severity."
+        "text": "When pain, numbness or weakness does not settle with exercise, medicine or injections, or when you are losing strength or feeling. New trouble controlling the bladder or bowel needs a hospital the same day. Source: MedlinePlus."
       }
     },
     {
       "@type": "Question",
-      "name": "When should someone with scoliosis consider surgery?",
+      "name": "Why do my legs hurt when I walk but feel better when I sit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Surgery is advised for severe or progressive curves. Dr. Arun Saroha assesses each case and recommends correction if the curve causes pain or affects breathing."
+        "text": "Standing and walking narrow the space around the nerves. Sitting or leaning forward opens it a little, so the pain eases. This pattern is typical of stenosis in the lower back."
       }
     },
     {
       "@type": "Question",
-      "name": "What surgical options are available for scoliosis?",
+      "name": "Can spinal stenosis be treated without surgery?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha offers spinal fusion and advanced corrective surgeries. He selects procedures based on the patient's spine structure and curve progression."
+        "text": "Many people manage with physiotherapy, pain medicine and sometimes an injection. Symptoms can get worse over time, but this is often slow. Surgery is a later step for most people."
       }
     },
     {
       "@type": "Question",
-      "name": "Is scoliosis treatment in India safe and affordable?",
+      "name": "What is done during the operation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, India offers expert scoliosis care at affordable rates. Dr. Arun Saroha follows global surgical standards and practices in top hospitals."
+        "text": "The surgeon removes the bone or tissue that is pressing on the nerves. This is called decompression or laminectomy. If the spine is not stable, some bones may also be joined together, which is called fusion."
       }
     },
     {
       "@type": "Question",
-      "name": "Can scoliosis be treated without surgery?",
+      "name": "Will surgery take away all my pain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mild cases can be managed with bracing and therapy. Dr. Arun Saroha promotes non-surgical options unless surgery is necessary for correction."
+        "text": "It often eases leg or arm symptoms partly or fully, but nobody can promise how much. People who had back pain for a long time are likely to have some pain after surgery."
       }
     },
     {
       "@type": "Question",
-      "name": "How long is the recovery after scoliosis surgery?",
+      "name": "How soon can I walk after surgery?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Recovery usually takes 6–12 weeks. Dr. Arun Saroha’s minimally invasive approach ensures less pain and quicker return to daily life."
+        "text": "After a decompression without fusion, patients are encouraged to get up and walk as soon as the anaesthesia wears off. After a fusion it takes longer. Your surgeon will give you a plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Why choose Dr. Arun Saroha for scoliosis treatment in India?",
+      "name": "How do I book a visit with Dr. Arun Saroha?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is a senior neurosurgeon with vast scoliosis surgery experience. Patients trust his surgical skill, precision, and personalized care."
+        "text": "Call +91 78600 00705 or use the form on the contact page. He sees patients at Max Hospital, Gurugram and Max Hospital, Dwarka. Bring your scans on a CD, your reports and a list of your medicines."
       }
     }
   ]
@@ -431,9 +431,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -461,7 +461,7 @@
       "@type": "MedicalProcedure",
       "name": "Spinal Stenosis Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -607,9 +607,9 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>When it comes to Spinal Stenosis Surgery in India, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With extensive experience in treating complex spine conditions, Dr. Saroha has performed numerous successful spinal stenosis surgeries, helping patients regain their mobility and lead pain-free lives. His expertise in both traditional and minimally invasive surgical techniques ensures that patients receive the most appropriate and effective treatment tailored to their specific condition.
+                    <p>When it comes to Spinal Stenosis Surgery in India, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With extensive experience in treating complex spine conditions, Dr. Saroha has performed numerous spinal stenosis surgeries, to help patients walk with less pain. His expertise in both traditional and minimally invasive surgical techniques ensures that patients receive the most appropriate and effective treatment tailored to their specific condition.
                     </p>
-                    <p>Dr. Saroha is known for his patient-centric approach, offering personalized care from the initial consultation through to recovery. He uses cutting-edge technology and advanced surgical methods to ensure the best possible outcomes with minimal risk and quicker recovery times. Whether it’s a laminectomy, laminotomy, or spinal fusion, Dr. Saroha’s extensive knowledge and skill make him a top choice for those seeking Spinal Stenosis Surgery in India.</p>
+                    <p>Dr. Saroha is known for his patient-centric approach, offering personalized care from the initial consultation through to recovery. He uses cutting-edge technology and advanced surgical methods to ensure the best possible outcomes with minimal risk and quicker recovery times. Whether it’s a laminectomy, laminotomy, or spinal fusion, Dr. Saroha’s extensive knowledge and skill help him plan the right operation for each patient.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -622,90 +622,77 @@
     
  <div class="faq-container">
         <h2>Frequently Asked Questions</h2>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>What is scoliosis and how is it treated in India?</span>
+                <span>When is surgery considered for spinal stenosis?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                     Scoliosis is an abnormal sideways curvature of the spine. In India, treatment depends on the severity and may include bracing, physiotherapy, or surgery. Dr. Arun Saroha provides advanced scoliosis care, using both non-surgical and surgical options for effective spine correction and long-term relief.
-                </div>
+                <div class="faq-answer-content">When pain, numbness or weakness does not settle with exercise, medicine or injections, or when you are losing strength or feeling. New trouble controlling the bladder or bowel needs a hospital the same day. Source: <a href="https://medlineplus.gov/ency/article/000441.htm" target="_blank" rel="noopener">MedlinePlus</a>.</div>
             </div>
         </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>When should someone with scoliosis consider surgery?</span>
+                <span>Why do my legs hurt when I walk but feel better when I sit?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    Surgery is considered when the curve progresses beyond 45 degrees, causes visible deformity, or leads to pain or breathing issues. Dr. Arun Saroha carefully monitors progression before advising surgery, aiming to correct the curve and prevent further complications.
-                </div>
+                <div class="faq-answer-content">Standing and walking narrow the space around the nerves. Sitting or leaning forward opens it a little, so the pain eases. This pattern is typical of stenosis in the lower back.</div>
             </div>
         </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span> What surgical options are available for scoliosis?</span>
+                <span>Can spinal stenosis be treated without surgery?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    Dr. Arun Saroha offers spinal fusion, corrective instrumentation, and minimally invasive scoliosis surgery. The procedure is selected based on the patient’s age, curve type, and severity. His focus is on restoring spine alignment while preserving function and minimizing recovery time.
-                </div>
+                <div class="faq-answer-content">Many people manage with physiotherapy, pain medicine and sometimes an injection. Symptoms can get worse over time, but this is often slow. Surgery is a later step for most people.</div>
             </div>
         </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span> Is scoliosis treatment in India safe and affordable?</span>
+                <span>What is done during the operation?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    Yes, India provides high-quality scoliosis care at affordable costs. Dr. Arun Saroha works at top-tier hospitals, using advanced techniques that meet global safety standards. International patients often choose India for expert care and significant savings compared to Western countries.
-                </div>
+                <div class="faq-answer-content">The surgeon removes the bone or tissue that is pressing on the nerves. This is called decompression or <a href="https://medlineplus.gov/ency/article/007389.htm" target="_blank" rel="noopener">laminectomy</a>. If the spine is not stable, some bones may also be joined together, which is called fusion.</div>
             </div>
         </div>
-        
-         <div class="faq-item">
+
+        <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>  Can scoliosis be treated without surgery?</span>
+                <span>Will surgery take away all my pain?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                     Mild scoliosis can often be managed through observation, bracing, and physiotherapy. Dr. Arun Saroha emphasizes conservative care first and only recommends surgery if the curve worsens or causes complications, especially in growing children or adults with persistent symptoms.
-                </div>
+                <div class="faq-answer-content">It often eases leg or arm symptoms partly or fully, but nobody can promise how much. People who had back pain for a long time are likely to have some pain after surgery.</div>
             </div>
         </div>
-        
-         <div class="faq-item">
+
+        <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span> How long is the recovery after scoliosis surgery?</span>
+                <span>How soon can I walk after surgery?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    Most patients recover within 6–12 weeks. With Dr. Arun Saroha’s expertise in minimally invasive surgery, recovery tends to be quicker, with reduced pain, hospital stay, and faster return to normal activity.
-                </div>
+                <div class="faq-answer-content">After a decompression without fusion, patients are encouraged to get up and walk as soon as the anaesthesia wears off. After a fusion it takes longer. Your surgeon will give you a plan.</div>
             </div>
         </div>
-        
-         <div class="faq-item">
+
+        <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span> Why choose Dr. Arun Saroha for scoliosis treatment in India?</span>
+                <span>How do I book a visit with Dr. Arun Saroha?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    Dr. Arun Saroha is a highly experienced neurosurgeon known for scoliosis correction. With hundreds of successful spine surgeries, advanced techniques, and patient-first care, he’s trusted by both Indian and international patients for safe and effective treatment.
-                </div>
+                <div class="faq-answer-content">Call +91 78600 00705 or use the form on the <a href="/contact">contact page</a>. He sees patients at Max Hospital, Gurugram and Max Hospital, Dwarka. Bring your scans on a CD, your reports and a list of your medicines.</div>
             </div>
         </div>
+
     </div>
                                
                                

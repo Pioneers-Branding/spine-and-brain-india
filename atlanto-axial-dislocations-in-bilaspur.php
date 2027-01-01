@@ -73,7 +73,7 @@
       "name": "Why choose Dr. Arun Saroha for Atlanto Axial Dislocation treatment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dr. Arun Saroha is a top neurosurgeon known for treating complex cervical spine disorders like AAD with precision and care."
+        "text": "Dr. Arun Saroha is a neurosurgeon known for treating complex cervical spine disorders like AAD with precision and care."
       }
     }
   ]
@@ -437,9 +437,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -467,7 +467,7 @@
       "@type": "MedicalProcedure",
       "name": "Atlanto Axial Dislocations",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -702,7 +702,7 @@
                                                 <p>When considering Atlantoaxial dislocation Treatment in Bilaspur, Dr.
                                                     Arun Saroha is a neurosurgeon and spine surgeon.
                                                     With over two decades of experience in treating complex spinal
-                                                    conditions, Dr. Saroha has successfully performed numerous scoliosis
+                                                    conditions, Dr. Saroha has performed numerous scoliosis
                                                     surgeries, helping patients regain their quality of life. He is
                                                     known for his patient-centric approach, taking the time to
                                                     understand each case individually and developing personalized
@@ -828,8 +828,7 @@
                                         </div>
                                         <div class="faq-answer">
                                             <div class="faq-answer-content">
-                                                With over 26 years of experience, Dr. Arun Saroha is a leading
-                                                neurosurgeon for complex cervical spine conditions. His success with AAD
+                                                With over 26 years of experience, Dr. Arun Saroha is a neurosurgeon for complex cervical spine conditions. His success with AAD
                                                 cases, use of advanced tools, and patient-first approach make him a
                                                 trusted specialist.
                                             </div>

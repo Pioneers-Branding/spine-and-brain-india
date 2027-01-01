@@ -95,7 +95,7 @@
         "name": "Is minimally invasive spine surgery better than open surgery?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Minimally invasive spine surgery offers several advantages including smaller incisions, less tissue damage, reduced blood loss, shorter hospital stays, and faster recovery. Dr. Saroha is one of India's leading experts in minimally invasive spine techniques."
+          "text": "Minimally invasive spine surgery offers several advantages including smaller incisions, less tissue damage, reduced blood loss, shorter hospital stays, and faster recovery. Your surgeon will tell you if it suits your condition."
         }
       },
       {
@@ -119,7 +119,7 @@
         "name": "How many surgeries has Dr. Arun Saroha performed?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Dr. Arun Saroha has successfully performed more than 9,000 brain and spine surgeries over his 26+ year career, including brain tumor removal, disc replacements, spinal deformity corrections, endoscopic spine surgeries, and emergency neuro-trauma cases."
+          "text": "Dr. Arun Saroha has performed more than 9,000 brain and spine surgeries over his 26+ year career, including brain tumor removal, disc replacements, spinal deformity corrections, endoscopic spine surgeries, and emergency neuro-trauma cases."
         }
       },
       {
@@ -132,10 +132,10 @@
       },
       {
         "@type": "Question",
-        "name": "What is the best hospital for neurosurgery in India?",
+        "name": "Which hospital does Dr. Arun Saroha operate at?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Max Super Speciality Hospital (Gurugram and Dwarka) is among the best hospitals for neurosurgery in India, with NABH accreditation, state-of-the-art neurosurgery suites, dedicated neuro-ICUs, and advanced surgical navigation systems."
+          "text": "Max Super Speciality Hospital (Gurugram and Dwarka) is where Dr. Arun Saroha sees patients and operates. It has NABH accreditation, neurosurgery theatres, a neuro-ICU and surgical navigation."
         }
       },
       {
@@ -360,7 +360,7 @@
       <div class="hero-content">
         <span class="hero-badge">Senior Director – Neurosurgery, Max Hospital</span>
         <h1><span>Dr. Arun Saroha</span>, Neurosurgeon in Gurgaon and Dwarka, Delhi</h1>
-        <p class="hero-subtitle">26+ years of neurosurgical excellence with 9,000+ successful brain & spine surgeries. Fellowship-trained, internationally recognized, trusted by patients from 50+ countries.</p>
+        <p class="hero-subtitle">26+ years of neurosurgical excellence with 9,000+ brain & spine surgeries. Fellowship-trained, internationally recognized, trusted by patients from 50+ countries.</p>
         <div class="hero-cta-group">
           <a href="contact.php" class="hero-cta hero-cta-primary">
             <i class="fas fa-calendar-check"></i> Book Consultation
@@ -457,7 +457,7 @@
                   About Dr. Arun Saroha, brain and spine surgeon
                 </h2>
 
-                <p class="mb-0">Dr. Arun Saroha is a neurosurgeon who treats brain and spine conditions at Max Hospital, Gurugram (Sushant Lok 1, Sector 43) and Max Super Speciality Hospital, Dwarka, Delhi. You can book a hospital visit or a video consultation on <a href="tel:+917860000705">+91 78600 00705</a>. Bring your MRI or CT scans and a list of your medicines. With over <strong>26 years of neurosurgical excellence</strong> and more than <strong>9,000 successful surgeries</strong>, he is an experienced neurosurgeon.
+                <p class="mb-0">Dr. Arun Saroha is a neurosurgeon who treats brain and spine conditions at Max Hospital, Gurugram (Sushant Lok 1, Sector 43) and Max Super Speciality Hospital, Dwarka, Delhi. You can book a hospital visit or a video consultation on <a href="tel:+917860000705">+91 78600 00705</a>. Bring your MRI or CT scans and a list of your medicines. With over <strong>26 years of neurosurgical excellence</strong> and more than <strong>9,000 surgeries</strong>, he is an experienced neurosurgeon.
                 </p>
                 <p class="mb-0" style="text-align: justify;">
                   Dr. Saroha’s patient-centered approach sets him apart from others in the field. He carefully evaluates each case and recommends surgery only when it offers the best long-term benefits. His expertise in <a href="https://spineandbrainindia.com/back-pain-treatment-in-India">minimally invasive spine surgery</a> ensures that patients experience faster recovery times and minimal post-surgical discomfort. This thoughtful care model has earned him the trust of both domestic and international patients.
@@ -526,7 +526,7 @@
 
         <div class="col-lg-4 col-md-6 mb-4">
           <div class="service-front text-center">
-            <img loading="lazy" src="assets/img/degenerative disc-01-01.svg" alt="best neurosurgeon in delhi"
+            <img loading="lazy" src="assets/img/degenerative disc-01-01.svg" alt=""
               style="width:100px; height:100px">
             <h3>Degenerative Disc</h3>
             <p>Degenerative disc disease occurs when the cushioning discs between the vertebrae in the spine begin to
@@ -554,7 +554,7 @@
 
         <div class="col-lg-4 col-md-6 mb-4">
           <div class="service-front text-center">
-            <img loading="lazy" src="assets/img/brain surgery-01.svg" alt="best neurosurgeon in delhi"
+            <img loading="lazy" src="assets/img/brain surgery-01.svg" alt=""
               style="width:100px; height:100px">
             <h3>Brain Aneurysm</h3>
             <p>A brain aneurysm, also known as a cerebral aneurysm, is a weak or thin spot on a blood vessel in the
@@ -659,7 +659,7 @@
             <ul style="text-align: justify;">
               <li><strong>Cost Savings of 60-80%:</strong> Neurosurgery in India costs a fraction of what patients would pay in the US, UK, or Australia — without compromising on quality or outcomes.</li>
               <li><strong>Zero Waiting Period:</strong> Unlike Western countries where patients may wait months for neurosurgery, Indian hospitals offer immediate scheduling.</li>
-              <li><strong>NABH & JCI Accredited Hospitals:</strong> Top neurosurgery hospitals in India like Max Healthcare maintain international accreditation standards.</li>
+              <li><strong>NABH & JCI Accredited Hospitals:</strong> Hospitals in India such as Max Healthcare maintain international accreditation standards.</li>
               <li><strong>English-Speaking Medical Teams:</strong> Seamless communication for international patients throughout their treatment journey.</li>
               <li><strong>Latest Technology:</strong> Indian hospitals use the same cutting-edge equipment found in the best Western hospitals — intraoperative MRI, navigation-guided surgery, robotic spine surgery, and neuromonitoring systems.</li>
             </ul>
@@ -730,7 +730,7 @@
   <section>
     <div class="w-100 pt-50 pb-50 position-relative">
       <div class="container">
-        <h2 class="text-center mb-4">Top Hospitals Where Dr. Arun Saroha Operates</h2>
+        <h2 class="text-center mb-4">Hospitals Where Dr. Arun Saroha Operates</h2>
         <div class="row">
           <div class="col-lg-6 mb-4">
             <div class="p-4" style="background: #fff; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.1);">
@@ -774,7 +774,7 @@
                   <div class="quote-box-inner thm-bg w-100">
                     <i class="flaticon-quotation scndry-bg brd-rd5 position-absolute"></i>
                     <p class="mb-0" style="text-align: justify;">
-                      Dr. Arun Saroha- best neurosurgeon in India provides the best treatment and care
+                      Dr. Arun Saroha provides treatment and care
                       for any brain and spine concerns.
                     </p>
                   </div>
@@ -882,7 +882,7 @@
         <!-- Expanded Why Choose Us Content -->
         <div class="row mt-4">
           <div class="col-lg-12">
-            <p style="text-align: justify;">When it comes to neurosurgery, choosing the right surgeon can mean the difference between a successful recovery and prolonged suffering. Dr. Arun Saroha's track record of <strong>9,000+ successful surgeries</strong> reflects his long experience. His expertise spans the full spectrum of neurosurgical conditions — from routine disc herniations to the most complex brain tumors and spinal deformity corrections.</p>
+            <p style="text-align: justify;">When it comes to neurosurgery, choosing the right surgeon can mean the difference between a successful recovery and prolonged suffering. Dr. Arun Saroha's track record of <strong>9,000+ surgeries</strong> reflects his long experience. His expertise spans the full spectrum of neurosurgical conditions — from routine disc herniations to the most complex brain tumors and spinal deformity corrections.</p>
             <p style="text-align: justify;">What truly distinguishes Dr. Saroha is his conservative-first approach: he exhausts all non-surgical options before recommending an operation. When surgery is necessary, he prioritizes minimally invasive techniques that result in smaller incisions, less blood loss, shorter hospital stays, and faster return to normal life. This philosophy, combined with cutting-edge technology like intraoperative neuromonitoring and navigation-guided surgery, ensures the highest standards of patient safety.</p>
           </div>
         </div>
@@ -1160,7 +1160,7 @@
                       <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                     </button>
                     <div class="accordion__content">
-                      <p>Minimally invasive spine surgery offers several advantages over traditional open surgery, including smaller incisions (often less than 1 inch), less muscle and tissue damage, reduced blood loss, shorter hospital stays, and faster recovery. Dr. Saroha is one of India’s leading experts in minimally invasive spine techniques and recommends the approach best suited to each patient’s specific condition.</p>
+                      <p>Minimally invasive spine surgery offers several advantages over traditional open surgery, including smaller incisions (often less than 1 inch), less muscle and tissue damage, reduced blood loss, shorter hospital stays, and faster recovery. Your surgeon will tell you if it suits your condition.</p>
                     </div>
                   </div>
 
@@ -1190,7 +1190,7 @@
                       <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                     </button>
                     <div class="accordion__content">
-                      <p>Dr. Arun Saroha has successfully performed more than 9,000 brain and spine surgeries over his 26+ year career. This includes complex procedures such as brain tumor removal, disc replacements, spinal deformity corrections, endoscopic spine surgeries, and emergency neuro-trauma cases.</p>
+                      <p>Dr. Arun Saroha has performed more than 9,000 brain and spine surgeries over his 26+ year career. This includes complex procedures such as brain tumor removal, disc replacements, spinal deformity corrections, endoscopic spine surgeries, and emergency neuro-trauma cases.</p>
                     </div>
                   </div>
 
@@ -1206,11 +1206,11 @@
 
                   <div class="accordion__item">
                     <button class="accordion__btn">
-                      <span class="accordion__caption"><i class="far fa-lightbulb"></i>What is the best hospital for neurosurgery in India?</span>
+                      <span class="accordion__caption"><i class="far fa-lightbulb"></i>Which hospital does Dr. Arun Saroha operate at?</span>
                       <span class="accordion__icon"><i class="fa fa-plus"></i></span>
                     </button>
                     <div class="accordion__content">
-                      <p>Max Super Speciality Hospital (Gurugram and Dwarka) is among the best hospitals for neurosurgery in India, with NABH accreditation, state-of-the-art neurosurgery suites, dedicated neuro-ICUs, and advanced surgical navigation systems. Dr. Arun Saroha leads the neurosurgery department here as Senior Director & Unit Head.</p>
+                      <p>Max Super Speciality Hospital (Gurugram and Dwarka) is where Dr. Arun Saroha sees patients and operates. It has NABH accreditation, neurosurgery theatres, a neuro-ICU and surgical navigation. Dr. Arun Saroha leads the neurosurgery department here as Senior Director & Unit Head.</p>
                     </div>
                   </div>
 
@@ -1258,7 +1258,14 @@
 
   <div data-key="Popup Shop Elegant Sale" class="ft" id="ft8mizfv2">
   </div>
-  <script src="https://cdn.fouita.com/widgets/0x171b1f.js"></script>
+  <script>
+  // The poster covers almost the whole first screen of a phone, so it loads on larger screens only.
+  if (window.matchMedia('(min-width: 768px)').matches) {
+    var poster = document.createElement('script');
+    poster.src = 'https://cdn.fouita.com/widgets/0x171b1f.js';
+    document.body.appendChild(poster);
+  }
+  </script>
 
   <!--Fouita Popup-->
 

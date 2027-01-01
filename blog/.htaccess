@@ -26,6 +26,12 @@ RewriteRule ^(.*)$ https://spineandbrainindia.com/blog/$1 [L,R=301]
 # Fix a malformed legacy URL whose slug was accidentally doubled -> canonical page.
 RewriteRule ^what-is-cervical-cancer-in-hindi-causes-symptoms-and-treatment-detailswhat-is-cervical-cancer-in-hindi-causes-symptoms-and-treatment-details/?$ /blog/what-is-cervical-cancer-in-hindi-causes-symptoms-and-treatment-details/ [R=301,L]
 
+# /blog/<slug>.php/anything/ is not a page
+RewriteCond %{THE_REQUEST} \s/blog/index\.php/ [NC]
+RewriteRule ^ https://spineandbrainindia.com/blog/ [R=301,L]
+RewriteCond %{THE_REQUEST} \s/blog/([^\s?/]+)\.php/ [NC]
+RewriteRule ^ https://spineandbrainindia.com/blog/%1/ [R=301,L]
+
 # 1) Direct .php request  ->  clean trailing-slash URL
 #    /blog/<slug>.php  ->  /blog/<slug>/
 RewriteCond %{THE_REQUEST} \s/blog/([^\s?]+)\.php[\s?] [NC]

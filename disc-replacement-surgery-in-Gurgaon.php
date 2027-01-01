@@ -30,9 +30,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -60,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Disc Replacement Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -117,7 +117,7 @@
                                         
                                         
                                         <h3 class="mb-0">Disc Replacement Treatment in Gurgaon</h3>
-                                        <p class="mb-0">Disc replacement surgery is a highly specialized procedure that requires the expertise of a trained and experienced neurosurgeon. Dr. Arun Saroha is a renowned neurosurgeon in Gurgaon, who specializes in disc replacement surgery. He offers comprehensive care for all types of neurological problems, including degenerative spine disorders, brain tumors, disc replacements, and complex spine fixation.</p>
+                                        <p class="mb-0">Disc replacement surgery is a highly specialized procedure that requires the expertise of a trained and experienced neurosurgeon. Dr. Arun Saroha is a neurosurgeon in Gurgaon, who specializes in disc replacement surgery. He offers comprehensive care for all types of neurological problems, including degenerative spine disorders, brain tumors, disc replacements, and complex spine fixation.</p>
                                         <p  class="mb-0">Dr. Saroha has expertise in various domains of neurosurgery and spine surgery. He has a vast experience of 13 years of working with some of the Neurosurgical hospitals like VIMHANS, Paras Hospital and Artemis Hospitals. He provides consultation for disc replacement surgery at Max Hospital, Gurgaon and Saket. Dr. Saroha with his team offers comprehensive care for all types of neurological problems. He has a passion to improve the quality of life of patients who are suffering from brain & spine problems and through his skills and knowledge he provides them with the possible treatment.</p>
                                        
                                        

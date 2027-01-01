@@ -32,7 +32,7 @@
            },
            "contactPoint": {
                "@type": "ContactPoint",
-               "telephone": "098917 78811",
+               "telephone": "078600 00705",
                "contactType": "Customer Service"
            }
        }
@@ -62,9 +62,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -92,7 +92,7 @@
       "@type": "MedicalProcedure",
       "name": "Contact",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -184,8 +184,7 @@
                                 <div class="col-md-4 col-sm-6 col-lg-3">
                                     <div class="contact-info-box position-relative w-100">
                                         <i class="fas fa-phone-alt brd-rd10 d-inline-block scndry-clr"></i>
-                                        <span class="d-block">+91 9818778811</span>
-                                        <span class="d-block">+91 9990778811</span>
+                                        <span class="d-block">+91 7860000705</span>
                                     </div>
                                 </div>
                             </div>

@@ -238,9 +238,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -268,7 +268,7 @@
       "@type": "MedicalProcedure",
       "name": "Brain Aneurysm Treatment",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -302,10 +302,12 @@
                                 <div class="col-md-12 col-sm-12 col-lg-8">
                                     <div class="post-detail w-100">
                                         <div class="post-feat-img serv-detail-img brd-rd10 position-relative overflow-hidden w-100">
-                                            <img class="img-fluid w-100" src="assets/img/services/Brain aneurysm treatment_11zon.webp" alt="A EEG test is being performed on a patient.">
+                                            <img class="img-fluid w-100" src="assets/img/services/Brain aneurysm treatment_11zon.webp" alt="Brain scan images used to plan aneurysm treatment">
                                         </div>
                                         
-                                        <h2 class="mb-3">What is Brain Aneurysm?
+                                        <p><strong>Short answer:</strong> A brain aneurysm is treated in one of two ways. Clipping closes it from outside with a metal clip, through an opening in the skull. Coiling fills it from inside through a thin tube passed up from the groin. Many small aneurysms need only repeat scans. The size, shape and place of the aneurysm decide which is safer for you.</p>
+<figure style="margin:22px 0;max-width:640px"><img src="/assets/img/guides/brain-aneurysm-clipping-vs-coiling-diagram.webp" alt="Drawing of a brain aneurysm closed with a metal clip, next to one filled with soft coils through a thin tube" width="1080" height="1080" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption style="font-size:14px;color:#56657a;margin-top:8px">Hospital stays are for aneurysms that have not burst. Source: <a href="https://medlineplus.gov/ency/article/007372.htm" target="_blank" rel="noopener">MedlinePlus</a>.</figcaption></figure>
+<h2 class="mb-3">What is Brain Aneurysm?
 </h2>
                                         
                                         <!--<h3 class="mb-0">Introduction</h3>-->
@@ -378,9 +380,9 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>When it comes to brain aneurysm treatment in India, Dr. Arun Saroha is recognized for his expertise in diagnosing and treating complex brain conditions. With over two decades of experience, Dr. Saroha specializes in advanced surgical procedures to repair brain aneurysms, significantly reducing the risk of complications like rupture or stroke.
+                    <p>When it comes to brain aneurysm treatment in India, Dr. Arun Saroha is recognized for his expertise in diagnosing and treating complex brain conditions. With over two decades of experience, Dr. Saroha specializes in advanced surgical procedures to repair brain aneurysms, to lower the chance of a bleed.
                     </p>
-                    <p>Dr. Saroha’s approach combines cutting-edge technology with patient-focused care, ensuring the best possible outcomes. He employs minimally invasive techniques, such as endovascular coiling and microsurgical clipping, which offer faster recovery times and reduced risks for patients.</p>
+                    <p>Dr. Saroha’s approach combines cutting-edge technology with patient-focused care, and careful planning. He will go through your scans with you and explain whether watching, coiling or clipping suits your aneurysm.</p>
                     
                     <!--<div class="d-flex gap-3">-->
                     <!--    <a href="#quote" class="btn btn-primary">Book an Appointment</a>-->
@@ -393,52 +395,77 @@
     
  <div class="faq-container">
         <h2>Frequently Asked Questions</h2>
-        
-        <div class="faq-item mt-4">
-            <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>How much does cervical spine surgery cost in India?</span>
-                <div class="plus-icon"></div>
-            </div>
-            <div class="faq-answer">
-                <div class="faq-answer-content">
-                    <span class="keyword-highlight">Cervical Spine Surgery in India</span> offers affordable treatment options with costs varying based on procedure complexity, hospital facilities, implants used, and recovery duration. <span class="keyword-highlight">Cervical disc replacement surgery india</span> and other procedures are significantly more cost-effective compared to Western countries while maintaining international quality standards. Contact specialists for detailed cost assessment based on individual medical requirements.
-                </div>
-            </div>
-        </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>Which surgery is best for cervical spine?</span>
+                <span>Does every brain aneurysm need an operation?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    The <span class="keyword-highlight">best cervical spine surgeons</span> recommend surgery based on individual conditions. ACDF is ideal for herniated discs with nerve compression. Cervical disc replacement suits younger patients wanting mobility preservation. <span class="keyword-highlight">Top cervical spine surgeons</span> like Dr. Arun Saroha evaluate each case using advanced imaging to determine the optimal surgical approach for long-term success.
-                </div>
+                <div class="faq-answer-content">No. Small aneurysms that cause no symptoms often stay the same size and have a low risk of bursting, so many people only need repeat scans. Treatment is usually needed if the aneurysm has burst or if the risk of bursting is high. Source: <a href="https://www.nhs.uk/conditions/brain-aneurysm/" target="_blank" rel="noopener">NHS</a>.</div>
             </div>
         </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>What is the success rate of cervical spine surgery in India?</span>
+                <span>Is brain aneurysm surgery done through the groin?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">It depends on the condition, how advanced it is and your general health. Dr. Arun Saroha will explain the likely results and the risks in your case after seeing your scans.</div>
+                <div class="faq-answer-content">Coiling is. The doctor passes a thin tube from an artery in the groin up to the brain and fills the aneurysm with soft coils. Clipping is different: the surgeon opens the skull and closes the neck of the aneurysm with a metal clip. Source: <a href="https://medlineplus.gov/ency/article/007372.htm" target="_blank" rel="noopener">MedlinePlus</a>.</div>
             </div>
         </div>
-        
+
         <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
-                <span>How to book treatment with Dr. Arun Saroha?</span>
+                <span>How long will I stay in hospital?</span>
                 <div class="plus-icon"></div>
             </div>
             <div class="faq-answer">
-                <div class="faq-answer-content">
-                    Dr. Arun Saroha specializes in <span class="keyword-highlight">Cervical Spine Surgery in India</span> with 26+ years experience. Book consultation by contacting his clinic directly. Provide medical reports and imaging studies. International patients can arrange online consultations. His team assists with treatment planning, cost estimates, and complete care from consultation to recovery.
-                </div>
+                <div class="faq-answer-content">If the aneurysm has not burst, the stay is often 1 to 2 days after coiling and 4 to 6 days after clipping. After a bleed it can be 2 weeks or longer.</div>
             </div>
         </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <span>What changes the cost of aneurysm clipping in India?</span>
+                <div class="plus-icon"></div>
+            </div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">The main things are whether the aneurysm has already burst, the number of days in intensive care, the clips or coils used, the room type and any second procedure. Ask for a written estimate that lists each of these. The ranges on this page are only a guide.</div>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <span>Can an aneurysm come back after treatment?</span>
+                <div class="plus-icon"></div>
+            </div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">A coiled aneurysm can grow back, so a yearly check with your surgeon is usual after coiling. Your doctor will tell you which scan you need and when.</div>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <span>When is it an emergency?</span>
+                <div class="plus-icon"></div>
+            </div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">A sudden, very severe headache, a drooping face, weakness in an arm or leg, trouble speaking or fainting needs an ambulance at once. Call 112 or 108 in India. Do not drive yourself.</div>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFAQ(this)">
+                <span>How do I book a visit with Dr. Arun Saroha?</span>
+                <div class="plus-icon"></div>
+            </div>
+            <div class="faq-answer">
+                <div class="faq-answer-content">Call +91 78600 00705 or use the form on the <a href="/contact">contact page</a>. He sees patients at Max Hospital, Gurugram and Max Hospital, Dwarka. Bring your scans on a CD, your reports and a list of your medicines.</div>
+            </div>
+        </div>
+
     </div>
                                         
                                     </div>
@@ -511,7 +538,7 @@
                     <div class="container">
                         <div class="request-consult-wrap d-flex flex-wrap align-items-center position-relative w-100">
                             <div class="request-consult-title">
-                                <h3 class="mb-0">Consult Dr. Arun Saroha, For The Best Brain Aneurysm Treatment in India</h3>
+                                <h3 class="mb-0">Talk to Dr. Arun Saroha about a brain aneurysm</h3>
                                
                             </div>
                             <div class="request-consult-form">
@@ -534,7 +561,7 @@
     <div class="sbi-vid-head">
       <span class="sbi-vid-eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="#dc2626" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.8a3 3 0 0 0-2.1-2.1C18.5 3.6 12 3.6 12 3.6s-6.5 0-8.4.5A3 3 0 0 0 1.5 6.2C1 8.1 1 12 1 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 8.4.5 8.4.5s6.5 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.8 15.5v-7l6.2 3.5-6.2 3.5z"/></svg> Video Library</span>
       <h2>Brain Aneurysm Treatment in India: Watch Expert Videos</h2>
-      <p>Dr. Arun Saroha shares patient testimonials and expert guidance on stroke, brain bleed and prevention for patients in India and across India.</p>
+      <p>Short videos on stroke, brain bleeds and prevention.</p>
     </div>
     <div class="sbi-vid-grid">
         <div class="sbi-vid-card">

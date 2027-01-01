@@ -30,9 +30,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -60,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Herniated Disc Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -112,7 +112,7 @@
                                         
                                         
                                         <h3 class="mb-0">Introduction</h3>
-                                        <p class="mb-0"> A herniated disc can be a painful and debilitating condition that affects the spine. If you are experiencing pain or discomfort in your back or neck, it is important to seek medical attention from an experienced neurosurgeon. In India, Dr. Arun Saroha is a renowned neurosurgeon who specializes in herniated disc surgery and other neurological procedures. In this article, we will discuss herniated disc treatment in India, including the surgical options available, and the qualifications and experience of Dr. Arun Saroha.<p>
+                                        <p class="mb-0"> A herniated disc can be a painful and debilitating condition that affects the spine. If you are experiencing pain or discomfort in your back or neck, it is important to seek medical attention from an experienced neurosurgeon. In India, Dr. Arun Saroha is a neurosurgeon who specializes in herniated disc surgery and other neurological procedures. In this article, we will discuss herniated disc treatment in India, including the surgical options available, and the qualifications and experience of Dr. Arun Saroha.<p>
 
                                        
                                         <h3 class="mb-0">Herniated Disc Treatment in India</h3>
@@ -150,7 +150,7 @@
                                        
                                        
                                        <h3> Herniated Disc Surgery in India</h3>
-                            <p>Herniated disc surgery is a serious medical procedure that requires an experienced neurosurgeon. In India, Dr. Arun Saroha is a renowned neurosurgeon who provides comprehensive care for all types of neurological problems, including herniated disc surgery.
+                            <p>Herniated disc surgery is a serious medical procedure that requires an experienced neurosurgeon. In India, Dr. Arun Saroha is a neurosurgeon who provides comprehensive care for all types of neurological problems, including herniated disc surgery.
 Dr. Saroha has over 26 years of experience in neurosurgery and has performed over nine thousand surgeries successfully. He has expertise in various domains of neurosurgery and spine surgery, including degenerative spine disorders, brain tumors, disc replacements, and complex spine fixation. Dr. Saroha provides consultation and treatment services at Max Hospital, Gurgaon, and Saket.
 
 

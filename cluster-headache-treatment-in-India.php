@@ -493,7 +493,7 @@
       "name": "Dr. Arun Saroha",
       "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26 years of experience specializing in cluster headache treatment and advanced neurointerventional procedures.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with over 26 years of experience specializing in cluster headache treatment and advanced neurointerventional procedures.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",

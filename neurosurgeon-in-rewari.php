@@ -48,9 +48,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -78,7 +78,7 @@
       "@type": "MedicalProcedure",
       "name": "Neurosurgeon",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -113,7 +113,7 @@
                   /></i>   
          <div class="special-box-inner">
                     <h4 class="mb-0">Emergency Call</h4>
-                    <p><a href="tel:+91 9810778811">+91 9810778811</a></p>
+                    <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
 
                   </div>
                 </div>
@@ -127,7 +127,7 @@
                   /></i>
                   <div class="special-box-inner">
                     <h4 class="mb-0">Online Consultation</h4>
-                    <p><a href="tel:+91 9990778811">+91 9990778811</a></p>
+                    <p><a href="tel:+91 7860000705">+91 7860000705</a></p>
 
                   </div>
                 </div>
@@ -202,7 +202,7 @@
                       ><h2>About Doctor</h2></span>
                     
                     <!--<strong>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis.</strong>-->
-                    <p class="mb-0">Dr. Arun Saroha is widely recognized as one of the best neurosurgeons in Rewari, bringing exceptional expertise and compassionate care to his patients. With 26+ years of specialized training and extensive experience, Dr. Saroha is highly skilled in treating complex neurological conditions, including brain and spine tumors, spinal disorders, cerebrovascular conditions, and degenerative spine diseases. He is dedicated to providing precise, minimally invasive surgical solutions that prioritize patient safety, faster recovery, and reduced pain.</p>
+                    <p class="mb-0">Dr. Arun Saroha is a neurosurgeon who sees patients from Rewari. With 26+ years of specialized training and extensive experience, Dr. Saroha is highly skilled in treating complex neurological conditions, including brain and spine tumors, spinal disorders, cerebrovascular conditions, and degenerative spine diseases. He is dedicated to providing precise, minimally invasive surgical solutions that prioritize patient safety, faster recovery, and reduced pain.</p>
                      <p class="mb-0">
                      Dr. Saroha’s approach to patient care combines advanced neurosurgical techniques with a personalized touch, ensuring that each patient receives individualized treatment tailored to their unique needs. His commitment to continuous learning and staying updated with the latest developments in neurosurgery enables him to offer cutting-edge treatments that yield positive outcomes. 
                     </p>

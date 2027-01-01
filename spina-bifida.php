@@ -30,9 +30,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -60,7 +60,7 @@
       "@type": "MedicalProcedure",
       "name": "Spina Bifida",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -113,7 +113,7 @@
                                 <div class="post-detail">
                                                  <ul class="mb-0 list-unstyled">
                                                     <li>Dr. Arun Saroha is a highly experienced and skilled neurosurgeon, with a specialization in the treatment of spina bifida.</li>
-                                                    <li>He has performed numerous successful spina bifida surgeries and has a track record of excellent patient outcomes.</li>
+                                                    <li>He has performed numerous spina bifida surgeries and has a track record of excellent patient outcomes.</li>
                                                     <li>He uses the latest surgical techniques and technology to ensure the best possible results for his patients.</li>
                                                     <li>He is committed to providing personalized care to each and every one of his patients, and takes the time to thoroughly explain the treatment options and answer any questions they may have.</li>
                                                     <li>In addition to his surgical expertise, Dr. Saroha is known for his compassionate bedside manner and dedication to providing the best possible care to his patients.</li>

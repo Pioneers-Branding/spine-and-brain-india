@@ -11,11 +11,11 @@
                                         </i>Contact Us</h4>
                                         <ul class="contact-info-list mb-0 list-unstyled w-100">
                                             <li><span>Phone:</span><a href="tel:+9178600 00705">+91 78600 00705</a></li>
-                                            <!--<li><span>Phone:</span><a href="tel:+919990778811">+91 9990778811</a></li>-->
+                                            <!--<li><span>Phone:</span><a href="tel:+917860000705">+91 7860000705</a></li>-->
                                             <!--                                              <span><p style="padding-left:40%; color:white;">Dwarka</p> </span>-->
-                                            <!--<li><span>Phone:</span><a href="tel:+919818778811">+91 9818778811</a></li>-->
+                                            <!--<li><span>Phone:</span><a href="tel:+917860000705">+91 7860000705</a></li>-->
                                             <!--                                                 <span><p style="padding-left:40%; color:white;">Gurgaon</p> </span>-->
-                                             <!--<li><span>Phone:</span><a href="tel:+918448335357">+91 8448335357</a></li>-->
+                                             <!--<li><span>Phone:</span><a href="tel:+917860000705">+91 7860000705</a></li>-->
                                              <!--<span><p style="padding-left:40%; color:white;">Gurgaon</p> </span>-->
                                             <li><span>Email:</span><a href="mailto:drarunsaroha@gmail.com" title="">drarunsaroha@gmail.com</a></li>
 

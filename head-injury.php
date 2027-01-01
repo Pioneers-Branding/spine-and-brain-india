@@ -35,11 +35,11 @@
   "@graph": [
     {
       "@type": "Physician",
-      "@id": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "@id": "https://spineandbrainindia.com/about",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience specializing in head injury treatment, traumatic brain injury surgery, and neurotrauma care.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience specializing in head injury treatment, traumatic brain injury surgery, and neurotrauma care.",
       "medicalSpecialty": "Neurosurgery",
       "knowsAbout": ["Head Injury Treatment", "Traumatic Brain Injury", "Craniotomy", "Neurotrauma Surgery", "Brain Hemorrhage Treatment"],
       "address": {
@@ -254,7 +254,7 @@
                                         <h2 class="mb-0">Expert Head Injury Treatment by Dr. Arun Saroha</h2>
                                         <p class="mb-0">Head injuries are among the most life-threatening medical emergencies, and receiving the <strong>best head injury treatment in India</strong> can mean the difference between full recovery and permanent disability. Dr. Arun Saroha, Chief Neurosurgeon at Max Hospital, Delhi NCR, treats all types of traumatic brain injuries (TBI) &mdash; from mild concussions to severe brain hemorrhages.</p>
 
-                                        <p class="mb-0">With <strong>over 26 years of neurosurgical experience</strong> and more than <strong>1,000 successful head injury surgeries</strong>, Dr. Saroha combines world-class surgical skill with compassionate patient care. He utilizes the latest neuronavigation technology, intraoperative monitoring, and minimally invasive techniques to deliver the best possible outcomes for head injury patients from across India and abroad.</p>
+                                        <p class="mb-0">With <strong>over 26 years of neurosurgical experience</strong> and more than <strong>1,000 head injury surgeries</strong>, Dr. Saroha combines world-class surgical skill with compassionate patient care. He utilizes the latest neuronavigation technology, intraoperative monitoring, and minimally invasive techniques to deliver the best possible outcomes for head injury patients from across India and abroad.</p>
 
                                         <p class="mb-0">Whether you or your loved one has suffered a head injury from a road accident, fall, sports injury, or assault, Dr. Arun Saroha and his team provide <strong>24/7 emergency neurosurgical care</strong> with a dedicated trauma response team ready to act within the critical golden hour.</p>
 
@@ -500,7 +500,7 @@
                                             <p class="mb-0">Dr. Arun Saroha is widely recognized as one of the <strong>best neurosurgeons in India for head injury treatment</strong>. Here is what sets him apart:</p>
                                             <ul class="mb-0 list-unstyled">
                                                 <li><strong>26+ Years of Neurosurgical Expertise:</strong> Two decades of experience in treating the most complex head injury cases, from emergency trauma to delayed complications.</li>
-                                                <li><strong>1,000+ Successful Brain Surgeries:</strong> A proven track record of successful outcomes in craniotomies, hematoma evacuations, decompressive craniectomies, and skull reconstruction surgeries.</li>
+                                                <li><strong>1,000+ Successful Brain Surgeries:</strong> A proven track record of outcomes in craniotomies, hematoma evacuations, decompressive craniectomies, and skull reconstruction surgeries.</li>
                                                 <li><strong>Advanced Surgical Technology:</strong> Access to state-of-the-art neuronavigation systems, intraoperative CT scanning, microsurgical instruments, and advanced ICU monitoring at Max Hospital.</li>
                                                 <li><strong>24/7 Emergency Availability:</strong> Dr. Saroha and his trauma team are available round-the-clock for emergency head injury cases, ensuring treatment within the critical golden hour.</li>
                                                 <li><strong>Max Hospital Infrastructure:</strong> Operating at Max Super Speciality Hospital (Gurgaon and Dwarka, Delhi) &mdash; a NABH and JCI accredited facility with dedicated neuro ICU, advanced imaging, and fully equipped operation theaters.</li>

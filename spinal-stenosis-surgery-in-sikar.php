@@ -431,9 +431,9 @@
     {
       "@type": "Physician",
       "name": "Dr. Arun Saroha",
-      "url": "https://spineandbrainindia.com/dr-arun-saroha.php",
+      "url": "https://spineandbrainindia.com/about",
       "image": "https://spineandbrainindia.com/assets/images/resources2/drarundef_11zon.webp",
-      "description": "Dr. Arun Saroha is a leading neurosurgeon in India with over 26+ years of experience.",
+      "description": "Dr. Arun Saroha is a neurosurgeon in India with 26+ years of experience.",
       "medicalSpecialty": "Neurosurgery",
       "address": {
         "@type": "PostalAddress",
@@ -461,7 +461,7 @@
       "@type": "MedicalProcedure",
       "name": "Spinal Stenosis Surgery",
       "provider": {
-        "@id": "https://spineandbrainindia.com/dr-arun-saroha.php"
+        "@id": "https://spineandbrainindia.com/about"
       }
     }
   ]
@@ -607,7 +607,7 @@
                 </div>
                 <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
                     
-                    <p>When it comes to Spinal Stenosis Surgery in Sikar, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With extensive experience in treating complex spine conditions, Dr. Saroha has performed numerous successful spinal stenosis surgeries, helping patients regain their mobility and lead pain-free lives. His expertise in both traditional and minimally invasive surgical techniques ensures that patients receive the most appropriate and effective treatment tailored to their specific condition.
+                    <p>When it comes to Spinal Stenosis Surgery in Sikar, Dr. Arun Saroha is a neurosurgeon and spine surgeon. With extensive experience in treating complex spine conditions, Dr. Saroha has performed numerous spinal stenosis surgeries, helping patients regain their mobility and lead pain-free lives. His expertise in both traditional and minimally invasive surgical techniques ensures that patients receive the most appropriate and effective treatment tailored to their specific condition.
                     </p>
                     <p>Dr. Saroha is known for his patient-centric approach, offering personalized care from the initial consultation through to recovery. He uses cutting-edge technology and advanced surgical methods to ensure the best possible outcomes with minimal risk and quicker recovery times. Whether it’s a laminectomy, laminotomy, or spinal fusion, Dr. Saroha’s extensive knowledge and skill make him a top choice for those seeking Spinal Stenosis Surgery in Sikar.</p>
                     
@@ -702,7 +702,7 @@
             </div>
             <div class="faq-answer">
                 <div class="faq-answer-content">
-                    Dr. Arun Saroha is a highly experienced neurosurgeon known for scoliosis correction. With hundreds of successful spine surgeries, advanced techniques, and patient-first care, he’s trusted by both Indian and international patients for safe and effective treatment.
+                    Dr. Arun Saroha is a highly experienced neurosurgeon known for scoliosis correction. With hundreds of spine surgeries, advanced techniques, and patient-first care, he’s trusted by both Indian and international patients for safe and effective treatment.
                 </div>
             </div>
         </div>

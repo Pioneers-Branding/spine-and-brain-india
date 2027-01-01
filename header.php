@@ -23,7 +23,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 
 
-    <script defer src="https://app.wacrs.com/install-widget/bundle.js?key=183b7c9c-f8d7-49ed-ba86-410e4f4b5676"></script>
+    <script>
+// The chat script is large. Loaded after the page is ready, it cannot hold up the menu and buttons.
+document.addEventListener('DOMContentLoaded', function () {
+  var chat = document.createElement('script');
+  chat.src = 'https://app.wacrs.com/install-widget/bundle.js?key=183b7c9c-f8d7-49ed-ba86-410e4f4b5676';
+  document.body.appendChild(chat);
+});
+</script>
 <script>
 // On phones the chat box opens by itself and covers the page. Close it once; a tap on the green button opens it.
 (function () {
